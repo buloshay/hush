@@ -1,0 +1,1290 @@
+[
+  {
+    "id": "deep_sleep_7",
+    "title": { "zhHans": "七日深眠重建", "en": "7-Night Deep Sleep Reset" },
+    "subtitle": { "zhHans": "从夜雨隔离思绪到 Delta 脑波深沉入梦", "en": "Progressive night rain, oceanic tides, and Delta stillness for restorative rest" },
+    "overviewCopy": {
+      "zhHans": "遵循「声学屏蔽 → 节律降频 → 深睡过渡」七日阶梯，逐晚降低中高频信息密度并收窄混响空间感，帮助入睡前思绪亢奋的人群重建平稳就寝仪式。",
+      "en": "Follows a seven-evening acoustic gradient—from gentle broadband masking to low-frequency entrainment—progressively trimming upper-mid brightness so racing thoughts settle effortlessly before sleep."
+    },
+    "category": "sleep",
+    "accentHex": 7321272,
+    "scenarios": ["sleep", "relaxation"],
+    "days": [
+      {
+        "dayIndex": 1,
+        "title": { "zhHans": "第 1 夜 · 粉噪卸甲", "en": "Night 1 · Pink Masking" },
+        "subtitle": { "zhHans": "柔和遮蔽室内细碎环境音", "en": "Curtain out household creaks and street hush" },
+        "guidanceCopy": {
+          "zhHans": "今晚不追求立刻入睡，只让温润的粉红噪音与细雨把注意力从白昼琐事上轻轻托起。闭眼感受十次匀缓长呼气，其余交给声音流动。",
+          "en": "Do not chase sleep tonight. Let warm pink noise and soft rainfall lift your attention clear of daytime fragments while you take ten unhurried exhales."
+        },
+        "suggestedDurationMinutes": 25,
+        "layerSpecs": [
+          { "kind": "pinkNoise", "volume": 0.48, "pan": 0.0, "tone": 0.36 },
+          { "kind": "rain", "volume": 0.56, "pan": 0.0, "tone": 0.44 }
+        ],
+        "reverbConfig": { "isEnabled": true, "wetMix": 0.24, "roomSize": 0.46, "preDelayMs": 10.0, "damping": 0.65 },
+        "isSleepSession": true
+      },
+      {
+        "dayIndex": 2,
+        "title": { "zhHans": "第 2 夜 · 潮汐同步", "en": "Night 2 · Tidal Cadence" },
+        "subtitle": { "zhHans": "用海浪长周期牵引呼吸减速", "en": "Match slow respiratory turns to nocturnal surf" },
+        "guidanceCopy": {
+          "zhHans": "海浪涌起时轻吸，潮水退向砾石时慢慢呼空。不必严格计时，只需追随海浪天然的涨落振幅，让心率与夜间节奏接轨。",
+          "en": "Inhale gently as the swell builds; let lungs empty as tidewater withdraws across smooth shingle. Follow the shore's pacing rather than checking a clock."
+        },
+        "suggestedDurationMinutes": 30,
+        "layerSpecs": [
+          { "kind": "oceanWaves", "volume": 0.68, "pan": 0.0, "tone": 0.40 },
+          { "kind": "wind", "volume": 0.28, "pan": 0.0, "tone": 0.34 }
+        ],
+        "reverbConfig": { "isEnabled": true, "wetMix": 0.38, "roomSize": 0.84, "preDelayMs": 32.0, "damping": 0.36 },
+        "isSleepSession": true
+      },
+      {
+        "dayIndex": 3,
+        "title": { "zhHans": "第 3 夜 · 炉畔余温", "en": "Night 3 · Hearth Embers" },
+        "subtitle": { "zhHans": "稳定暖音陪伴肩颈松解", "en": "Warm cedar crackle easing shoulder and jaw tension" },
+        "guidanceCopy": {
+          "zhHans": "木柴缓慢裂响与低频棕噪营造安全的封闭暖意。听见噼啪火星时，试着将双肩向床面沉降一厘米，松开咬紧的后槽牙。",
+          "en": "Low brown masking noise and quiet wood crackle create a sheltered warmth. On each subtle spark, allow your shoulders to sink a centimeter deeper into the mattress."
+        },
+        "suggestedDurationMinutes": 30,
+        "layerSpecs": [
+          { "kind": "brownNoise", "volume": 0.42, "pan": 0.0, "tone": 0.32 },
+          { "kind": "campfire", "volume": 0.62, "pan": 0.0, "tone": 0.46 }
+        ],
+        "reverbConfig": { "isEnabled": true, "wetMix": 0.24, "roomSize": 0.46, "preDelayMs": 10.0, "damping": 0.65 },
+        "isSleepSession": true
+      },
+      {
+        "dayIndex": 4,
+        "title": { "zhHans": "第 4 夜 · 心搏安顿", "en": "Night 4 · Steady Pulse" },
+        "subtitle": { "zhHans": "低频心搏与远雷边界感", "en": "Physiological pulse framed by distant offshore thunder" },
+        "guidanceCopy": {
+          "zhHans": "若白天压力余波仍在脑中盘旋，请把听觉焦点放在平缓的生理心跳脉冲上。每一次轻搏都在提醒身体：今夜安全、可以熄火休眠。",
+          "en": "Whenever residual stress loops in thought, anchor your ears to the calm physiological heartbeat. Every quiet pulse signals safety to power down."
+        },
+        "suggestedDurationMinutes": 35,
+        "layerSpecs": [
+          { "kind": "heartbeat", "volume": 0.58, "pan": 0.0, "tone": 0.35 },
+          { "kind": "thunder", "volume": 0.34, "pan": 0.0, "tone": 0.28 },
+          { "kind": "rain", "volume": 0.46, "pan": 0.0, "tone": 0.38 }
+        ],
+        "reverbConfig": { "isEnabled": true, "wetMix": 0.42, "roomSize": 0.88, "preDelayMs": 48.0, "damping": 0.52 },
+        "isSleepSession": true
+      },
+      {
+        "dayIndex": 5,
+        "title": { "zhHans": "第 5 夜 · Theta 初探", "en": "Night 5 · Theta Threshold" },
+        "subtitle": { "zhHans": "入眠临界波段与溪流清音", "en": "6 Hz twilight entrainment beneath mountain stream water" },
+        "guidanceCopy": {
+          "zhHans": "佩戴舒适耳机更佳。6 Hz Theta 双耳节拍配合微弱山间溪流，引导大脑从紧张的 Beta 思考态平稳滑入半梦半醒的灰质宁静区。",
+          "en": "Best with comfortable earphones. Subtle 6 Hz Theta difference tones glide beneath mountain creek flow, ushering waking Beta chatter smoothly into drowsy quiet."
+        },
+        "suggestedDurationMinutes": 35,
+        "layerSpecs": [
+          { "kind": "brookStream", "volume": 0.50, "pan": 0.0, "tone": 0.40 },
+          { "kind": "binauralBeats", "volume": 0.32, "pan": 0.0, "tone": 0.30, "binauralCarrierHz": 144.0, "binauralBeatHz": 6.0 }
+        ],
+        "reverbConfig": { "isEnabled": true, "wetMix": 0.24, "roomSize": 0.46, "preDelayMs": 10.0, "damping": 0.65 },
+        "isSleepSession": true
+      },
+      {
+        "dayIndex": 6,
+        "title": { "zhHans": "第 6 夜 · 夜虫星空", "en": "Night 6 · Meadow Starlight" },
+        "subtitle": { "zhHans": "空旷田野的低刺激自然背景", "en": "Low-arousal summer crickets across open night pasture" },
+        "guidanceCopy": {
+          "zhHans": "稀疏而有秩序的夏夜虫鸣构建出远方纵深感，大脑无需分析任何语言或旋律线索，自然而然减少前额叶自我审查。",
+          "en": "Ordered twilight cricket chirps create gentle spatial depth with zero linguistic hooks, relieving the prefrontal cortex from analytical effort."
+        },
+        "suggestedDurationMinutes": 40,
+        "layerSpecs": [
+          { "kind": "nightCrickets", "volume": 0.46, "pan": 0.0, "tone": 0.42 },
+          { "kind": "brownNoise", "volume": 0.44, "pan": 0.0, "tone": 0.26 }
+        ],
+        "reverbConfig": { "isEnabled": true, "wetMix": 0.38, "roomSize": 0.84, "preDelayMs": 32.0, "damping": 0.36 },
+        "isSleepSession": true
+      },
+      {
+        "dayIndex": 7,
+        "title": { "zhHans": "第 7 夜 · Delta 深潭", "en": "Night 7 · Delta Slumber" },
+        "subtitle": { "zhHans": "超低频率闭环深睡巩固", "en": "2.5 Hz Delta resonance cushioned in dark brown noise" },
+        "guidanceCopy": {
+          "zhHans": "最后一步将全频段亮度降至最柔和区间，以 2.5 Hz Delta 节拍叠合极暗棕噪音，伴随预设末尾自动柔和淡出，祝你整夜安眠。",
+          "en": "Our final evening shelves upper brightness to whisper warmth—pairing 2.5 Hz Delta waves with deep brown spectrum before fading softly into dark stillness."
+        },
+        "suggestedDurationMinutes": 45,
+        "layerSpecs": [
+          { "kind": "brownNoise", "volume": 0.52, "pan": 0.0, "tone": 0.24 },
+          { "kind": "oceanWaves", "volume": 0.44, "pan": 0.0, "tone": 0.30 },
+          { "kind": "binauralBeats", "volume": 0.30, "pan": 0.0, "tone": 0.25, "binauralCarrierHz": 112.0, "binauralBeatHz": 2.5 }
+        ],
+        "reverbConfig": { "isEnabled": true, "wetMix": 0.24, "roomSize": 0.46, "preDelayMs": 10.0, "damping": 0.65 },
+        "isSleepSession": true
+      }
+    ]
+  },
+  {
+    "id": "focus_sprint_5",
+    "title": { "zhHans": "五日专注力冲刺", "en": "5-Day Deep Focus Sprint" },
+    "subtitle": { "zhHans": "从 25 分钟抗干扰切入到 60 分钟深度心流", "en": "Acoustically sealed pink noise masks and Beta entrainment for flow work" },
+    "overviewCopy": {
+      "zhHans": "为需要高强度交付方案、编码或备考的人群设计。通过五天逐步拉长专注区间并切换从遮蔽粉噪到 Beta 节拍声场，帮助大脑稳定进入无干扰心流状态。",
+      "en": "Built for high-output writing, coding, and exam prep. Expands sustained focus intervals from 25 to 60 minutes over five days using tailored masking noise and clean Beta entrainment."
+    },
+    "category": "focus",
+    "accentHex": 15247450,
+    "scenarios": ["deepFocus", "creative"],
+    "days": [
+      {
+        "dayIndex": 1,
+        "title": { "zhHans": "第 1 日 · 划定边界", "en": "Day 1 · Acoustic Boundary" },
+        "subtitle": { "zhHans": "25 分钟经典番茄起步", "en": "25-minute crisp rain & white noise focus seal" },
+        "guidanceCopy": {
+          "zhHans": "在开表前只明确一件必须推进的小目标。用细腻白噪音与稳定微雨切断周遭突兀响动，前五分钟允许自己缓慢起跑。",
+          "en": "Pick one concrete milestone before pressing start. Let fine rainfall and neutral masking cut sudden distractions while allowing a calm five-minute ramp-in."
+        },
+        "suggestedDurationMinutes": 25,
+        "layerSpecs": [
+          { "kind": "rain", "volume": 0.58, "pan": 0.0, "tone": 0.56 },
+          { "kind": "whiteNoise", "volume": 0.28, "pan": 0.0, "tone": 0.44 }
+        ],
+        "reverbConfig": { "isEnabled": false, "wetMix": 0.0, "roomSize": 0.55, "preDelayMs": 12.0, "damping": 0.45 },
+        "isSleepSession": false
+      },
+      {
+        "dayIndex": 2,
+        "title": { "zhHans": "第 2 日 · 律动节拍器", "en": "Day 2 · Clockwork Pace" },
+        "subtitle": { "zhHans": "机械钟摆建立时间密度", "en": "35-minute pendulum pulse with warm cafe room tone" },
+        "guidanceCopy": {
+          "zhHans": "复古擒纵机构的均匀滴答声赋予工作节奏以物理刻度，配合咖啡馆温和低频人声雾幕，非常适合起草结构大纲或代码重构。",
+          "en": "A steady mechanical escapement anchors temporal momentum beneath gentle cafe room texture—ideal for outlining drafts or refactoring architecture."
+        },
+        "suggestedDurationMinutes": 35,
+        "layerSpecs": [
+          { "kind": "vintageClock", "volume": 0.44, "pan": 0.0, "tone": 0.52 },
+          { "kind": "cafeAmbience", "volume": 0.50, "pan": 0.0, "tone": 0.48 }
+        ],
+        "reverbConfig": { "isEnabled": true, "wetMix": 0.24, "roomSize": 0.46, "preDelayMs": 10.0, "damping": 0.65 },
+        "isSleepSession": false
+      },
+      {
+        "dayIndex": 3,
+        "title": { "zhHans": "第 3 日 · Alpha 清晰窗口", "en": "Day 3 · Alpha Window" },
+        "subtitle": { "zhHans": "10 Hz 稳定放松警觉态", "en": "45 minutes of 10 Hz relaxed clarity and creek flow" },
+        "guidanceCopy": {
+          "zhHans": "中段常常伴随疲惫与刷手机冲动。开启 10 Hz Alpha 节拍与溪水声景，不急不躁维持清明注意力，完成一次 45 分钟不中断输出。",
+          "en": "Mid-week fatigue invites phone checking. Pair 10 Hz Alpha tones with bright stream textures to hold poised attention for forty-five unbroken minutes."
+        },
+        "suggestedDurationMinutes": 45,
+        "layerSpecs": [
+          { "kind": "brookStream", "volume": 0.54, "pan": 0.0, "tone": 0.58 },
+          { "kind": "binauralBeats", "volume": 0.36, "pan": 0.0, "tone": 0.40, "binauralCarrierHz": 210.0, "binauralBeatHz": 10.0 }
+        ],
+        "reverbConfig": { "isEnabled": true, "wetMix": 0.24, "roomSize": 0.46, "preDelayMs": 10.0, "damping": 0.65 },
+        "isSleepSession": false
+      },
+      {
+        "dayIndex": 4,
+        "title": { "zhHans": "第 4 日 · 列车巡航心流", "en": "Day 4 · Express Momentum" },
+        "subtitle": { "zhHans": "长途稳态驱动解决难题", "en": "50-minute locomotive cadence for tough problem solving" },
+        "guidanceCopy": {
+          "zhHans": "蒸汽列车恒定的四拍钢轨韵律能有效抑制拖延微焦虑。把最难啃的问题摊开在眼前，跟随行进声一路向前推进 50 分钟。",
+          "en": "Four-beat rail cadence dampens procrastination friction. Lay your hardest problem open on the desk and ride steady forward motion for fifty minutes."
+        },
+        "suggestedDurationMinutes": 50,
+        "layerSpecs": [
+          { "kind": "steamTrain", "volume": 0.58, "pan": 0.0, "tone": 0.50 },
+          { "kind": "pinkNoise", "volume": 0.32, "pan": 0.0, "tone": 0.38 }
+        ],
+        "reverbConfig": { "isEnabled": false, "wetMix": 0.0, "roomSize": 0.55, "preDelayMs": 12.0, "damping": 0.45 },
+        "isSleepSession": false
+      },
+      {
+        "dayIndex": 5,
+        "title": { "zhHans": "第 5 日 · Beta 全速收官", "en": "Day 5 · 60-Min Summit" },
+        "subtitle": { "zhHans": "60 分钟终极冲刺交付", "en": "16 Hz Beta lock with broadband masking to ship work" },
+        "guidanceCopy": {
+          "zhHans": "结合 16 Hz 清晰 Beta 双耳节拍与极简深海棕噪底衬，将听觉干扰压缩到极限，专注完成本周关键成果的收尾与复盘。",
+          "en": "Clean 16 Hz Beta entrainment layered over dry brown noise narrows your sensory aperture to essentials—finish and polish your week's flagship deliverable."
+        },
+        "suggestedDurationMinutes": 60,
+        "layerSpecs": [
+          { "kind": "brownNoise", "volume": 0.46, "pan": 0.0, "tone": 0.45 },
+          { "kind": "binauralBeats", "volume": 0.38, "pan": 0.0, "tone": 0.42, "binauralCarrierHz": 240.0, "binauralBeatHz": 16.0 }
+        ],
+        "reverbConfig": { "isEnabled": false, "wetMix": 0.0, "roomSize": 0.55, "preDelayMs": 12.0, "damping": 0.45 },
+        "isSleepSession": false
+      }
+    ]
+  },
+  {
+    "id": "afternoon_restore_7",
+    "title": { "zhHans": "七日午后能量恢复", "en": "7-Day Afternoon Recovery" },
+    "subtitle": { "zhHans": "20 分钟声学能量小憩与认知刷新", "en": "20-minute midday woodland breaks to clear cognitive fatigue" },
+    "overviewCopy": {
+      "zhHans": "专为午饭后困倦或长会议间隙打造。不依赖过量咖啡因，每天用 15~25 分钟自然高频唤醒声场与 Theta/Alpha 过渡声景，轻盈重启下午工作力。",
+      "en": "Designed for post-lunch slumps and dense meeting days without extra caffeine. Fifteen to twenty-five minutes of woodland air, bronze harmonics, or power naps restore mental bandwidth."
+    },
+    "category": "restoration",
+    "accentHex": 8308891,
+    "scenarios": ["relaxation", "nature"],
+    "days": [
+      {
+        "dayIndex": 1,
+        "title": { "zhHans": "第 1 日 · 林间晴光", "en": "Day 1 · Sunlit Canopy" },
+        "subtitle": { "zhHans": "晨鸟与风铃轻度唤醒感官", "en": "15-minute woodland birdsong and breeze" },
+        "guidanceCopy": {
+          "zhHans": "闭眼仰靠十五分钟，听稀疏鸟鸣与微风穿林。既不惊醒困顿，又在明亮的空气质感里把午后浊气一扫而空。",
+          "en": "Recline gently for fifteen minutes with sparse birdsong and copper chimes sweeping stale afternoon fog smoothly out of the room."
+        },
+        "suggestedDurationMinutes": 15,
+        "layerSpecs": [
+          { "kind": "morningBirds", "volume": 0.56, "pan": 0.0, "tone": 0.62 },
+          { "kind": "windChimes", "volume": 0.30, "pan": 0.0, "tone": 0.54 }
+        ],
+        "reverbConfig": { "isEnabled": true, "wetMix": 0.38, "roomSize": 0.84, "preDelayMs": 32.0, "damping": 0.36 },
+        "isSleepSession": false
+      },
+      {
+        "dayIndex": 2,
+        "title": { "zhHans": "第 2 日 · 云端客舱闭目", "en": "Day 2 · Cabin Power Nap" },
+        "subtitle": { "zhHans": "平稳低鸣隔绝办公嘈杂", "en": "20-minute cabin blanket over office noise" },
+        "guidanceCopy": {
+          "zhHans": "加压客舱浑厚的屏蔽噪音就像一段不受打扰的短途航班。设定 20 分钟小憩，在落地般的温和静谧里恢复注意带宽。",
+          "en": "Pressurized cabin acoustics seal out keyboard clatter like a calm short-haul flight—take twenty undisturbed minutes to recharge."
+        },
+        "suggestedDurationMinutes": 20,
+        "layerSpecs": [
+          { "kind": "airplaneCabin", "volume": 0.60, "pan": 0.0, "tone": 0.42 },
+          { "kind": "pinkNoise", "volume": 0.25, "pan": 0.0, "tone": 0.38 }
+        ],
+        "reverbConfig": { "isEnabled": false, "wetMix": 0.0, "roomSize": 0.55, "preDelayMs": 12.0, "damping": 0.45 },
+        "isSleepSession": true
+      },
+      {
+        "dayIndex": 3,
+        "title": { "zhHans": "第 3 日 · 泉畔冷萃", "en": "Day 3 · Cold Spring Reset" },
+        "subtitle": { "zhHans": "高频气泡冲击疲劳钝感", "en": "Crisp brook acoustics to refresh tired eyes" },
+        "guidanceCopy": {
+          "zhHans": "山涧泉水的清脆声波对视觉疲劳尤其有效。摘下眼镜望向远处，只单纯数着气泡上浮破裂的声音二十分钟。",
+          "en": "Clear mountain brook transients dissolve screen fatigue. Set your glasses down, look toward a window, and listen effortlessly for twenty minutes."
+        },
+        "suggestedDurationMinutes": 20,
+        "layerSpecs": [
+          { "kind": "brookStream", "volume": 0.66, "pan": 0.0, "tone": 0.68 },
+          { "kind": "morningBirds", "volume": 0.34, "pan": 0.0, "tone": 0.58 }
+        ],
+        "reverbConfig": { "isEnabled": true, "wetMix": 0.24, "roomSize": 0.46, "preDelayMs": 10.0, "damping": 0.65 },
+        "isSleepSession": false
+      },
+      {
+        "dayIndex": 4,
+        "title": { "zhHans": "第 4 日 · Theta 20 分能量盹", "en": "Day 4 · 7 Hz Power Nap" },
+        "subtitle": { "zhHans": "浅度修复不致睡沉起晕", "en": "Shallow restorative rest without sleep inertia" },
+        "guidanceCopy": {
+          "zhHans": "刚好卡在深睡之前的 7 Hz 临界共振，搭配缓慢潮汐，唤醒后无睡醒惯性，适合连续用脑后的中场快速补能。",
+          "en": "Holding right above deep sleep at 7 Hz Theta keeps your half-hour nap bright—waking refreshed with zero groggy inertia."
+        },
+        "suggestedDurationMinutes": 20,
+        "layerSpecs": [
+          { "kind": "oceanWaves", "volume": 0.52, "pan": 0.0, "tone": 0.44 },
+          { "kind": "binauralBeats", "volume": 0.34, "pan": 0.0, "tone": 0.36, "binauralCarrierHz": 168.0, "binauralBeatHz": 7.0 }
+        ],
+        "reverbConfig": { "isEnabled": true, "wetMix": 0.24, "roomSize": 0.46, "preDelayMs": 10.0, "damping": 0.65 },
+        "isSleepSession": true
+      },
+      {
+        "dayIndex": 5,
+        "title": { "zhHans": "第 5 日 · 檐下阵雨", "en": "Day 5 · Crisp Shower" },
+        "subtitle": { "zhHans": "清冽空气感焕活思绪", "en": "Bright rain and cool breeze to sharpen perspective" },
+        "guidanceCopy": {
+          "zhHans": "听中高频微调偏亮的新雨拍打屋檐，随后推窗深吸几口气，带着湿润清新重新接手下午待办。",
+          "en": "Brightly filtered afternoon rain along wooden eaves refreshes sensory tone before returning cleanly to your afternoon queue."
+        },
+        "suggestedDurationMinutes": 20,
+        "layerSpecs": [
+          { "kind": "rain", "volume": 0.64, "pan": 0.0, "tone": 0.64 },
+          { "kind": "wind", "volume": 0.32, "pan": 0.0, "tone": 0.52 }
+        ],
+        "reverbConfig": { "isEnabled": true, "wetMix": 0.24, "roomSize": 0.46, "preDelayMs": 10.0, "damping": 0.65 },
+        "isSleepSession": false
+      },
+      {
+        "dayIndex": 6,
+        "title": { "zhHans": "第 6 日 · 颂钵余韵校准", "en": "Day 6 · Bronze Calibration" },
+        "subtitle": { "zhHans": "青铜泛音消除会议烦躁", "en": "Harmonized bronze overtones after dense meetings" },
+        "guidanceCopy": {
+          "zhHans": "刚刚经历高压沟通？青铜颂钵舒展的长音与少量山风可以把紧绷的耳膜和心绪重新拉回中正。",
+          "en": "Coming off back-to-back calls? Spacious bronze singing bowl overtones and alpine air unknot vocal and auditory tension."
+        },
+        "suggestedDurationMinutes": 18,
+        "layerSpecs": [
+          { "kind": "singingBowl", "volume": 0.58, "pan": 0.0, "tone": 0.52 },
+          { "kind": "wind", "volume": 0.26, "pan": 0.0, "tone": 0.42 }
+        ],
+        "reverbConfig": { "isEnabled": true, "wetMix": 0.38, "roomSize": 0.84, "preDelayMs": 32.0, "damping": 0.36 },
+        "isSleepSession": false
+      },
+      {
+        "dayIndex": 7,
+        "title": { "zhHans": "第 7 日 · 咖啡馆重启序曲", "en": "Day 7 · Espresso Restart" },
+        "subtitle": { "zhHans": "温和社交底噪回归行动力", "en": "11 Hz Alpha glide back into afternoon momentum" },
+        "guidanceCopy": {
+          "zhHans": "用轻快咖啡馆氛围叠加清晰 Alpha 11 Hz 声波，结束能量整备，丝滑衔接到下午的创作状态。",
+          "en": "Warm espresso-bar texture layered over 11 Hz Alpha rhythm bridges rest effortlessly back into engaged afternoon creation."
+        },
+        "suggestedDurationMinutes": 25,
+        "layerSpecs": [
+          { "kind": "cafeAmbience", "volume": 0.54, "pan": 0.0, "tone": 0.58 },
+          { "kind": "binauralBeats", "volume": 0.30, "pan": 0.0, "tone": 0.40, "binauralCarrierHz": 200.0, "binauralBeatHz": 11.0 }
+        ],
+        "reverbConfig": { "isEnabled": true, "wetMix": 0.24, "roomSize": 0.46, "preDelayMs": 10.0, "damping": 0.65 },
+        "isSleepSession": false
+      }
+    ]
+  },
+  {
+    "id": "mindful_denoise_9",
+    "title": { "zhHans": "九日心灵降噪冥想", "en": "9-Day Mindful De-Noise" },
+    "subtitle": { "zhHans": "从感官觉察到空灵星海的深度静观之旅", "en": "Bronze singing bowls, mountain brooks, and Theta silence meditation" },
+    "overviewCopy": {
+      "zhHans": "九天由表入里的正念声学陪伴。从分辨风吹与雨水纹理的「单感官锚定」，逐步深入颂钵泛音与太空长音营造的宏大包络，练习与情绪和平共处。",
+      "en": "Nine days moving from simple sensory anchoring in rain and wind to spacious harmonic stillness in bronze bowls and deep-space drones."
+    },
+    "category": "mindfulness",
+    "accentHex": 12098792,
+    "scenarios": ["meditation", "relaxation"],
+    "days": [
+      {
+        "dayIndex": 1,
+        "title": { "zhHans": "第 1 日 · 听见雨的层次", "en": "Day 1 · Layers of Rain" },
+        "subtitle": { "zhHans": "练习识别底噪与雨滴质感", "en": "Notice individual raindrops against steady mist" },
+        "guidanceCopy": {
+          "zhHans": "坐姿端正但无需僵硬。辨认细雨底幕与随机坠落的雨滴瞬间，一旦发现念头飘走，温柔标定「飘走」再回到雨声之中。",
+          "en": "Sit upright yet unstrained. Distinguish the steady rainfall curtain from single droplets; whenever thoughts drift, label 'thinking' lightly and return."
+        },
+        "suggestedDurationMinutes": 12,
+        "layerSpecs": [{ "kind": "rain", "volume": 0.60, "pan": 0.0, "tone": 0.54 }],
+        "reverbConfig": { "isEnabled": true, "wetMix": 0.24, "roomSize": 0.46, "preDelayMs": 10.0, "damping": 0.65 },
+        "isSleepSession": false
+      },
+      {
+        "dayIndex": 2,
+        "title": { "zhHans": "第 2 日 · 观风来去", "en": "Day 2 · Passing Gusts" },
+        "subtitle": { "zhHans": "呼吸与阵风起伏共鸣", "en": "Observe passing gusts without resistance" },
+        "guidanceCopy": {
+          "zhHans": "情绪正如山风，有聚有散。感受低频风声在耳畔流过，既不追逐阵风加强，也不抗拒风势减弱。",
+          "en": "Moods gather and disperse like alpine wind. Listen to each swell arrive and vanish without gripping or pushing back."
+        },
+        "suggestedDurationMinutes": 15,
+        "layerSpecs": [
+          { "kind": "wind", "volume": 0.58, "pan": 0.0, "tone": 0.48 },
+          { "kind": "pinkNoise", "volume": 0.25, "pan": 0.0, "tone": 0.40 }
+        ],
+        "reverbConfig": { "isEnabled": true, "wetMix": 0.42, "roomSize": 0.88, "preDelayMs": 48.0, "damping": 0.52 },
+        "isSleepSession": false
+      },
+      {
+        "dayIndex": 3,
+        "title": { "zhHans": "第 3 日 · 木火与微光", "en": "Day 3 · Warm Presence" },
+        "subtitle": { "zhHans": "倾听当下的温暖驻留", "en": "Return scattered plans back inside your body" },
+        "guidanceCopy": {
+          "zhHans": "想象夜晚坐在林间木屋中取暖，把散乱在外的人际与未来计划拉回到自己这具安稳呼吸着的身体之内。",
+          "en": "Picture warming your palms beside a forest hearth—gathering scattered tomorrow-planning gently home into this breathing chest."
+        },
+        "suggestedDurationMinutes": 15,
+        "layerSpecs": [
+          { "kind": "campfire", "volume": 0.58, "pan": 0.0, "tone": 0.50 },
+          { "kind": "nightCrickets", "volume": 0.30, "pan": 0.0, "tone": 0.46 }
+        ],
+        "reverbConfig": { "isEnabled": true, "wetMix": 0.24, "roomSize": 0.46, "preDelayMs": 10.0, "damping": 0.65 },
+        "isSleepSession": false
+      },
+      {
+        "dayIndex": 4,
+        "title": { "zhHans": "第 4 日 · 心搏之内", "en": "Day 4 · Living Pulse" },
+        "subtitle": { "zhHans": "觉察生命本身的恒常律动", "en": "Witness your steady heartbeat and gentle rain" },
+        "guidanceCopy": {
+          "zhHans": "安静观察自己当下真实的心率与胸腹起伏。低沉心跳与远雨提醒着我们：此时此刻活着与呼吸本身已足够完整。",
+          "en": "Notice your living pulse and chest excursion just as they are—complete in this quiet moment without needing improvement."
+        },
+        "suggestedDurationMinutes": 18,
+        "layerSpecs": [
+          { "kind": "heartbeat", "volume": 0.56, "pan": 0.0, "tone": 0.38 },
+          { "kind": "rain", "volume": 0.36, "pan": 0.0, "tone": 0.38 }
+        ],
+        "reverbConfig": { "isEnabled": true, "wetMix": 0.24, "roomSize": 0.46, "preDelayMs": 10.0, "damping": 0.65 },
+        "isSleepSession": false
+      },
+      {
+        "dayIndex": 5,
+        "title": { "zhHans": "第 5 日 · 风铃惊醒觉知", "en": "Day 5 · Mindfulness Bell" },
+        "subtitle": { "zhHans": "利用随机铃音召回游走思绪", "en": "Every chime invites attention softly back" },
+        "guidanceCopy": {
+          "zhHans": "每当金属管风铃在空旷谷风中随机清响，把它当作正念的温柔唤醒钟，重新检查自己的姿势与当下专注。",
+          "en": "Treat each unpredictable copper chime above the stream as a friendly mindfulness bell, checking your posture and ease."
+        },
+        "suggestedDurationMinutes": 18,
+        "layerSpecs": [
+          { "kind": "windChimes", "volume": 0.48, "pan": 0.0, "tone": 0.56 },
+          { "kind": "brookStream", "volume": 0.42, "pan": 0.0, "tone": 0.48 }
+        ],
+        "reverbConfig": { "isEnabled": true, "wetMix": 0.38, "roomSize": 0.84, "preDelayMs": 32.0, "damping": 0.36 },
+        "isSleepSession": false
+      },
+      {
+        "dayIndex": 6,
+        "title": { "zhHans": "第 6 日 · 颂钵共振场", "en": "Day 6 · Bronze Resonance" },
+        "subtitle": { "zhHans": "沉浸在无边青铜泛音之中", "en": "Sit inside luminous singing bowl harmonics" },
+        "guidanceCopy": {
+          "zhHans": "让颂钵低沉而绵长的正弦谐波包裹整座声场，不评判大脑中涌现的念头好坏，只让声音把空间感撑开。",
+          "en": "Let sustained bronze overtones widen your inner room so passing thoughts feel small and weightless against spacious quiet."
+        },
+        "suggestedDurationMinutes": 20,
+        "layerSpecs": [
+          { "kind": "singingBowl", "volume": 0.62, "pan": 0.0, "tone": 0.50 },
+          { "kind": "brownNoise", "volume": 0.24, "pan": 0.0, "tone": 0.32 }
+        ],
+        "reverbConfig": { "isEnabled": true, "wetMix": 0.38, "roomSize": 0.84, "preDelayMs": 32.0, "damping": 0.36 },
+        "isSleepSession": false
+      },
+      {
+        "dayIndex": 7,
+        "title": { "zhHans": "第 7 日 · Theta 静观深处", "en": "Day 7 · 5 Hz Depth" },
+        "subtitle": { "zhHans": "5 Hz 深层直觉平静窗口", "en": "Deep intuition in cosmic space drone and 5 Hz Theta" },
+        "guidanceCopy": {
+          "zhHans": "极轻量太空长音垫托 5 Hz Theta 双耳节拍，进入最纯粹的内观静默练习，适合解决内耗与深度接纳。",
+          "en": "Weightless orbital synthesis meets 5 Hz Theta stillness—an unadorned resting place to dissolve emotional friction."
+        },
+        "suggestedDurationMinutes": 22,
+        "layerSpecs": [
+          { "kind": "spaceDrone", "volume": 0.48, "pan": 0.0, "tone": 0.44 },
+          { "kind": "binauralBeats", "volume": 0.32, "pan": 0.0, "tone": 0.34, "binauralCarrierHz": 136.1, "binauralBeatHz": 5.0 }
+        ],
+        "reverbConfig": { "isEnabled": true, "wetMix": 0.42, "roomSize": 0.88, "preDelayMs": 48.0, "damping": 0.52 },
+        "isSleepSession": false
+      },
+      {
+        "dayIndex": 8,
+        "title": { "zhHans": "第 8 日 · 雨霁初晴鸟语", "en": "Day 8 · Clearing Skies" },
+        "subtitle": { "zhHans": "从深沉接纳走向轻盈开放", "en": "Woodland songbirds and clear creek after acceptance" },
+        "guidanceCopy": {
+          "zhHans": "听山间细溪流动与林鸟和鸣，体验情绪过境之后的清透心境——不抓紧、不留恋，随声音自然焕新。",
+          "en": "Bright creek currents and woodland calls embody open lightness after a storm—holding nothing back, welcoming what comes next."
+        },
+        "suggestedDurationMinutes": 20,
+        "layerSpecs": [
+          { "kind": "morningBirds", "volume": 0.50, "pan": 0.0, "tone": 0.58 },
+          { "kind": "brookStream", "volume": 0.50, "pan": 0.0, "tone": 0.54 }
+        ],
+        "reverbConfig": { "isEnabled": true, "wetMix": 0.38, "roomSize": 0.84, "preDelayMs": 32.0, "damping": 0.36 },
+        "isSleepSession": false
+      },
+      {
+        "dayIndex": 9,
+        "title": { "zhHans": "第 9 日 · 星云无界收官", "en": "Day 9 · Boundless Horizon" },
+        "subtitle": { "zhHans": "自由觉察与日常携带平静", "en": "Carry luminous acoustic stillness into everyday life" },
+        "guidanceCopy": {
+          "zhHans": "九日练习至此圆满。D Lydian 漂移长音与轻微颂钵余韵交织出无边界的声景星海，愿这份定力随你步入每一天。",
+          "en": "Nine days complete. Orbital harmonics, bronze chime, and distant tide unite into a calm sanctuary you can step back into anytime."
+        },
+        "suggestedDurationMinutes": 25,
+        "layerSpecs": [
+          { "kind": "spaceDrone", "volume": 0.52, "pan": 0.0, "tone": 0.48 },
+          { "kind": "singingBowl", "volume": 0.42, "pan": 0.0, "tone": 0.50 },
+          { "kind": "oceanWaves", "volume": 0.34, "pan": 0.0, "tone": 0.40 }
+        ],
+        "reverbConfig": { "isEnabled": true, "wetMix": 0.38, "roomSize": 0.84, "preDelayMs": 32.0, "damping": 0.36 },
+        "isSleepSession": false
+      }
+    ]
+  },
+  {
+    "id": "insomnia_rescue_14",
+    "title": { "zhHans": "十四夜失眠修复", "en": "14-Night Insomnia Reset" },
+    "subtitle": { "zhHans": "两周系统性入睡条件反射重构与夜间神经安抚", "en": "Two-week acoustic conditioning protocol for chronic sleeplessness and late-night racing minds" },
+    "overviewCopy": {
+      "zhHans": "针对入睡潜伏期长、夜间易醒与熄灯焦虑人群设计。前七夜侧重声学环境隔离与躯体卸力，后七夜引入固定节律锚点与极低频脑波引导，逐步将床与平静入眠重新绑定。",
+      "en": "Built for prolonged sleep latency and 3 AM wakefulness. Week one wraps the bedroom in consistent masking and body release; week two deepens acoustic sleep cues and sub-4 Hz Delta entrainment."
+    },
+    "category": "sleep",
+    "accentHex": 6333636,
+    "scenarios": ["sleep", "relaxation"],
+    "days": [
+      {
+        "dayIndex": 1,
+        "title": { "zhHans": "第 1 夜 · 切断白昼余响", "en": "Night 1 · Closing the Gate" },
+        "subtitle": { "zhHans": "温润棕噪抹平环境落差", "en": "Warm brown noise seals the transition from screen glow to dark" },
+        "guidanceCopy": {
+          "zhHans": "关掉顶灯后立刻启动本夜声景。把双手机放回床头柜，只允许自己听着低沉稳态棕噪与远雨做八次缓慢长呼气。",
+          "en": "Start playback as soon as overhead lights click off. Leave notifications outside reach and trace eight long exhales into low brown noise and drizzle."
+        },
+        "suggestedDurationMinutes": 30,
+        "layerSpecs": [
+          { "kind": "brownNoise", "volume": 0.52, "pan": 0.0, "tone": 0.28 },
+          { "kind": "rain", "volume": 0.48, "pan": 0.0, "tone": 0.36 }
+        ],
+        "reverbConfig": { "isEnabled": true, "wetMix": 0.22, "roomSize": 0.44, "preDelayMs": 10.0, "damping": 0.70 },
+        "isSleepSession": true
+      },
+      {
+        "dayIndex": 2,
+        "title": { "zhHans": "第 2 夜 · 枕畔檐雨", "en": "Night 2 · Shelter Beneath Eaves" },
+        "subtitle": { "zhHans": "细密雨幕托住游走念头", "en": "Steady roof rain absorbs repetitive mental loops" },
+        "guidanceCopy": {
+          "zhHans": "每当大脑开始预演明天日程，轻轻对自己说「交由雨声暂存」，把关注力带回耳朵能捕捉到的最微小雨滴。",
+          "en": "Whenever tomorrow's to-do list rehearse in thought, silently place each item out in the rain and return to listening for tiny droplets."
+        },
+        "suggestedDurationMinutes": 30,
+        "layerSpecs": [
+          { "kind": "rain", "volume": 0.66, "pan": 0.0, "tone": 0.42 },
+          { "kind": "pinkNoise", "volume": 0.32, "pan": 0.0, "tone": 0.32 }
+        ],
+        "reverbConfig": { "isEnabled": true, "wetMix": 0.26, "roomSize": 0.50, "preDelayMs": 12.0, "damping": 0.66 },
+        "isSleepSession": true
+      },
+      {
+        "dayIndex": 3,
+        "title": { "zhHans": "第 3 夜 · 双肩沉坠术", "en": "Night 3 · Weighted Shoulders" },
+        "subtitle": { "zhHans": "在暖炉与风声里卸下肩颈硬度", "en": "Drop trapezius tension beside quiet timber embers" },
+        "guidanceCopy": {
+          "zhHans": "随木柴温和的噼啪声吸气，呼气时故意让双肩远离耳垂、贴向床垫，像两块冰块在室内炭火旁慢慢融平。",
+          "en": "On each quiet hearth crackle, exhale long enough to feel your collarbones widen and shoulders drift down away from your ears."
+        },
+        "suggestedDurationMinutes": 30,
+        "layerSpecs": [
+          { "kind": "campfire", "volume": 0.60, "pan": 0.0, "tone": 0.44 },
+          { "kind": "wind", "volume": 0.30, "pan": 0.0, "tone": 0.32 }
+        ],
+        "reverbConfig": { "isEnabled": true, "wetMix": 0.24, "roomSize": 0.46, "preDelayMs": 10.0, "damping": 0.68 },
+        "isSleepSession": true
+      },
+      {
+        "dayIndex": 4,
+        "title": { "zhHans": "第 4 夜 · 胸腹潮水节拍", "en": "Night 4 · Diaphragm Tide" },
+        "subtitle": { "zhHans": "把注意从头颅移回下腹部", "en": "Pull cognitive heat downward to the lower belly" },
+        "guidanceCopy": {
+          "zhHans": "一手轻放于肚脐上方。感受海浪涌上来时手掌略微抬升，潮退时腹壁柔和塌落，不必数秒，顺其自然。",
+          "en": "Rest one palm lightly below your ribs. Sense the gentle rise with each incoming swell and effortless release on the ebb."
+        },
+        "suggestedDurationMinutes": 35,
+        "layerSpecs": [
+          { "kind": "oceanWaves", "volume": 0.64, "pan": 0.0, "tone": 0.38 },
+          { "kind": "brownNoise", "volume": 0.34, "pan": 0.0, "tone": 0.28 }
+        ],
+        "reverbConfig": { "isEnabled": true, "wetMix": 0.36, "roomSize": 0.80, "preDelayMs": 28.0, "damping": 0.48 },
+        "isSleepSession": true
+      },
+      {
+        "dayIndex": 5,
+        "title": { "zhHans": "第 5 夜 · 安全心搏频率", "en": "Night 5 · Grounding Heartbeat" },
+        "subtitle": { "zhHans": "以生理低频减缓夜间警惕心律", "en": "Slow sinusoidal pulse calms sympathetic hyperarousal" },
+        "guidanceCopy": {
+          "zhHans": "失眠者常见「一躺下心跳加快」的警觉反射。这套极柔和的低切心跳将通过节奏同化，引领自律神经逐步撤下戒备。",
+          "en": "Lying down sometimes triggers sudden alertness. Let this warm low-passed physiological pulse gently pace your nervous system toward stillness."
+        },
+        "suggestedDurationMinutes": 35,
+        "layerSpecs": [
+          { "kind": "heartbeat", "volume": 0.62, "pan": 0.0, "tone": 0.32 },
+          { "kind": "pinkNoise", "volume": 0.38, "pan": 0.0, "tone": 0.28 }
+        ],
+        "reverbConfig": { "isEnabled": true, "wetMix": 0.24, "roomSize": 0.46, "preDelayMs": 10.0, "damping": 0.72 },
+        "isSleepSession": true
+      },
+      {
+        "dayIndex": 6,
+        "title": { "zhHans": "第 6 夜 · 远雷护城河", "en": "Night 6 · Storm Moat" },
+        "subtitle": { "zhHans": "用屋外的宏大天气衬托屋内安稳", "en": "Soft horizon thunder deepens indoor refuge" },
+        "guidanceCopy": {
+          "zhHans": "远方云层间低沉的雷鸣在人类进化深处代表着「此刻已在洞穴庇护之中」的安全暗示，把被角拉高一寸，放心闭目。",
+          "en": "Muffled distant thunder highlights how dry, sheltered, and unthreatened your bed is tonight. Pull the blanket snug and close your eyes."
+        },
+        "suggestedDurationMinutes": 35,
+        "layerSpecs": [
+          { "kind": "rain", "volume": 0.56, "pan": 0.0, "tone": 0.40 },
+          { "kind": "thunder", "volume": 0.44, "pan": 0.0, "tone": 0.30 },
+          { "kind": "brownNoise", "volume": 0.28, "pan": 0.0, "tone": 0.26 }
+        ],
+        "reverbConfig": { "isEnabled": true, "wetMix": 0.40, "roomSize": 0.86, "preDelayMs": 42.0, "damping": 0.54 },
+        "isSleepSession": true
+      },
+      {
+        "dayIndex": 7,
+        "title": { "zhHans": "第 7 夜 · 首周小结之夜", "en": "Night 7 · First-Week Anchor" },
+        "subtitle": { "zhHans": "用石涧虫鸣巩固半周条件反射", "en": "Consolidate week one with quiet brook and crickets" },
+        "guidanceCopy": {
+          "zhHans": "你已连续七天使用柔和声场陪睡。今夜在夏夜虫鸣与泉水中感受入睡之前的松软临界态，不急着评价入睡速度。",
+          "en": "Seven evenings complete. Rest inside midnight crickets and brook murmurs without judging how quickly sleep arrives."
+        },
+        "suggestedDurationMinutes": 35,
+        "layerSpecs": [
+          { "kind": "nightCrickets", "volume": 0.48, "pan": 0.0, "tone": 0.42 },
+          { "kind": "brookStream", "volume": 0.48, "pan": 0.0, "tone": 0.40 }
+        ],
+        "reverbConfig": { "isEnabled": true, "wetMix": 0.32, "roomSize": 0.68, "preDelayMs": 22.0, "damping": 0.52 },
+        "isSleepSession": true
+      },
+      {
+        "dayIndex": 8,
+        "title": { "zhHans": "第 8 夜 · 火车摇篮曲", "en": "Night 8 · Night Train Cradle" },
+        "subtitle": { "zhHans": "稳定钢轨四拍节奏催生困意", "en": "Monotonous rail rhythm invites effortless drowsiness" },
+        "guidanceCopy": {
+          "zhHans": "老式卧铺车厢有规律的「咯噔-咯噔」轻颤是天然的睡眠钟摆。想象自己只是一位乘客，终点站有人负责到站叫醒。",
+          "en": "Steady steel-rail cadence gently rocks anxious control loose—you are only the passenger tonight; tomorrow is held elsewhere."
+        },
+        "suggestedDurationMinutes": 40,
+        "layerSpecs": [
+          { "kind": "steamTrain", "volume": 0.60, "pan": 0.0, "tone": 0.38 },
+          { "kind": "brownNoise", "volume": 0.30, "pan": 0.0, "tone": 0.28 }
+        ],
+        "reverbConfig": { "isEnabled": true, "wetMix": 0.18, "roomSize": 0.36, "preDelayMs": 8.0, "damping": 0.72 },
+        "isSleepSession": true
+      },
+      {
+        "dayIndex": 9,
+        "title": { "zhHans": "第 9 夜 · 万米黑夜巡航", "en": "Night 9 · High-Altitude Hush" },
+        "subtitle": { "zhHans": "高频滚降加压客舱声幕", "en": "High-cut fuselage cushion for noisy apartments" },
+        "guidanceCopy": {
+          "zhHans": "若深夜偶有街道或邻里声响，机舱声幕加上 5 Hz Theta 微波将有效拉平突兀瞬态音，保护浅睡不被打断。",
+          "en": "Soft cabin ambience paired with 5 Hz Theta smooths abrupt street spikes so early light sleep stays uninterrupted."
+        },
+        "suggestedDurationMinutes": 40,
+        "layerSpecs": [
+          { "kind": "airplaneCabin", "volume": 0.58, "pan": 0.0, "tone": 0.34 },
+          { "kind": "binauralBeats", "volume": 0.28, "pan": 0.0, "tone": 0.28, "binauralCarrierHz": 136.0, "binauralBeatHz": 5.0 }
+        ],
+        "reverbConfig": { "isEnabled": false, "wetMix": 0.0, "roomSize": 0.42, "preDelayMs": 10.0, "damping": 0.65 },
+        "isSleepSession": true
+      },
+      {
+        "dayIndex": 10,
+        "title": { "zhHans": "第 10 夜 · 铜铃松弛耳际", "en": "Night 10 · Distant Bell Stillness" },
+        "subtitle": { "zhHans": "极稀疏风铃拓展梦前空间感", "en": "Sparse evening chimes soften mental edges" },
+        "guidanceCopy": {
+          "zhHans": "每一声极轻的铜铃都间隔极长，给你留出足够的空白去感受空气安静沉降，呼吸几乎悄无声息。",
+          "en": "Long intervals between distant chime tones leave spacious silence for your breathing to turn nearly weightless."
+        },
+        "suggestedDurationMinutes": 40,
+        "layerSpecs": [
+          { "kind": "windChimes", "volume": 0.34, "pan": 0.0, "tone": 0.46 },
+          { "kind": "rain", "volume": 0.46, "pan": 0.0, "tone": 0.36 },
+          { "kind": "brownNoise", "volume": 0.34, "pan": 0.0, "tone": 0.26 }
+        ],
+        "reverbConfig": { "isEnabled": true, "wetMix": 0.38, "roomSize": 0.80, "preDelayMs": 30.0, "damping": 0.50 },
+        "isSleepSession": true
+      },
+      {
+        "dayIndex": 11,
+        "title": { "zhHans": "第 11 夜 · 深空微光漂流", "en": "Night 11 · Orbiting Stillness" },
+        "subtitle": { "zhHans": "无重力长音松开肌肉微紧绷", "en": "Zero-gravity synth drone melts subtle pelvic and neck holding" },
+        "guidanceCopy": {
+          "zhHans": "感受小腿与骨盆在床面上的真实重量，随着深空合成器缓缓漂移，仿佛引力此刻替你扛起了全部支撑任务。",
+          "en": "Feel the honest weight of calves and hips against bedding—let slow orbital pads hold your body while gravity does the work."
+        },
+        "suggestedDurationMinutes": 40,
+        "layerSpecs": [
+          { "kind": "spaceDrone", "volume": 0.52, "pan": 0.0, "tone": 0.38 },
+          { "kind": "binauralBeats", "volume": 0.28, "pan": 0.0, "tone": 0.26, "binauralCarrierHz": 128.0, "binauralBeatHz": 4.0 }
+        ],
+        "reverbConfig": { "isEnabled": true, "wetMix": 0.42, "roomSize": 0.88, "preDelayMs": 38.0, "damping": 0.45 },
+        "isSleepSession": true
+      },
+      {
+        "dayIndex": 12,
+        "title": { "zhHans": "第 12 夜 · 颂钵夜航", "en": "Night 12 · Bronze Sanctuary" },
+        "subtitle": { "zhHans": "温暖低频钵声收敛夜醒焦虑", "en": "Warm bronze harmonics soothe midnight awakenings" },
+        "guidanceCopy": {
+          "zhHans": "即便半夜醒来，也切忌看手机时间。保持双眼微合，重新轻点这套颂钵与心搏声景，让躯体记起前十一夜的安全路径。",
+          "en": "If you stir at 3 AM, resist checking the clock. Keep eyelids heavy and let familiar bronze tones re-anchor your sleep reflex."
+        },
+        "suggestedDurationMinutes": 45,
+        "layerSpecs": [
+          { "kind": "singingBowl", "volume": 0.46, "pan": 0.0, "tone": 0.42 },
+          { "kind": "heartbeat", "volume": 0.44, "pan": 0.0, "tone": 0.30 },
+          { "kind": "brownNoise", "volume": 0.34, "pan": 0.0, "tone": 0.24 }
+        ],
+        "reverbConfig": { "isEnabled": true, "wetMix": 0.32, "roomSize": 0.68, "preDelayMs": 20.0, "damping": 0.56 },
+        "isSleepSession": true
+      },
+      {
+        "dayIndex": 13,
+        "title": { "zhHans": "第 13 夜 · 暗夜极低频", "en": "Night 13 · Sub-Bass Dusk" },
+        "subtitle": { "zhHans": "2.2 Hz 超慢 Delta 波深潜", "en": "2.2 Hz Delta entrainment under dark ocean mist" },
+        "guidanceCopy": {
+          "zhHans": "高频明亮度压低至近乎丝绒触感。2.2 Hz 超低差频与深海涌浪共同将脑电牵引至高质量慢波休息期。",
+          "en": "Velvet high-cut ocean waves paired with 2.2 Hz Delta tones invite deep slow-wave restoration."
+        },
+        "suggestedDurationMinutes": 45,
+        "layerSpecs": [
+          { "kind": "oceanWaves", "volume": 0.54, "pan": 0.0, "tone": 0.30 },
+          { "kind": "brownNoise", "volume": 0.46, "pan": 0.0, "tone": 0.22 },
+          { "kind": "binauralBeats", "volume": 0.28, "pan": 0.0, "tone": 0.22, "binauralCarrierHz": 110.0, "binauralBeatHz": 2.2 }
+        ],
+        "reverbConfig": { "isEnabled": true, "wetMix": 0.28, "roomSize": 0.58, "preDelayMs": 16.0, "damping": 0.68 },
+        "isSleepSession": true
+      },
+      {
+        "dayIndex": 14,
+        "title": { "zhHans": "第 14 夜 · 安眠闭环收官", "en": "Night 14 · Restful Habit Sealed" },
+        "subtitle": { "zhHans": "两周仪式圆满巩固，自然入梦", "en": "Fourteen nights complete—trust your sleep rhythm" },
+        "guidanceCopy": {
+          "zhHans": "十四夜修复课程圆满收官。你的听觉已与安全熄灯仪式建立稳固联结，今后只需开启夜幕雨声与柔和棕噪，身体便知道该回家安睡了。",
+          "en": "Fourteen nights complete. Your nervous system now recognizes quiet brown rain as the doorway home to deep, natural sleep."
+        },
+        "suggestedDurationMinutes": 45,
+        "layerSpecs": [
+          { "kind": "rain", "volume": 0.54, "pan": 0.0, "tone": 0.34 },
+          { "kind": "brownNoise", "volume": 0.44, "pan": 0.0, "tone": 0.24 },
+          { "kind": "binauralBeats", "volume": 0.26, "pan": 0.0, "tone": 0.24, "binauralCarrierHz": 112.0, "binauralBeatHz": 2.5 }
+        ],
+        "reverbConfig": { "isEnabled": true, "wetMix": 0.24, "roomSize": 0.46, "preDelayMs": 10.0, "damping": 0.68 },
+        "isSleepSession": true
+      }
+    ]
+  },
+  {
+    "id": "creative_flow_7",
+    "title": { "zhHans": "七日灵感深潜", "en": "7-Day Creative Flow" },
+    "subtitle": { "zhHans": "激发写作、设计与代码构思的非压迫性灵感声场", "en": "Non-intrusive acoustic rooms tuned for ideation, sketching, writing, and synthesis" },
+    "overviewCopy": {
+      "zhHans": "创作不需要高压紧绷的冲刺，而需要自由联想与深度推敲的交替空间。本计划按七天分别构建画室微光、雨天书店、深夜列车与极光思维场，护送创意从发散走向成型。",
+      "en": "Original work thrives on oscillation between open wondering and crisp execution. Seven acoustic rooms span coffee bars, rainy timber lofts, night rails, and 12 Hz Alpha-Beta bridges."
+    },
+    "category": "focus",
+    "accentHex": 14848341,
+    "scenarios": ["creative", "deepFocus", "reading"],
+    "days": [
+      {
+        "dayIndex": 1,
+        "title": { "zhHans": "第 1 日 · 白纸与雨窗", "en": "Day 1 · Blank Page & Glass" },
+        "subtitle": { "zhHans": "消除动笔畏难的柔和工作室微雨", "en": "Gentle storefront drizzle melts first-sentence hesitation" },
+        "guidanceCopy": {
+          "zhHans": "在咖啡香与细雨节律中先写下粗糙草稿，允许前十五分钟不追求完美表达，只让思路像水流一样流动起来。",
+          "en": "Draft freely beneath storefront rain and mild café buzz—give yourself permission to write an imperfect first page."
+        },
+        "suggestedDurationMinutes": 30,
+        "layerSpecs": [
+          { "kind": "rain", "volume": 0.56, "pan": 0.0, "tone": 0.52 },
+          { "kind": "cafeAmbience", "volume": 0.40, "pan": 0.0, "tone": 0.50 }
+        ],
+        "reverbConfig": { "isEnabled": true, "wetMix": 0.22, "roomSize": 0.44, "preDelayMs": 10.0, "damping": 0.60 },
+        "isSleepSession": false
+      },
+      {
+        "dayIndex": 2,
+        "title": { "zhHans": "第 2 日 · 林溪自由联想", "en": "Day 2 · Brook Associations" },
+        "subtitle": { "zhHans": "大自然微变细节刺激横向联结", "en": "Natural brook variation sparks lateral synthesis" },
+        "guidanceCopy": {
+          "zhHans": "气泡上浮与林鸟偶尔鸣啼带来轻微且愉悦的感官新鲜度，特别适合绘制脑图、梳理产品原型或探索结构隐喻。",
+          "en": "Organic brook bursts and birdsong keep attention supple for mind-mapping, wireframing, and conceptual leaps."
+        },
+        "suggestedDurationMinutes": 35,
+        "layerSpecs": [
+          { "kind": "brookStream", "volume": 0.58, "pan": 0.0, "tone": 0.58 },
+          { "kind": "morningBirds", "volume": 0.42, "pan": 0.0, "tone": 0.56 }
+        ],
+        "reverbConfig": { "isEnabled": true, "wetMix": 0.28, "roomSize": 0.62, "preDelayMs": 18.0, "damping": 0.46 },
+        "isSleepSession": false
+      },
+      {
+        "dayIndex": 3,
+        "title": { "zhHans": "第 3 日 · 木屋构筑骨架", "en": "Day 3 · Timber Architecture" },
+        "subtitle": { "zhHans": "钟摆与火光带来笃定结构感", "en": "Clockwork cadence and hearth warmth anchor deep structuring" },
+        "guidanceCopy": {
+          "zhHans": "把昨天发散的草图收束成清晰章节或系统模块。老钟的稳定嘀嗒声会在不施压的情况下维持精准进度意识。",
+          "en": "Condense scattered sketches into crisp modules. Quiet pendulum clicks provide steady cadence without timer anxiety."
+        },
+        "suggestedDurationMinutes": 45,
+        "layerSpecs": [
+          { "kind": "campfire", "volume": 0.54, "pan": 0.0, "tone": 0.52 },
+          { "kind": "vintageClock", "volume": 0.36, "pan": 0.0, "tone": 0.50 },
+          { "kind": "pinkNoise", "volume": 0.22, "pan": 0.0, "tone": 0.38 }
+        ],
+        "reverbConfig": { "isEnabled": true, "wetMix": 0.22, "roomSize": 0.42, "preDelayMs": 10.0, "damping": 0.66 },
+        "isSleepSession": false
+      },
+      {
+        "dayIndex": 4,
+        "title": { "zhHans": "第 4 日 · 12 Hz 桥梁波段", "en": "Day 4 · 12 Hz Flow Bridge" },
+        "subtitle": { "zhHans": "Alpha 与低 Beta 交界的高产创作窗", "en": "Sweet spot between imaginative ease and clean execution" },
+        "guidanceCopy": {
+          "zhHans": "12 Hz 正处于轻松顿悟与清晰执行之间。搭配均匀高空舱内声底，连续推敲核心创作作品四十五分钟。",
+          "en": "12 Hz sits cleanly on the ridge between relaxed insight and sharp execution—ride fifty focused minutes of pure making."
+        },
+        "suggestedDurationMinutes": 45,
+        "layerSpecs": [
+          { "kind": "airplaneCabin", "volume": 0.52, "pan": 0.0, "tone": 0.44 },
+          { "kind": "binauralBeats", "volume": 0.34, "pan": 0.0, "tone": 0.38, "binauralCarrierHz": 205.0, "binauralBeatHz": 12.0 }
+        ],
+        "reverbConfig": { "isEnabled": false, "wetMix": 0.0, "roomSize": 0.45, "preDelayMs": 10.0, "damping": 0.55 },
+        "isSleepSession": false
+      },
+      {
+        "dayIndex": 5,
+        "title": { "zhHans": "第 5 日 · 远行列车推演", "en": "Day 5 · Rolling Revisions" },
+        "subtitle": { "zhHans": "旅途视野下的深度打磨", "en": "Review drafts with fresh detachment along night rails" },
+        "guidanceCopy": {
+          "zhHans": "创作进入中段删改最容易审美疲劳。借蒸汽列车的移动空间感拉开心理距离，带着客观眼光重新修剪细节。",
+          "en": "Mid-project editing benefits from psychological distance. Let steady train cadence refresh your editorial lens."
+        },
+        "suggestedDurationMinutes": 50,
+        "layerSpecs": [
+          { "kind": "steamTrain", "volume": 0.60, "pan": 0.0, "tone": 0.46 },
+          { "kind": "rain", "volume": 0.36, "pan": 0.0, "tone": 0.40 }
+        ],
+        "reverbConfig": { "isEnabled": true, "wetMix": 0.18, "roomSize": 0.36, "preDelayMs": 8.0, "damping": 0.70 },
+        "isSleepSession": false
+      },
+      {
+        "dayIndex": 6,
+        "title": { "zhHans": "第 6 日 · 极光美学精修", "en": "Day 6 · Polar Polish" },
+        "subtitle": { "zhHans": "宽阔音场助力全局审美统合", "en": "Spacious orbital pads for holistic visual and prose polish" },
+        "guidanceCopy": {
+          "zhHans": "打开大空间混响的太空长音与稀疏风铃，在不受琐碎杂音惊扰的宏大感官尺度下统筹全作质感与节奏。",
+          "en": "Wide orbital textures and distant chimes elevate attention from isolated lines to overall proportion and grace."
+        },
+        "suggestedDurationMinutes": 50,
+        "layerSpecs": [
+          { "kind": "spaceDrone", "volume": 0.50, "pan": 0.0, "tone": 0.46 },
+          { "kind": "windChimes", "volume": 0.28, "pan": 0.0, "tone": 0.58 }
+        ],
+        "reverbConfig": { "isEnabled": true, "wetMix": 0.38, "roomSize": 0.84, "preDelayMs": 32.0, "damping": 0.38 },
+        "isSleepSession": false
+      },
+      {
+        "dayIndex": 7,
+        "title": { "zhHans": "第 7 日 · 终稿交付庆典", "en": "Day 7 · Ship & Celebrate" },
+        "subtitle": { "zhHans": "15 Hz 清醒定稿并留出余韵", "en": "Clean 15 Hz Beta focus to polish and release" },
+        "guidanceCopy": {
+          "zhHans": "用最后一轮 60 分钟稳重输出完成验收与打包发布。完成后记得停下来喝一杯水，认可这七天悄然生长出来的作品。",
+          "en": "Finish final QA, export, and publish with poised 15 Hz Beta focus—then step back and honor a week of real creative craft."
+        },
+        "suggestedDurationMinutes": 60,
+        "layerSpecs": [
+          { "kind": "pinkNoise", "volume": 0.42, "pan": 0.0, "tone": 0.44 },
+          { "kind": "rain", "volume": 0.44, "pan": 0.0, "tone": 0.50 },
+          { "kind": "binauralBeats", "volume": 0.30, "pan": 0.0, "tone": 0.38, "binauralCarrierHz": 220.0, "binauralBeatHz": 15.0 }
+        ],
+        "reverbConfig": { "isEnabled": true, "wetMix": 0.16, "roomSize": 0.38, "preDelayMs": 8.0, "damping": 0.62 },
+        "isSleepSession": false
+      }
+    ]
+  },
+  {
+    "id": "burnout_recovery_10",
+    "title": { "zhHans": "十日过载减压", "en": "10-Day Burnout Unwind" },
+    "subtitle": { "zhHans": "从高压信息过载退潮，温和重建身心能量蓄水池", "en": "Gentle ten-day nervous system decompression after prolonged overload and screen fatigue" },
+    "overviewCopy": {
+      "zhHans": "连轴转之后最忌强迫自己立刻效率翻倍。十天全程无硬性产出考核，借自然潮汐、温暖炉火、生理心搏与渐进松弛引导，把超载运转的感官系统缓慢放回低功耗修复区。",
+      "en": "After intense sprints, pushing harder backfires. Ten gentle days combine woodland water, hearth warmth, and Alpha-Theta restoration so chronic nervous fatigue can safely recede."
+    },
+    "category": "restoration",
+    "accentHex": 9220512,
+    "scenarios": ["relaxation", "sleep", "meditation"],
+    "days": [
+      {
+        "dayIndex": 1,
+        "title": { "zhHans": "第 1 日 · 允许暂停键", "en": "Day 1 · Permission to Pause" },
+        "subtitle": { "zhHans": "十五分钟彻底远离信息流", "en": "Fifteen minutes away from feeds and decisions" },
+        "guidanceCopy": {
+          "zhHans": "今天不列任何待办。只是把电脑合上，让粉红噪音和轻雨替你把外部催促感隔在门外十五分钟。",
+          "en": "Close your laptop without opening another list. Let pink masking and cool rain hold the doorway shut for fifteen quiet minutes."
+        },
+        "suggestedDurationMinutes": 15,
+        "layerSpecs": [
+          { "kind": "pinkNoise", "volume": 0.42, "pan": 0.0, "tone": 0.36 },
+          { "kind": "rain", "volume": 0.52, "pan": 0.0, "tone": 0.44 }
+        ],
+        "reverbConfig": { "isEnabled": true, "wetMix": 0.24, "roomSize": 0.46, "preDelayMs": 10.0, "damping": 0.64 },
+        "isSleepSession": false
+      },
+      {
+        "dayIndex": 2,
+        "title": { "zhHans": "第 2 日 · 热茶与屋檐", "en": "Day 2 · Tea Beneath the Eaves" },
+        "subtitle": { "zhHans": "用感官微小愉悦替代焦虑刷屏", "en": "Replace restless scrolling with tactile warmth" },
+        "guidanceCopy": {
+          "zhHans": "泡一杯温水或热茶握在手里。听窗外风铃偶尔叮咚和微雨落水，专注于手心温度与喉间温润十五分钟。",
+          "en": "Hold a warm mug between both palms and listen to rain and chimes—trading doom-scrolling for honest warmth."
+        },
+        "suggestedDurationMinutes": 18,
+        "layerSpecs": [
+          { "kind": "windChimes", "volume": 0.40, "pan": 0.0, "tone": 0.52 },
+          { "kind": "brookStream", "volume": 0.46, "pan": 0.0, "tone": 0.46 }
+        ],
+        "reverbConfig": { "isEnabled": true, "wetMix": 0.28, "roomSize": 0.58, "preDelayMs": 16.0, "damping": 0.52 },
+        "isSleepSession": false
+      },
+      {
+        "dayIndex": 3,
+        "title": { "zhHans": "第 3 日 · 海岸退潮呼吸", "en": "Day 3 · Ebb Tide Exhale" },
+        "subtitle": { "zhHans": "将紧咬的牙关随海浪松开", "en": "Let clenched jaw tension drain outward with the surf" },
+        "guidanceCopy": {
+          "zhHans": "过载时人常不自觉紧绷面颊。每次海浪声回落时，悄悄让上下牙齿保持两毫米空隙，舌根放松平铺。",
+          "en": "Overload hides inside clenched jaws. On each receding wave, soften the hinge of your jaw and let your tongue rest wide."
+        },
+        "suggestedDurationMinutes": 20,
+        "layerSpecs": [
+          { "kind": "oceanWaves", "volume": 0.64, "pan": 0.0, "tone": 0.44 },
+          { "kind": "wind", "volume": 0.26, "pan": 0.0, "tone": 0.36 }
+        ],
+        "reverbConfig": { "isEnabled": true, "wetMix": 0.36, "roomSize": 0.80, "preDelayMs": 28.0, "damping": 0.44 },
+        "isSleepSession": false
+      },
+      {
+        "dayIndex": 4,
+        "title": { "zhHans": "第 4 日 · 炉火抱膝停歇", "en": "Day 4 · Fireside Refuge" },
+        "subtitle": { "zhHans": "允许自己暂时只做最小维持", "en": "Restore emotional warmth around a timber hearth" },
+        "guidanceCopy": {
+          "zhHans": "疲惫不是懒惰，而是系统在请求维修窗口。坐在噼啪木火声里休息二十分钟，什么也不证明。",
+          "en": "Exhaustion is not laziness; it is an engineered maintenance window. Rest twenty minutes beside hearth embers with nothing to prove."
+        },
+        "suggestedDurationMinutes": 20,
+        "layerSpecs": [
+          { "kind": "campfire", "volume": 0.62, "pan": 0.0, "tone": 0.48 },
+          { "kind": "brownNoise", "volume": 0.32, "pan": 0.0, "tone": 0.30 }
+        ],
+        "reverbConfig": { "isEnabled": true, "wetMix": 0.24, "roomSize": 0.46, "preDelayMs": 10.0, "damping": 0.68 },
+        "isSleepSession": false
+      },
+      {
+        "dayIndex": 5,
+        "title": { "zhHans": "第 5 日 · 9 Hz 温柔修复波", "en": "Day 5 · 9 Hz Alpha Repair" },
+        "subtitle": { "zhHans": "降下交感皮质醇节律", "en": "Alpha stillness easing cortisol peaks after long weeks" },
+        "guidanceCopy": {
+          "zhHans": "9 Hz Alpha 节拍配合幽静颂钵，协助长期高压的大脑卸载多任务警戒模式，让思绪重新变得完整缓慢。",
+          "en": "9 Hz Alpha harmonics blended with singing bowls disengage hyper-vigilant multitasking so mind turns spacious again."
+        },
+        "suggestedDurationMinutes": 22,
+        "layerSpecs": [
+          { "kind": "singingBowl", "volume": 0.54, "pan": 0.0, "tone": 0.48 },
+          { "kind": "binauralBeats", "volume": 0.30, "pan": 0.0, "tone": 0.34, "binauralCarrierHz": 180.0, "binauralBeatHz": 9.0 }
+        ],
+        "reverbConfig": { "isEnabled": true, "wetMix": 0.36, "roomSize": 0.78, "preDelayMs": 26.0, "damping": 0.42 },
+        "isSleepSession": false
+      },
+      {
+        "dayIndex": 6,
+        "title": { "zhHans": "第 6 日 · 午后小睡补觉", "en": "Day 6 · Midday Restoration" },
+        "subtitle": { "zhHans": "不设闹钟焦虑的廿分钟闭目", "en": "Twenty minutes of quiet cabin rest" },
+        "guidanceCopy": {
+          "zhHans": "即便没有真睡着，闭眼听完二十分钟机舱护航低鸣也能显著降低前额叶耗能，起身时先坐稳三十秒。",
+          "en": "Even without deep sleep, twenty closed-eye minutes under cabin quiet restore prefrontal bandwidth significantly."
+        },
+        "suggestedDurationMinutes": 20,
+        "layerSpecs": [
+          { "kind": "airplaneCabin", "volume": 0.56, "pan": 0.0, "tone": 0.38 },
+          { "kind": "pinkNoise", "volume": 0.26, "pan": 0.0, "tone": 0.34 }
+        ],
+        "reverbConfig": { "isEnabled": false, "wetMix": 0.0, "roomSize": 0.45, "preDelayMs": 10.0, "damping": 0.60 },
+        "isSleepSession": true
+      },
+      {
+        "dayIndex": 7,
+        "title": { "zhHans": "第 7 日 · 林鸟自然复苏", "en": "Day 7 · Woodland Renewal" },
+        "subtitle": { "zhHans": "轻盈自然生机慢慢回流", "en": "Fresh birdsong signaling rising vitality" },
+        "guidanceCopy": {
+          "zhHans": "到了第七日，内心多半已不再像最初那样麻木焦灼。听见林间雀跃鸟鸣与溪流时，顺便把窗口推开通风十分钟。",
+          "en": "By day seven, emotional numbness begins to thaw. Listen to woodland dawn birds while cracking a window for crisp fresh air."
+        },
+        "suggestedDurationMinutes": 20,
+        "layerSpecs": [
+          { "kind": "morningBirds", "volume": 0.56, "pan": 0.0, "tone": 0.60 },
+          { "kind": "brookStream", "volume": 0.52, "pan": 0.0, "tone": 0.56 }
+        ],
+        "reverbConfig": { "isEnabled": true, "wetMix": 0.28, "roomSize": 0.62, "preDelayMs": 20.0, "damping": 0.42 },
+        "isSleepSession": false
+      },
+      {
+        "dayIndex": 8,
+        "title": { "zhHans": "第 8 日 · 倾听自身心搏", "en": "Day 8 · Somatic Kindness" },
+        "subtitle": { "zhHans": "像照顾挚友般善待疲惫身体", "en": "Treat your own nervous system with quiet kindness" },
+        "guidanceCopy": {
+          "zhHans": "听着安心心跳与远雨，默默感谢这副身体熬过了前阵子的高强度运行。今天只完成最重要的一两件小事即可。",
+          "en": "Listen to calm heartbeat pulses and thank your body for carrying you through heavy weeks—keep today's list deliberately short."
+        },
+        "suggestedDurationMinutes": 22,
+        "layerSpecs": [
+          { "kind": "heartbeat", "volume": 0.54, "pan": 0.0, "tone": 0.36 },
+          { "kind": "rain", "volume": 0.44, "pan": 0.0, "tone": 0.40 }
+        ],
+        "reverbConfig": { "isEnabled": true, "wetMix": 0.24, "roomSize": 0.48, "preDelayMs": 12.0, "damping": 0.62 },
+        "isSleepSession": false
+      },
+      {
+        "dayIndex": 9,
+        "title": { "zhHans": "第 9 日 · 夏虫安眠加固", "en": "Day 9 · Deep Night Consolidation" },
+        "subtitle": { "zhHans": "夜晚充分修复是明日清醒前提", "en": "Deep evening recovery before resuming full pace" },
+        "guidanceCopy": {
+          "zhHans": "比平日提前半小时上床。让田野虫鸣与柔和 6 Hz Theta 陪你平稳滑入早睡，为第 10 天的轻装重启蓄电。",
+          "en": "Turn in thirty minutes early tonight. Field crickets and 6 Hz Theta escort you smoothly into restorative sleep."
+        },
+        "suggestedDurationMinutes": 30,
+        "layerSpecs": [
+          { "kind": "nightCrickets", "volume": 0.48, "pan": 0.0, "tone": 0.42 },
+          { "kind": "binauralBeats", "volume": 0.28, "pan": 0.0, "tone": 0.30, "binauralCarrierHz": 144.0, "binauralBeatHz": 6.0 }
+        ],
+        "reverbConfig": { "isEnabled": true, "wetMix": 0.34, "roomSize": 0.72, "preDelayMs": 24.0, "damping": 0.54 },
+        "isSleepSession": true
+      },
+      {
+        "dayIndex": 10,
+        "title": { "zhHans": "第 10 日 · 轻盈重启清晨", "en": "Day 10 · Fresh Departure" },
+        "subtitle": { "zhHans": "带着边界感重新起航", "en": "Step forward paced, grounded, and clear" },
+        "guidanceCopy": {
+          "zhHans": "十日减压至此收官。不必立刻全速狂奔，学着用更从容的配速守护好「每天留白 20 分钟」的声景安全屋。",
+          "en": "Ten days of unwinding complete. Keep a non-negotiable twenty-minute acoustic refuge inside every busy week ahead."
+        },
+        "suggestedDurationMinutes": 20,
+        "layerSpecs": [
+          { "kind": "morningBirds", "volume": 0.48, "pan": 0.0, "tone": 0.58 },
+          { "kind": "wind", "volume": 0.30, "pan": 0.0, "tone": 0.48 },
+          { "kind": "singingBowl", "volume": 0.38, "pan": 0.0, "tone": 0.52 }
+        ],
+        "reverbConfig": { "isEnabled": true, "wetMix": 0.32, "roomSize": 0.70, "preDelayMs": 22.0, "damping": 0.44 },
+        "isSleepSession": false
+      }
+    ]
+  },
+  {
+    "id": "morning_clarity_6",
+    "title": { "zhHans": "六晨清醒唤醒", "en": "6-Morning Clarity Ritual" },
+    "subtitle": { "zhHans": "用清晨林溪、钟声与 Alpha 波开启无焦虑的头脑序幕", "en": "Ten to fifteen mindful minutes before opening messages, replacing rush with quiet intention" },
+    "overviewCopy": {
+      "zhHans": "早起第一小时往往决定了全天的情绪基准线。连续六个清晨在刷手机之前点亮这套声学晨礼，用亮澈林鸟、清泉水声与 10~14 Hz 温和唤醒频率，建立不慌不忙的上午起步质感。",
+      "en": "Your first hour sets the tone for everything after. Before reading notifications, spend six mornings beside woodland streams, crisp wind chimes, and gentle Alpha awakening rhythms."
+    },
+    "category": "mindfulness",
+    "accentHex": 14138972,
+    "scenarios": ["meditation", "nature", "deepFocus"],
+    "days": [
+      {
+        "dayIndex": 1,
+        "title": { "zhHans": "第 1 晨 · 窗边晨雾与鸟", "en": "Morning 1 · Mist & Songbirds" },
+        "subtitle": { "zhHans": "不急着看未读消息的十分钟", "en": "Ten clear minutes before touching notifications" },
+        "guidanceCopy": {
+          "zhHans": "起床喝一杯温水后坐下十分钟。让清晨鸟鸣成为今天耳朵收到的第一则消息，只思考今日最想呵护好的一件事。",
+          "en": "Sip warm water and sit for ten minutes. Let woodland songbirds be the very first message your mind receives today."
+        },
+        "suggestedDurationMinutes": 10,
+        "layerSpecs": [
+          { "kind": "morningBirds", "volume": 0.62, "pan": 0.0, "tone": 0.64 },
+          { "kind": "wind", "volume": 0.28, "pan": 0.0, "tone": 0.52 }
+        ],
+        "reverbConfig": { "isEnabled": true, "wetMix": 0.28, "roomSize": 0.64, "preDelayMs": 20.0, "damping": 0.42 },
+        "isSleepSession": false
+      },
+      {
+        "dayIndex": 2,
+        "title": { "zhHans": "第 2 晨 · 石涧清流洗耳", "en": "Morning 2 · Crisp Brook" },
+        "subtitle": { "zhHans": "清澈流水声驱散残余睡意", "en": "Sparkling mountain creek clears lingering grogginess" },
+        "guidanceCopy": {
+          "zhHans": "感受清凉水声中的细碎气泡光泽，做六次挺直脊柱的深吸气，让肺尖充满清晨清新气息。",
+          "en": "Breathe tall into cool brook clarity—six full inhales filling your upper ribs before stepping into the morning."
+        },
+        "suggestedDurationMinutes": 12,
+        "layerSpecs": [
+          { "kind": "brookStream", "volume": 0.64, "pan": 0.0, "tone": 0.66 },
+          { "kind": "morningBirds", "volume": 0.36, "pan": 0.0, "tone": 0.60 }
+        ],
+        "reverbConfig": { "isEnabled": true, "wetMix": 0.26, "roomSize": 0.56, "preDelayMs": 16.0, "damping": 0.44 },
+        "isSleepSession": false
+      },
+      {
+        "dayIndex": 3,
+        "title": { "zhHans": "第 3 晨 · 铜铃定神三问", "en": "Morning 3 · Three Bell Questions" },
+        "subtitle": { "zhHans": "用疏朗铃音厘清今日优先级", "en": "Copper chimes framing today's top priority" },
+        "guidanceCopy": {
+          "zhHans": "每一次廊檐铜铃轻响时默念今天唯一必须做对的事。减去多余枝蔓，今天便不会沦为被动救火。",
+          "en": "On each distant chime, name the single task that truly moves today forward—trimming noisy busywork early."
+        },
+        "suggestedDurationMinutes": 12,
+        "layerSpecs": [
+          { "kind": "windChimes", "volume": 0.52, "pan": 0.0, "tone": 0.64 },
+          { "kind": "rain", "volume": 0.36, "pan": 0.0, "tone": 0.52 }
+        ],
+        "reverbConfig": { "isEnabled": true, "wetMix": 0.32, "roomSize": 0.68, "preDelayMs": 22.0, "damping": 0.46 },
+        "isSleepSession": false
+      },
+      {
+        "dayIndex": 4,
+        "title": { "zhHans": "第 4 晨 · 10 Hz 清晨聚焦", "en": "Morning 4 · 10 Hz Awakening" },
+        "subtitle": { "zhHans": "温和 Alpha 节拍稳定晨间脑清醒", "en": "Poised Alpha tone transitioning gently into deep work" },
+        "guidanceCopy": {
+          "zhHans": "10 Hz 稳定清明却全无紧张压迫感，搭配微弱颂钵泛音，非常适合直接顺势滑入早间第一轮黄金专注时段。",
+          "en": "10 Hz Alpha alongside gentle singing bowls delivers quiet alertness without caffeine jitters—glide straight into morning work."
+        },
+        "suggestedDurationMinutes": 15,
+        "layerSpecs": [
+          { "kind": "singingBowl", "volume": 0.44, "pan": 0.0, "tone": 0.54 },
+          { "kind": "binauralBeats", "volume": 0.32, "pan": 0.0, "tone": 0.40, "binauralCarrierHz": 200.0, "binauralBeatHz": 10.0 }
+        ],
+        "reverbConfig": { "isEnabled": true, "wetMix": 0.30, "roomSize": 0.65, "preDelayMs": 20.0, "damping": 0.42 },
+        "isSleepSession": false
+      },
+      {
+        "dayIndex": 5,
+        "title": { "zhHans": "第 5 晨 · 晨光咖啡桌", "en": "Morning 5 · Sunlit Café Prep" },
+        "subtitle": { "zhHans": "恰到好处的人文温度激活行动感", "en": "Warm café hum and espresso steam awaken kinetic ease" },
+        "guidanceCopy": {
+          "zhHans": "伴随咖啡馆的隐约杯盏轻碰声与清晰时钟刻度，写下今天上午前三步具体可执行动作，立刻迈出第一步。",
+          "en": "Sketch your top three morning steps beside porcelain espresso hum and clockwork precision, then begin immediately."
+        },
+        "suggestedDurationMinutes": 15,
+        "layerSpecs": [
+          { "kind": "cafeAmbience", "volume": 0.54, "pan": 0.0, "tone": 0.58 },
+          { "kind": "vintageClock", "volume": 0.32, "pan": 0.0, "tone": 0.52 }
+        ],
+        "reverbConfig": { "isEnabled": true, "wetMix": 0.20, "roomSize": 0.42, "preDelayMs": 10.0, "damping": 0.60 },
+        "isSleepSession": false
+      },
+      {
+        "dayIndex": 6,
+        "title": { "zhHans": "第 6 晨 · 全速启航日出", "en": "Morning 6 · Clear Daybreak Launch" },
+        "subtitle": { "zhHans": "海岸日出与 14 Hz 积极清明共振", "en": "Coastal surf and 14 Hz Beta launch you into the day" },
+        "guidanceCopy": {
+          "zhHans": "六晨仪式的最后一天，面向明亮开阔的海岸涛声与 14 Hz 清晰频率，带着丰沛笃定的掌控感推开今日大门。",
+          "en": "Day six complete: ocean tide and crisp 14 Hz focus align clarity and quiet determination for everything ahead."
+        },
+        "suggestedDurationMinutes": 15,
+        "layerSpecs": [
+          { "kind": "oceanWaves", "volume": 0.56, "pan": 0.0, "tone": 0.58 },
+          { "kind": "morningBirds", "volume": 0.36, "pan": 0.0, "tone": 0.60 },
+          { "kind": "binauralBeats", "volume": 0.28, "pan": 0.0, "tone": 0.42, "binauralCarrierHz": 216.0, "binauralBeatHz": 14.0 }
+        ],
+        "reverbConfig": { "isEnabled": true, "wetMix": 0.32, "roomSize": 0.72, "preDelayMs": 22.0, "damping": 0.40 },
+        "isSleepSession": false
+      }
+    ]
+  },
+  {
+    "id": "commute_sanctuary_7",
+    "title": { "zhHans": "七日通勤降噪", "en": "7-Day Commute Sanctuary" },
+    "subtitle": { "zhHans": "把地铁、航班与流动途中的碎片时间变为声学保护舱", "en": "Turn noisy transit—subways, trains, and flights—into private mobile reading and focus pods" },
+    "overviewCopy": {
+      "zhHans": "通勤噪音往往消耗掉一天最初与最后的耐心。七套针对车厢低频轰鸣与人流噪点设计的频谱屏蔽组合，帮你戴上耳机便在人群中瞬间建起个人安静半径。",
+      "en": "Transit noise drains mental battery before work even begins. Seven broadband masking blends counteract subway rumble, chatter, and cabin buzz so every trip becomes calm reading or pause time."
+    },
+    "category": "focus",
+    "accentHex": 7711678,
+    "scenarios": ["commute", "reading", "deepFocus"],
+    "days": [
+      {
+        "dayIndex": 1,
+        "title": { "zhHans": "第 1 程 · 粉红防噪耳罩", "en": "Trip 1 · Pink Acoustic Seal" },
+        "subtitle": { "zhHans": "柔和掩蔽车厢尖锐人声频段", "en": "Mask sharp station chatter with warm broadband pink noise" },
+        "guidanceCopy": {
+          "zhHans": "戴上耳机不要立刻把音量开得震耳。让粉红噪音配合细雨温和覆盖中高频人声峰值，站定扶好扶手闭目十分钟。",
+          "en": "Keep playback gentle rather than loud—warm pink noise paired with steady rain cleanly covers sharp speech peaks in crowded cars."
+        },
+        "suggestedDurationMinutes": 20,
+        "layerSpecs": [
+          { "kind": "pinkNoise", "volume": 0.58, "pan": 0.0, "tone": 0.42 },
+          { "kind": "rain", "volume": 0.46, "pan": 0.0, "tone": 0.48 }
+        ],
+        "reverbConfig": { "isEnabled": false, "wetMix": 0.0, "roomSize": 0.45, "preDelayMs": 10.0, "damping": 0.60 },
+        "isSleepSession": false
+      },
+      {
+        "dayIndex": 2,
+        "title": { "zhHans": "第 2 程 · 把地铁听成蒸汽列车", "en": "Trip 2 · Vintage Express Mindset" },
+        "subtitle": { "zhHans": "顺应车体震动把喧嚣浪漫化", "en": "Turn mechanical rail rattle into unhurried vintage travel" },
+        "guidanceCopy": {
+          "zhHans": "既然车厢本身就有低沉节律，不如叠加温暖老式火车音景，在脑海里把自己切换成正在穿越雨夜草原的长途旅人。",
+          "en": "Instead of fighting carriage motion, blend warm steam-train cadence over it and turn mundane transit into unhurried reading time."
+        },
+        "suggestedDurationMinutes": 25,
+        "layerSpecs": [
+          { "kind": "steamTrain", "volume": 0.66, "pan": 0.0, "tone": 0.46 },
+          { "kind": "brownNoise", "volume": 0.28, "pan": 0.0, "tone": 0.34 }
+        ],
+        "reverbConfig": { "isEnabled": true, "wetMix": 0.16, "roomSize": 0.34, "preDelayMs": 8.0, "damping": 0.70 },
+        "isSleepSession": false
+      },
+      {
+        "dayIndex": 3,
+        "title": { "zhHans": "第 3 程 · 阅读隔音窗帘", "en": "Trip 3 · Transit Reading Room" },
+        "subtitle": { "zhHans": "电子书与播客之前的纯文字专注幕", "en": "Crisp white and brown noise blanket for reading in crowds" },
+        "guidanceCopy": {
+          "zhHans": "棕噪镇住低频刹车与发动轰鸣，少许白噪抹平周边碎语，打开一本书安稳读完两章，到站时心态依然松弛。",
+          "en": "Brown spectrum absorbs brake rumble while light white noise smooths nearby chatter—read two calm chapters door to door."
+        },
+        "suggestedDurationMinutes": 25,
+        "layerSpecs": [
+          { "kind": "brownNoise", "volume": 0.56, "pan": 0.0, "tone": 0.38 },
+          { "kind": "whiteNoise", "volume": 0.24, "pan": 0.0, "tone": 0.44 }
+        ],
+        "reverbConfig": { "isEnabled": false, "wetMix": 0.0, "roomSize": 0.45, "preDelayMs": 10.0, "damping": 0.60 },
+        "isSleepSession": false
+      },
+      {
+        "dayIndex": 4,
+        "title": { "zhHans": "第 4 程 · 万米静音巡航", "en": "Trip 4 · Flight Shield" },
+        "subtitle": { "zhHans": "长途高铁与飞机上的稳定隔声幕", "en": "Smooth fuselage tone for trains and flights" },
+        "guidanceCopy": {
+          "zhHans": "恒定的涡扇气流白幕能大幅降低旅途空间幽闭焦虑，配合 11 Hz 轻松警觉波段，很适合审阅方案或构思邮件回复。",
+          "en": "Pressurized cabin acoustics neutralize travel restlessness alongside 11 Hz Alpha ease—ideal for reviewing notes on the move."
+        },
+        "suggestedDurationMinutes": 35,
+        "layerSpecs": [
+          { "kind": "airplaneCabin", "volume": 0.64, "pan": 0.0, "tone": 0.40 },
+          { "kind": "binauralBeats", "volume": 0.28, "pan": 0.0, "tone": 0.34, "binauralCarrierHz": 200.0, "binauralBeatHz": 11.0 }
+        ],
+        "reverbConfig": { "isEnabled": false, "wetMix": 0.0, "roomSize": 0.45, "preDelayMs": 10.0, "damping": 0.60 },
+        "isSleepSession": false
+      },
+      {
+        "dayIndex": 5,
+        "title": { "zhHans": "第 5 程 · 归途卸压咖啡馆", "en": "Trip 5 · Evening Unwind Café" },
+        "subtitle": { "zhHans": "把下班路变成工作与生活的缓冲闸", "en": "Acoustic airlock between work demands and evening home" },
+        "guidanceCopy": {
+          "zhHans": "下班路上让雨夜咖啡馆与轻微钟表声把白天未尽的急切情绪缓缓消化干净，推开家门前还自己一份平和笑意。",
+          "en": "Use the ride home as a decompression airlock—rainy espresso bar ambience lets work urgency fade before your front door."
+        },
+        "suggestedDurationMinutes": 25,
+        "layerSpecs": [
+          { "kind": "cafeAmbience", "volume": 0.54, "pan": 0.0, "tone": 0.48 },
+          { "kind": "rain", "volume": 0.44, "pan": 0.0, "tone": 0.42 }
+        ],
+        "reverbConfig": { "isEnabled": true, "wetMix": 0.20, "roomSize": 0.40, "preDelayMs": 10.0, "damping": 0.64 },
+        "isSleepSession": false
+      },
+      {
+        "dayIndex": 6,
+        "title": { "zhHans": "第 6 程 · 站台风铃站立冥想", "en": "Trip 6 · Standing Stillness" },
+        "subtitle": { "zhHans": "拥挤早高峰中不焦躁的五到十五分钟", "en": "Hold unhurried balance even standing in rush hour" },
+        "guidanceCopy": {
+          "zhHans": "就算没有座位也无妨。双脚等距站稳微曲膝盖，听溪流与铜铃交替流淌，感受重心下沉而不被周遭急躁传染。",
+          "en": "No seat required—keep knees soft, breath low, and let copper chimes over brook flow steady your center amid crowds."
+        },
+        "suggestedDurationMinutes": 15,
+        "layerSpecs": [
+          { "kind": "brookStream", "volume": 0.56, "pan": 0.0, "tone": 0.52 },
+          { "kind": "windChimes", "volume": 0.36, "pan": 0.0, "tone": 0.58 }
+        ],
+        "reverbConfig": { "isEnabled": true, "wetMix": 0.28, "roomSize": 0.60, "preDelayMs": 18.0, "damping": 0.50 },
+        "isSleepSession": false
+      },
+      {
+        "dayIndex": 7,
+        "title": { "zhHans": "第 7 程 · 孤岛级终极降噪舱", "en": "Trip 7 · Sanctuary Capsule" },
+        "subtitle": { "zhHans": "全频段屏蔽叠合极光星海保护", "en": "Full-spectrum storm shield plus cosmic quiet" },
+        "guidanceCopy": {
+          "zhHans": "第七日组合深海棕噪、暴雨细幕与深空长音，哪怕最喧嚣的枢纽换乘，你依然拥有随时开启的随身声屿护盾。",
+          "en": "Seven days complete. Deep brown noise, rain curtain, and cosmic drone ensure your calm travels effortlessly with you anywhere."
+        },
+        "suggestedDurationMinutes": 30,
+        "layerSpecs": [
+          { "kind": "brownNoise", "volume": 0.48, "pan": 0.0, "tone": 0.34 },
+          { "kind": "rain", "volume": 0.50, "pan": 0.0, "tone": 0.46 },
+          { "kind": "spaceDrone", "volume": 0.34, "pan": 0.0, "tone": 0.42 }
+        ],
+        "reverbConfig": { "isEnabled": true, "wetMix": 0.26, "roomSize": 0.54, "preDelayMs": 14.0, "damping": 0.58 },
+        "isSleepSession": false
+      }
+    ]
+  }
+]

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>com.apple.security.app-sandbox</key>
+	<true/>
+	<key>com.apple.security.files.user-selected.read-write</key>
+	<true/>
+	<key>com.apple.security.network.client</key>
+	<true/>
+	<key>com.apple.security.device.audio-input</key>
+	<true/>
+	<!-- 注：iCloud 容器与 Associated Domains 需在 project.yml 配置真实 DEVELOPMENT_TEAM 并绑定 Provisioning Profile 后于发行版开启；本地 Ad-Hoc 构建默认保持纯 Sandbox + 用户文件直存边界。 -->
+</dict>
+</plist>

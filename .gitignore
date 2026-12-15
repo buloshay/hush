@@ -1,0 +1,44 @@
+# macOS & IDE
+.DS_Store
+*.swp
+*.swo
+.idea/
+.vscode/
+
+# Xcode / Swift / Build artifacts
+build/
+.build/
+DerivedData/
+.swiftpm/
+Pods/
+*.xcarchive/
+*.xcresult/
+*.app/
+*.dSYM/
+*.ipa
+*.o
+*.a
+**/xcuserdata/
+*.xcuserstate
+*.moved-aside
+
+# Logs & Agent / Gauntlet heavy build/capture caches
+*.log
+.agy/
+.gemini-task/
+.gemini-briefs/
+.qa_screenshots/
+.gauntlet/DerivedData/
+.gauntlet/captures/
+.gauntlet/sim_captures/
+.gauntlet/blind/
+.gauntlet/blind_pairs/
+.gauntlet/blind_packets/
+.gauntlet/blind_eval/
+.gauntlet/bar/
+.gauntlet/bar_reference/
+.gauntlet/benchmarks/
+.gauntlet/screenshots/
+.gauntlet/logs/
+.gauntlet/appicon/
+.gauntlet/*.log

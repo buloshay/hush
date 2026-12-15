@@ -1,0 +1,982 @@
+[
+  {
+    "id": "help_start_first_mix",
+    "category": "gettingStarted",
+    "title": { "zhHans": "30 秒打造你的第一套专属声景", "en": "Craft Your First Soundscape in 30 Seconds" },
+    "summary": { "zhHans": "从混音台唤醒声层、微调声像与音色明暗，一键保存为个人专属声景。", "en": "Turn on layers, shape brightness and stereo panning, and save your first custom mix." },
+    "diagramKind": "layerMixerTopology",
+    "keywords": ["混音", "入门", "声层", "mixer", "start", "onboarding", "soundscape"],
+    "relatedArticleIDs": ["help_start_themes_overview", "help_mix_spatial_dsp"],
+    "sections": [
+      {
+        "heading": { "zhHans": "1. 挑选 2~3 个互补频段声源", "en": "1. Pair Complementary Frequency Bands" },
+        "body": {
+          "zhHans": "建议先点亮「白噪音 / 粉噪 / 深棕噪」中的低频或中频垫底声层（约 35%~50% 音量），再叠加「夜雨」或「风铃」等纹理声源营造空间感。",
+          "en": "Start with a warm base layer like Brown or Pink Noise at 35–50% volume, then layer crisp natural textures like Rain or Wind Chimes."
+        },
+        "tip": { "zhHans": "单层超过 3 路时可适当微调左右 Pan 声像，减少中置声道互相遮蔽。", "en": "Pan secondary layers slightly left or right when stacking 3+ tracks." }
+      },
+      {
+        "heading": { "zhHans": "2. 调节音色明暗与总空间混响", "en": "2. Shape Tone Warmth and Room Reverb" },
+        "body": {
+          "zhHans": "拖动声层卡片内的 Tone 推子可将高频压柔或提亮；点击顶部「空间混响」可把所有声层送入同一间真实立体声大厅。",
+          "en": "Slide the Tone knob warmer for sleeping or brighter for alert focus, and enable global Schroeder Reverb to place layers in one cohesive room."
+        },
+        "tip": null
+      },
+      {
+        "heading": { "zhHans": "3. 一键收藏与长按合并", "en": "3. Save & Stack Presets" },
+        "body": {
+          "zhHans": "点击主控制台右上角保存图标即可沉淀为自定义声景；长按任意声景库卡片还可以将新配方叠加到当前运行中的混音之上。",
+          "en": "Tap Save on the master console to archive your recipe, or long-press any library card to blend another preset into the active mix."
+        },
+        "tip": null
+      }
+    ]
+  },
+  {
+    "id": "help_start_themes_overview",
+    "category": "gettingStarted",
+    "title": { "zhHans": "四套全链路视觉主题与桌面图标切换", "en": "Four Custom Visual Themes & Alternate App Icons" },
+    "summary": { "zhHans": "了解夜幕声屿、晨雾微光、苔原森林与水墨留白四套皮肤的配色、控件形态差异与实时切换方式。", "en": "Explore Nocturnal Atelier, Dawn Mist, Tundral Moss, and Ink Wash control styles." },
+    "diagramKind": "themeMorphologyMatrix",
+    "keywords": ["主题", "外观", "夜幕", "水墨", "图标", "theme", "dark", "light", "icon"],
+    "relatedArticleIDs": ["help_start_first_mix", "help_iap_tiers_comparison"],
+    "sections": [
+      {
+        "heading": { "zhHans": "四套主题各具独立的几何控件灵魂", "en": "Distinct Control Morphologies per Theme" },
+        "body": {
+          "zhHans": "「夜幕声屿」与「苔原森林」专为夜间低刺激设计，搭配金属机械滑块或生物发光孢子推子；「晨雾微光」与「水墨留白」为清晨与桌面高采光环境打造，提供宣纸留白与朱砂印章刻画。",
+          "en": "Nocturnal Atelier and Tundral Moss protect night-time eyes with brushed faders and organic spores, while Dawn Mist and Ink Wash bring daylight paper clarity."
+        },
+        "tip": { "zhHans": "在「我的 > 视觉主题中心」可零重启瞬切，同时更换桌面应用图标。", "en": "Switch themes instantly from Profile > Theme Center and optionally sync the Home Screen icon." }
+      },
+      {
+        "heading": { "zhHans": "跟随系统快捷键随心切换", "en": "Instant Keyboard & Menu Switching" },
+        "body": {
+          "zhHans": "在 iPad 与 Mac 上，可按 ⌘⇧T 直达主题中心，或在 macOS 顶部「视图 > 视觉主题」菜单内直接勾选。",
+          "en": "On iPad and Mac, press ⌘⇧T to jump straight to Theme Center or pick themes directly from View > Visual Theme."
+        },
+        "tip": null
+      },
+      {
+        "heading": { "zhHans": "零暗沉过曝辅助功能保障", "en": "Accessible Contrast Calibration" },
+        "body": {
+          "zhHans": "四套主题全部对正文与高光进行了对比度校验，并在开启「减少动态效果」时自动收敛光晕缩放振幅。",
+          "en": "All four palettes maintain legible contrast and honor Reduce Motion automatically."
+        },
+        "tip": null
+      }
+    ]
+  },
+  {
+    "id": "help_start_bilingual_switch",
+    "category": "gettingStarted",
+    "title": { "zhHans": "系统跟随与零重启中英双语切换", "en": "System Language & Live Bilingual Switching" },
+    "summary": { "zhHans": "无需前往系统设置重启 App，在应用内随时热切换简体中文或英文界面与故事文案。", "en": "Switch UI, soundscapes, courses, and stories between Chinese and English without restarting." },
+    "diagramKind": "bilingualPipeline",
+    "keywords": ["语言", "中文", "英文", "切换", "language", "bilingual", "english", "chinese"],
+    "relatedArticleIDs": ["help_start_themes_overview", "help_multi_mac_menus"],
+    "sections": [
+      {
+        "heading": { "zhHans": "三档语言模式即时生效", "en": "Three Live Language Modes" },
+        "body": {
+          "zhHans": "进入「我的 > 全局设置 > 界面语言」，可在「跟随系统」「简体中文」「English」三项间自由切换。所有按钮、声源标签、疗愈课程与 PDF 导出同步更新。",
+          "en": "Choose System Default, Simplified Chinese, or English in Settings. Labels, sound cards, and generated PDF reports adapt instantaneously."
+        },
+        "tip": null
+      },
+      {
+        "heading": { "zhHans": "双语内容包本地离线驱动", "en": "Offline Bilingual Content Packs" },
+        "body": {
+          "zhHans": "全部 28 套以上声景、24 篇故事脚本、9 套疗愈计划与 28 篇帮助文档均内置完整双语本地存储，飞行模式下也能完整阅读。",
+          "en": "Every soundscape, bedtime story, curriculum, and help guide lives locally offline in complete bilingual pairs."
+        },
+        "tip": null
+      },
+      {
+        "heading": { "zhHans": "PDF 导出同步适配当前语言", "en": "Language-Matched PDF Reports" },
+        "body": {
+          "zhHans": "无论生成周报还是年度回顾 PDF，导出页面会自动使用你当前选择的语言与视觉主题配色。",
+          "en": "Weekly, Monthly, and Year-in-Review PDF reports render using both your active language and theme palette."
+        },
+        "tip": null
+      }
+    ]
+  },
+  {
+    "id": "help_start_shortcuts_overview",
+    "category": "gettingStarted",
+    "title": { "zhHans": "外接键盘快捷键与一触速查表", "en": "External Keyboard Shortcuts & Quick Cheat Sheet" },
+    "summary": { "zhHans": "汇总播放控制、工作区切换、节拍器调速、成长档案与共创市场的核心键盘组合。", "en": "Master playback, workspace switching, BPM nudging, growth hub, and co-creation shortcuts." },
+    "diagramKind": "keyboardMapLayout",
+    "keywords": ["快捷键", "键盘", "菜单", "shortcut", "keyboard", "command"],
+    "relatedArticleIDs": ["help_multi_ipad_split_drag", "help_multi_mac_menus"],
+    "sections": [
+      {
+        "heading": { "zhHans": "高频核心快捷键一览", "en": "Essential Keystrokes" },
+        "body": {
+          "zhHans": "⌘ Space 播放/暂停声景；⌘ . 淡出停止；⌘⇧M 一键全静音；⌘1~⌘8 切换工作室/专注/统计/可视化/对比/节拍/电台/声浴；⌘⇧E 打开声景共创市场；⌘⇧G 打开成长中心；⌘⇧L 浏览四季内容。",
+          "en": "⌘ Space toggles playback, ⌘ . fades out, ⌘⇧M mutes all tracks, ⌘1–⌘8 switch views, ⌘⇧E opens Market, ⌘⇧G opens Focus Growth, and ⌘⇧L opens Seasonal Showcase."
+        },
+        "tip": { "zhHans": "随时按下 ⌘/ 打开互动式快捷键速查卡片并可直接在列表中试运行命令。", "en": "Press ⌘/ anytime for an interactive shortcuts overlay." }
+      },
+      {
+        "heading": { "zhHans": "冲突检测与零撞车架构", "en": "Conflict-Free Command Catalog" },
+        "body": {
+          "zhHans": "全应用超过 30 条命令均收口在统一目录中，保证 iPad 外接键盘与 macOS 原生菜单栏始终零撞车、状态同步勾选。",
+          "en": "Every shortcut lives inside one central catalog ensuring synchronized checkmarks and zero collision between iPadOS and macOS."
+        },
+        "tip": null
+      },
+      {
+        "heading": { "zhHans": "全键盘焦点导航", "en": "Full Keyboard Tab Navigation" },
+        "body": {
+          "zhHans": "无需鼠标即可通过 Tab / 方向键在混音滑块、卡片与设置开关间顺畅跳转操作。",
+          "en": "Navigate faders, cards, and switches seamlessly with keyboard focus rings."
+        },
+        "tip": null
+      }
+    ]
+  },
+  {
+    "id": "help_mix_spatial_dsp",
+    "category": "soundscapeMixing",
+    "title": { "zhHans": "声音设计实验室与三段参量 EQ / DSP 链", "en": "Sound Design Lab, 3-Band EQ & Channel DSP Chain" },
+    "summary": { "zhHans": "深入使用每路声源的 4 维宏参数、三段参量均衡、软拐点压缩与 HRTF 双耳空间宽度调节。", "en": "Sculpt individual layers using macro synthesis parameters, parametric EQ, dynamics, and binaural width." },
+    "diagramKind": "dspSignalChain",
+    "keywords": ["DSP", "均衡器", "EQ", "压缩", "空间", "混响", "声源", "声音设计"],
+    "relatedArticleIDs": ["help_start_first_mix", "help_mix_share_code_protocol"],
+    "sections": [
+      {
+        "heading": { "zhHans": "零堆分配实时音频处理链", "en": "Zero-Allocation Real-Time Signal Chain" },
+        "body": {
+          "zhHans": "每一条活跃声层都会依次通过独立的三段参量 EQ（低架 + 中频峰谷 + 高架）、平滑噪声门与软拐点压缩器，随后进入基于 ITD/ILD 的双耳空间化器与全局混响发送母线。",
+          "en": "Each channel flows cleanly through its own 3-band EQ, smooth gate/compressor, and HRTF-inspired ITD/ILD spatializer before feeding the global reverb bus."
+        },
+        "tip": { "zhHans": "想让夜雨声退到耳后不挡住人声思维，可适当衰减 1.2kHz 中频 2~3dB 并提高 Reverb Send。", "en": "Cut 1.2kHz slightly and raise Reverb Send to tuck rainfall softly behind reading thoughts." }
+      },
+      {
+        "heading": { "zhHans": "4 维声音宏参数与自建声音保存", "en": "4-Axis Synthesis Macros & Custom Voices" },
+        "body": {
+          "zhHans": "在工作室顶部点击「声音设计」，可对任何发声引擎调节专属微观材质参数并保存为独立自定义声音卡，可重复拖入任何混音槽位。",
+          "en": "Open Sound Design to tweak synthesis timbre textures per engine and save reusable custom voice cards."
+        },
+        "tip": null
+      },
+      {
+        "heading": { "zhHans": "主总线防爆音软限幅器", "en": "Master Soft-Clipping Safety" },
+        "body": {
+          "zhHans": "即使同时拉满多轨高音量，主输出末级仍配备隔直滤波器与 tanh 软饱和限幅保护，避免突兀数字削波。",
+          "en": "Even when stacking high-gain layers, the master bus applies DC blocking and gentle saturation limiting."
+        },
+        "tip": null
+      }
+    ]
+  },
+  {
+    "id": "help_mix_share_code_protocol",
+    "category": "soundscapeMixing",
+    "title": { "zhHans": "HUSH1- 分享码如何零服务端完整传递配方", "en": "How HUSH1- Share Codes Exchange Mixes Offline" },
+    "summary": { "zhHans": "解析紧凑二进制编码、zlib 压缩、CRC-32 防篡改校验及遇到同 ID 声景冲突时的三种策略。", "en": "Understand binary packing, zlib compression, CRC-32 validation, and conflict merge strategies." },
+    "diagramKind": "shareCodeEnvelope",
+    "keywords": ["HUSH1", "分享码", "口令", "导入", "CRC", "冲突", "remix", "share", "code"],
+    "relatedArticleIDs": ["help_mix_spatial_dsp", "help_mix_remix_attribution"],
+    "sections": [
+      {
+        "heading": { "zhHans": "一根口令保留所有细粒度声学调音", "en": "Full Fidelity Inside One Compact String" },
+        "body": {
+          "zhHans": "生成分享码时，App 会把全部声层种类、音量、Pan、双耳频率、通道 DSP、全局混响与署名链压缩打包为 `HUSH1-...` 文本。既可通过剪贴板直贴，也能整段发给朋友带说明文字一起发送——导入器会自动提取口令本体。",
+          "en": "Share codes pack layers, panning, binaural offsets, channel DSP, reverb, and attribution via zlib + CRC-32 into `HUSH1-...` strings—safe to paste with surrounding message prose."
+        },
+        "tip": { "zhHans": "若提示 CRC-32 完整性校验失败，通常是聊天工具折行或漏选了末尾 2~3 个字符，重新完整复制即可。", "en": "A CRC-32 error usually means trailing characters were clipped during selection—re-copy the full token." }
+      },
+      {
+        "heading": { "zhHans": "同 ID 冲突的三种安全解决选项", "en": "Three Safe ID Conflict Strategies" },
+        "body": {
+          "zhHans": "当导入配方与本地已有声景 ID 相同时，可在弹窗底部切换「保留两者另存新副本」「非破坏性合并声层」或「覆盖现有自定义声景」。涉及系统内置声景时，App 强制保护内置原版不被覆盖。",
+          "en": "When an ID already exists locally, pick Keep Both Copy, Merge Layers, or Replace Custom Mix. Built-in presets are always protected from overwrite."
+        },
+        "tip": null
+      },
+      {
+        "heading": { "zhHans": "100% 离线零账户云端上传", "en": "100% Local Exchange" },
+        "body": {
+          "zhHans": "整个分享、解码、验证流程完全在本地设备内存执行，不连接任何第三方服务器或收集你的作品统计。",
+          "en": "Encoding and validation execute strictly on-device with zero remote upload."
+        },
+        "tip": null
+      }
+    ]
+  },
+  {
+    "id": "help_mix_remix_attribution",
+    "category": "soundscapeMixing",
+    "title": { "zhHans": "声景共创市场与 Remix 署名传承链", "en": "Co-Creation Market & Remix Provenance Chain" },
+    "summary": { "zhHans": "在探索中心浏览 5 大双语策展专题与 16 套精选配方，试听、收藏或点击「复制为我的」保留原作署名二创。", "en": "Audition 16 curated market presets across 5 collections, bookmark favorites, and remix with lineage." },
+    "diagramKind": "shareCodeEnvelope",
+    "keywords": ["市场", "共创", "Remix", "署名", "改编", "收藏", "market", "curated"],
+    "relatedArticleIDs": ["help_mix_share_code_protocol", "help_focus_seasonal_pack"],
+    "sections": [
+      {
+        "heading": { "zhHans": "即时不破坏原声场的实时试听", "en": "Instant Live Auditioning" },
+        "body": {
+          "zhHans": "点击市场列表内的「试听」将立即驱动主合成引擎奏出多轨混音效果，确认合耳意后再点击「导入」落库或点「Remix」生成个人改编版。",
+          "en": "Tap Audition to preview any listing live through the procedural audio engine before saving or remixing."
+        },
+        "tip": null
+      },
+      {
+        "heading": { "zhHans": "保留跨代创作血缘", "en": "Preserved Multi-Generation Attribution" },
+        "body": {
+          "zhHans": "通过「复制为我的 (Remix)」派生出的作品会携带原作名称、原作者署名及迭代代数（如第 2 代 Remix），再分享给好友时会一同写在 `HUSH1-` 署名条内。",
+          "en": "Remixing increments the lineage generation and keeps the original creator credited across future HUSH1 share codes."
+        },
+        "tip": null
+      },
+      {
+        "heading": { "zhHans": "三路排序与按声源筛选", "en": "Three Sort Modes & Source Filtering" },
+        "body": {
+          "zhHans": "支持按「最受欢迎 / 最新发布 / 最多改编」排序，也可以筛选具体合集、场景或仅看个人本地收藏清单。",
+          "en": "Sort listings by Popular, Newest, or Most Remixed, or filter down to saved favorites."
+        },
+        "tip": null
+      }
+    ]
+  },
+  {
+    "id": "help_mix_offline_export",
+    "category": "soundscapeMixing",
+    "title": { "zhHans": "离线高保真渲染导出 WAV 与 M4A 音频", "en": "Offline High-Fidelity WAV & M4A Audio Export" },
+    "summary": { "zhHans": "在不中断前台实时播放的前提下，使用离屏音频图渲染 1~30 分钟的纯净环境声混音母带。", "en": "Render 1–30 minute lossless WAV or AAC M4A soundscapes offline without interrupting playback." },
+    "diagramKind": "dspSignalChain",
+    "keywords": ["导出", "WAV", "M4A", "音频", "export", "offline", "render"],
+    "relatedArticleIDs": ["help_mix_spatial_dsp", "help_data_backup_format"],
+    "sections": [
+      {
+        "heading": { "zhHans": "独立离线引擎不打扰正在听的声音", "en": "Isolated Offline Render Graph" },
+        "body": {
+          "zhHans": "「离线导出」通过隔离的 `AVAudioEngine` 手动离线渲染模式（Offline Manual Rendering）精确计算每一帧波形与混响，速度远快于实听等待且不占用前景输出。",
+          "en": "Offline export runs in an isolated manual-rendering engine faster than real time without disturbing live audio."
+        },
+        "tip": null
+      },
+      {
+        "heading": { "zhHans": "选择 32-bit Float WAV 或轻巧 M4A", "en": "Choose Lossless WAV or Compact M4A" },
+        "body": {
+          "zhHans": "需要进一步剪辑或专业配音推荐无损 WAV；用于车机、播客背景或手机分享建议选择高效率 M4A (AAC)。",
+          "en": "Pick WAV for DAW mastering or compressed M4A for portable listening and sharing."
+        },
+        "tip": { "zhHans": "导出进行中随时支持点击取消，不留损坏半成品缓存。", "en": "Cancel renders at any step cleanly without leaving orphaned files." }
+      },
+      {
+        "heading": { "zhHans": "支持首尾自动淡入淡出收口", "en": "Smooth Fade-In & Fade-Out Tails" },
+        "body": {
+          "zhHans": "生成文件自动在片头加入平滑淡入、片尾加入柔和渐弱收束，循环播放更耐听。",
+          "en": "Exported audio automatically includes smooth fade-in and fade-out boundaries."
+        },
+        "tip": null
+      }
+    ]
+  },
+  {
+    "id": "help_focus_pomodoro_sleep",
+    "category": "focusAndSleep",
+    "title": { "zhHans": "专注番茄钟与独立渐弱睡眠定时器", "en": "Focus Pomodoro Timer & Independent Sleep Fade" },
+    "summary": { "zhHans": "配合灵动岛实时倒计时、完成钵铃提示与不中断音乐的双模式渐弱助眠。", "en": "Pair live lock-screen countdowns, completion chimes, and gentle sleep fades." },
+    "diagramKind": "focusScoreFourAxes",
+    "keywords": ["专注", "番茄钟", "睡眠", "定时", "淡出", "timer", "focus", "sleep"],
+    "relatedArticleIDs": ["help_focus_score_growth", "help_focus_seasonal_pack"],
+    "sections": [
+      {
+        "heading": { "zhHans": "专注于当前时段而不锁死声景选择", "en": "Flexible Soundscape Switching Mid-Focus" },
+        "body": {
+          "zhHans": "开启番茄钟后可随时切换背景声景或微调单层音量，计时结束后引擎会自动轻敲一记程序化铜钵完成音（不突然断音），并在统计中落盘记录。",
+          "en": "Adjust active layers freely while a timer runs; completion triggers a gentle synthesized chime and logs your session."
+        },
+        "tip": null
+      },
+      {
+        "heading": { "zhHans": "独立睡眠定时支持电台与声浴跨界托管", "en": "Shared Sleep Timer Across Radio & Sound Bath" },
+        "body": {
+          "zhHans": "睡眠渐弱曲线会在最后几分钟内平缓收低全部增益并最终停止音频引擎释权，也可在每日混音电台或声浴中共用定时开关。",
+          "en": "The standalone sleep controller smoothly tapers volume across Radio, Studio, and Sound Bath modes before releasing audio."
+        },
+        "tip": null
+      },
+      {
+        "heading": { "zhHans": "锁屏小组件与灵动岛同步进度", "en": "Live Activities & Widgets" },
+        "body": {
+          "zhHans": "支持在锁屏与灵动岛直接查看剩余时间并一键暂停、继续或停止。",
+          "en": "Pause, resume, or end sessions straight from the lock screen Live Activity."
+        },
+        "tip": null
+      }
+    ]
+  },
+  {
+    "id": "help_focus_score_growth",
+    "category": "focusAndSleep",
+    "title": { "zhHans": "理解 0~100 专注评分、10 阶称号与每周目标", "en": "Understanding Focus Score, 10 Ranks & Weekly Goals" },
+    "summary": { "zhHans": "拆解四大评分维度的算法配比、权重预设切换、Lv.1「初闻声屿」到 Lv.10 成长体系与确定性周报。", "en": "Learn how the 4D Focus Score weights, XP caps, rank ladder, and weekly insight rules work." },
+    "diagramKind": "focusScoreFourAxes",
+    "keywords": ["专注评分", "成长", "等级", "称号", "周目标", "洞察", "score", "growth", "xp", "goal"],
+    "relatedArticleIDs": ["help_focus_year_in_review", "help_focus_pomodoro_sleep"],
+    "sections": [
+      {
+        "heading": { "zhHans": "四维评估拒绝只看绝对时长", "en": "Four Orthogonal Dimensions Beyond Raw Hours" },
+        "body": {
+          "zhHans": "「专注评分」按「会话完成度 35% + 连胜稳定性 25% + 时长结构弹性 20% + 声景探索度 20%」合成。你可在成长中心切换「稳健冲刺」或「声景探索」两套调优权重，立即重算曲线与评分。",
+          "en": "Focus Score blends Completion (35%), Streak Cadence (25%), Duration Variety (20%), and Exploration (20%). Switch weight presets anytime in the Focus Growth hub."
+        },
+        "tip": { "zhHans": "单次超长打卡触发软饱和与 XP 封顶，保证长久稳定推进而非刷数字。", "en": "Per-session XP caps keep rank progression sustainable and immune to extreme duration spikes." }
+      },
+      {
+        "heading": { "zhHans": "Lv.1「初闻声屿」→ Lv.10「声屿主理人」", "en": "10 Poetic Ranks from First Ripple to Sanctuary Master" },
+        "body": {
+          "zhHans": "每完成一次专注、呼吸、节拍练习、声浴、自建声景或周目标都能积攒透明可查的 XP，跨级瞬间弹出多边形图腾庆贺界面并记录进成就收藏馆矩阵。",
+          "en": "Earn transparent XP across focus, breathing, rhythm, sound bath, custom recipes, and achieved weeks, unlocking 10 geometric badges."
+        },
+        "tip": null
+      },
+      {
+        "heading": { "zhHans": "自定义每周目标与靶向周洞察", "en": "Custom Weekly Targets & Deterministic Insights" },
+        "body": {
+          "zhHans": "自由设定每周分钟数、活跃天与轮次目标；规则引擎结合你与上周的环比差值及最短板维度给出具体可执行改善建议，并融入三页高清 PDF。",
+          "en": "Set custom weekly minutes/days/rounds and review deterministic week-over-week highlights plus actionable suggestions."
+        },
+        "tip": null
+      }
+    ]
+  },
+  {
+    "id": "help_focus_year_in_review",
+    "category": "focusAndSleep",
+    "title": { "zhHans": "个人年度回顾（Year in Review）与 4 页矢量年报 PDF", "en": "Year in Review Ceremonial Experience & 4-Page Annual PDF" },
+    "summary": { "zhHans": "查看全年专注月度分布、年度灵魂声景与年度关键词，生成并打印或分享四主题 4 页高清矢量年报 PDF。", "en": "Review annual highlights, personal sonic portrait, and export a 4-page Core Graphics vector PDF." },
+    "diagramKind": "yearInReviewTimeline",
+    "keywords": ["年度回顾", "年报", "PDF", "关键词", "year", "review", "annual", "report"],
+    "relatedArticleIDs": ["help_focus_score_growth", "help_data_backup_format"],
+    "sections": [
+      {
+        "heading": { "zhHans": "5 章仪式感揭示与逐章浏览", "en": "Five Ceremonial Chapters" },
+        "body": {
+          "zhHans": "从全年专注总分钟与最强月份，到最常伴随你的声音配方画像、四维评分年度曲线、成就里程碑，最终凝练为一枚专属年度关键词。",
+          "en": "Step through total annual minutes, peak rhythm month, sonic fingerprint, focus score trajectory, milestones, and your distilled personal keyword."
+        },
+        "tip": { "zhHans": "若当前年份刚刚启程暂无记录，界面会自动以静雅零数据引导态呈现而非报错。", "en": "Years with zero sessions gracefully show a serene starter summary." }
+      },
+      {
+        "heading": { "zhHans": "4 页 Core Graphics 手写矢量 PDF 年报", "en": "4-Page Vector PDF Annual Edition" },
+        "body": {
+          "zhHans": "全部基于 Core Graphics 原生矢量排版生成 4 页 A4 报告：封面与年度词、12 月份柱状节律图、声音画像及年度成长成就大事记，支持文本搜索与高分辨率打印。",
+          "en": "Generate a crisp 4-page searchable A4 vector PDF formatted in your chosen Hush theme for printing, sharing, or archiving."
+        },
+        "tip": null
+      },
+      {
+        "heading": { "zhHans": "支持多年度自由回溯切换", "en": "Multi-Year Switching" },
+        "body": {
+          "zhHans": "在年度回顾顶部切换年份胶囊即可回望往年档案并分别导出该年的独立 PDF 文档。",
+          "en": "Toggle across recorded years at the top of the Year in Review screen to inspect or export prior years."
+        },
+        "tip": null
+      }
+    ]
+  },
+  {
+    "id": "help_focus_seasonal_pack",
+    "category": "focusAndSleep",
+    "title": { "zhHans": "四季内容包：应季声景、节气故事与四季成就", "en": "Seasonal Pack: Curated Collections, Stories & Badges" },
+    "summary": { "zhHans": "探索系统如何按时令自动流转推荐「谷雨苔径」「夏夜萤河」「红叶风谣」「初雪围炉」并解锁「四季旅人」。", "en": "Discover how automatic seasonal detection highlights curated spring, summer, autumn, and winter soundscapes." },
+    "diagramKind": "seasonalWheel",
+    "keywords": ["四季", "春", "夏", "秋", "冬", "应季", "故事", "season", "spring", "winter"],
+    "relatedArticleIDs": ["help_mix_remix_attribution", "help_focus_pomodoro_sleep"],
+    "sections": [
+      {
+        "heading": { "zhHans": "基于本地公历的零追踪节气感知", "en": "Privacy-First Local Calendar Detection" },
+        "body": {
+          "zhHans": "App 仅利用本地日历与时区推算当前所处季节，自动在探索中心置顶「今日应季推荐」卡片，季节交接当天即刻平滑焕新。",
+          "en": "Your active season is computed purely on-device from local calendar dates, refreshing recommendations smoothly as seasons turn."
+        },
+        "tip": { "zhHans": "可在「四季内容馆」自由试听切换四个季节，无需等到明年特定月份即可集齐四季体验。", "en": "Switch freely between all four seasonal suites anytime inside Seasonal Showcase." }
+      },
+      {
+        "heading": { "zhHans": "4 篇四季故事 + 2 套节气身体扫描脚本", "en": "4 Seasonal Stories + 2 Guided Relaxation Scripts" },
+        "body": {
+          "zhHans": "内容包内置与四个季节气质严格搭配的原创文学长夜故事与二分均衡呼吸引导，可配合全屏夜读倍速器慢读入眠。",
+          "en": "Each season pairs bespoke sound recipes with literary bedtime stories and calm relaxation scripts."
+        },
+        "tip": null
+      },
+      {
+        "heading": { "zhHans": "集齐四季各播放一次解锁「四季旅人」", "en": "Unlock Four-Season Traveler" },
+        "body": {
+          "zhHans": "分别点播春、夏、秋、冬四套限定声景配方即可依次解锁「时令初遇」「寒暑双栖」「四季旅人」与「四时夜读人」共 4 枚四季限定徽章。",
+          "en": "Listen to each of the four seasonal suites and finish seasonal reads to earn all four seasonal badges."
+        },
+        "tip": null
+      }
+    ]
+  },
+  {
+    "id": "help_music_metronome_rhythm",
+    "category": "musicAndRhythm",
+    "title": { "zhHans": "程序化节拍器引擎与 8 套读谱跟练课程", "en": "Procedural Metronome & 8 Subdivision Practice Tracks" },
+    "summary": { "zhHans": "支持 30–308 BPM、木鱼/机械/电子/铃铛四音色、全拍号细分、Tap Tempo 及可选声景伴奏避让。", "en": "Practice 30–308 BPM across four synthesized click timbres, complex meters, tap tempo, and ducking." },
+    "diagramKind": "dspSignalChain",
+    "keywords": ["节拍器", "节奏", "BPM", "拍号", "训练", "metronome", "tempo", "rhythm"],
+    "relatedArticleIDs": ["help_music_sound_bath", "help_start_shortcuts_overview"],
+    "sections": [
+      {
+        "heading": { "zhHans": "与背景声景叠听 + 自动避让 (Ducking)", "en": "Coexist with Soundscapes + Auto Ducking" },
+        "body": {
+          "zhHans": "节拍总线直接嵌入核心音频渲染图，可以在播着咖啡馆或微雨声的同时叠加节拍；启用 Ducking 后每次重拍会自动轻微让出底噪空间使拍点清脆可辨。",
+          "en": "The metronome shares the master audio graph so you can groove above ambient noise, with optional automatic ducking on downbeats."
+        },
+        "tip": null
+      },
+      {
+        "heading": { "zhHans": "Tap Tempo 离群值抑制与变速渐进", "en": "Outlier-Resistant Tap Tempo & Tempo Ramps" },
+        "body": {
+          "zhHans": "连点测速按钮采用中位数滤波消除手误抖动；渐进练习支持设置起止 BPM 阶梯提升速度记忆。",
+          "en": "Median filtering keeps Tap Tempo rock steady while progressive trainers ramp tempo smoothly upward."
+        },
+        "tip": null
+      },
+      {
+        "heading": { "zhHans": "无麦克风权限也可按键练准度", "en": "Tap-Pad Fallback Without Microphone" },
+        "body": {
+          "zhHans": "即便不开启麦克风声学起音监听，界面内置高精度按键跟拍区依然实时给出毫秒级偏早/偏晚反馈。",
+          "en": "Even with microphone access declined, the on-screen tap pad scores timing accuracy in milliseconds."
+        },
+        "tip": null
+      }
+    ]
+  },
+  {
+    "id": "help_music_sound_bath",
+    "category": "musicAndRhythm",
+    "title": { "zhHans": "声浴调音疗愈：432 / 440 / 528Hz 与非谐颂钵", "en": "Sound Bath Healing: 432/440/528Hz Tuning & Singing Bowls" },
+    "summary": { "zhHans": "了解三路调音与谐波合成器如何营造真实铜钵拍频干涉与三阶段共振静坐流程。", "en": "Explore how tuning fork presets, beating bronze bowl overtones, and 3-stage guided baths unfold." },
+    "diagramKind": "layerMixerTopology",
+    "keywords": ["声浴", "颂钵", "调音叉", "432", "528", "水晶", "sound bath", "bowl"],
+    "relatedArticleIDs": ["help_music_binaural_bands", "help_music_fft_visualizer"],
+    "sections": [
+      {
+        "heading": { "zhHans": "三段式声学疗程状态机", "en": "Three-Phase Acoustic Immersion" },
+        "body": {
+          "zhHans": "启动声浴工作台后依次走过「校准调音 → 渐进深泡共振 → 余韵温和收束」三个阶段，可一键连入呼吸引导教练或开启睡眠定时。",
+          "en": "Progress smoothly through Tuning Calibration, Deep Harmonic Bath, and Gentle Closing, with optional breathing or sleep handoff."
+        },
+        "tip": null
+      },
+      {
+        "heading": { "zhHans": "真实非谐泛音拍频干涉", "en": "Inharmonic Overtones & Subtle Beating" },
+        "body": {
+          "zhHans": "颂钵与石英水晶共振垫通过多组略微失谐的正弦泛音叠加产生自然缓慢呼吸感（Beating），带来近似实体金属钵体的绵长嗡鸣。",
+          "en": "Closely detuned harmonic partials reproduce the natural living shimmer of hammered bronze bowls."
+        },
+        "tip": null
+      },
+      {
+        "heading": { "zhHans": "自由切换基准音高", "en": "Switchable Pitch Standards" },
+        "body": {
+          "zhHans": "支持在 432Hz（温厚静定）、440Hz（标准音乐听觉基准）与 528Hz（明亮舒展）之间瞬时切换调校。",
+          "en": "Toggle cleanly among 432Hz, 440Hz, and 528Hz pitch anchors in real time."
+        },
+        "tip": null
+      }
+    ]
+  },
+  {
+    "id": "help_music_binaural_bands",
+    "category": "musicAndRhythm",
+    "title": { "zhHans": "双耳节拍脑波频段科学配比与耳机佩戴须知", "en": "Binaural Beat Frequency Bands & Headphone Guidance" },
+    "summary": { "zhHans": "正确使用 Delta / Theta / Alpha / Beta 频差进行助眠、深冥想或专注工作。", "en": "Match Delta, Theta, Alpha, and Beta binaural offsets for sleep, meditation, or alert focus." },
+    "diagramKind": "dspSignalChain",
+    "keywords": ["双耳", "脑波", "Alpha", "Theta", "Delta", "Beta", "耳机", "binaural"],
+    "relatedArticleIDs": ["help_music_sound_bath", "help_mix_spatial_dsp"],
+    "sections": [
+      {
+        "heading": { "zhHans": "为何双耳节拍建议佩戴双侧耳机", "en": "Why Stereo Headphones Matter" },
+        "body": {
+          "zhHans": "双耳节拍原理是左右耳分别接收略有不同的纯净基波（例如左耳 200Hz、右耳 210Hz），差值 10Hz 在听觉皮层内部合成为温和节拍感，因此佩戴左右分离的耳机体验最佳。",
+          "en": "Left and right ears receive slightly offset sine carriers—like 200Hz left and 210Hz right—so headphones allow your brain to perceive the 10Hz difference smoothly."
+        },
+        "tip": { "zhHans": "音量保持舒适偏低（约 25%~40%）作为环境底衬即可，切勿推到最大音量。", "en": "Keep binaural beat volume subtle at 25–40% beneath natural textures." }
+      },
+      {
+        "heading": { "zhHans": "四大预设脑波频段选用指南", "en": "Choosing Across Four Brainwave Ranges" },
+        "body": {
+          "zhHans": "Delta (1–4Hz) 配合深棕噪助深睡；Theta (4–8Hz) 适配正念冥想与睡前故事；Alpha (8–13Hz) 适合松弛阅读与写代码；Beta (14–20Hz) 适合逻辑冲刺。",
+          "en": "Delta (1–4Hz) aids sleep, Theta (4–8Hz) deepens relaxation, Alpha (8–13Hz) supports calm flow, and Beta (14–20Hz) sharpens analytical sprint."
+        },
+        "tip": null
+      },
+      {
+        "heading": { "zhHans": "载波频率可自定义调校", "en": "Adjustable Carrier Pitch" },
+        "body": {
+          "zhHans": "默认载波在温暖舒适的中低音区，可按个人听力偏好微调载波与频差并保存进个人声景分享码。",
+          "en": "Customize carrier pitch and beat difference freely and persist both inside custom mixes or share codes."
+        },
+        "tip": null
+      }
+    ]
+  },
+  {
+    "id": "help_music_fft_visualizer",
+    "category": "musicAndRhythm",
+    "title": { "zhHans": "5 大实时声学可视化与省电性能治理机制", "en": "5 Real-Time FFT Visualizers & Adaptive Battery Governor" },
+    "summary": { "zhHans": "使用纯手写 Radix-2 FFT 驱动频谱柱、立体声相位与声场粒子，并在后台或低电量时自动节能降帧。", "en": "Inspect live stereo mixes via 5 vector canvas modes while automatic throttling protects battery." },
+    "diagramKind": "dspSignalChain",
+    "keywords": ["可视化", "频谱", "FFT", "粒子", "省电", "visualizer", "spectrum", "battery"],
+    "relatedArticleIDs": ["help_multi_ipad_split_drag", "help_music_sound_bath"],
+    "sections": [
+      {
+        "heading": { "zhHans": "五种程序化矢量模式", "en": "Five Pure Vector Canvas Modes" },
+        "body": {
+          "zhHans": "支持柱状频谱、立体声示波与相位相关性、360° 径向能量环、谐波绸带波以及音频粒子星图，在 iPad/Mac 上按 ⌘4 一键展开。",
+          "en": "Switch among Spectrum Bars, Stereo Scope, Radial Ring, Harmonic Ribbon, and Acoustic Particles—press ⌘4 on iPad or Mac."
+        },
+        "tip": null
+      },
+      {
+        "heading": { "zhHans": "离开画面即关闭 PCM 抽头，后台零功耗", "en": "Zero CPU Drain When Hidden" },
+        "body": {
+          "zhHans": "只有真正打开可视化页面时才激活音频环形缓冲抽头；切回混音台或锁屏后台即刻彻底停抽帧，只维持低耗能声音合成。",
+          "en": "PCM tap buffers disable automatically the instant you close or background the visualizer."
+        },
+        "tip": null
+      },
+      {
+        "heading": { "zhHans": "热状态与低电量自动分级限帧", "en": "Thermal & Low-Power Throttling" },
+        "body": {
+          "zhHans": "若检测到系统处于低电量或机身温度升高的状态，画布会主动把刷新率降到省电档并优先保障音频引擎绝不掉帧爆音。",
+          "en": "Under Low Power Mode or thermal pressure, canvas FPS steps down gracefully to keep audio crystal smooth."
+        },
+        "tip": null
+      }
+    ]
+  },
+  {
+    "id": "help_data_backup_format",
+    "category": "dataAndBackup",
+    "title": { "zhHans": "全量可移植备份档案 (.hushbackup) 与校验机制", "en": "Portable Full Backups (.hushbackup) & Checksum Verification" },
+    "summary": { "zhHans": "打包全部声景、会话历史、自定义声音、成就与目标并附带 SHA-256 校验和，支持文件互导与智能冲突合并。", "en": "Export signed single-file snapshots of mixes, history, goals, and achievements with safe conflict merge." },
+    "diagramKind": "backupArchiveFlow",
+    "keywords": ["备份", "恢复", "导出", "hushbackup", "SHA-256", "iCloud", "backup", "restore"],
+    "relatedArticleIDs": ["help_data_healthkit_privacy", "help_data_csv_clear"],
+    "sections": [
+      {
+        "heading": { "zhHans": "换机迁移全记录一包带走", "en": "One Portable Archive for All Local Data" },
+        "body": {
+          "zhHans": "点击「我的 > 数据管理与备份 > 立即生成全量备份」，系统会将自建声景、历史专注/睡眠/呼吸数据、自定义声音、疗愈课程进度、成就以及周目标偏好统一编码并计算 SHA-256 校验值生成 `.hushbackup` 文件。",
+          "en": "Generate a portable `.hushbackup` snapshot bundling mixes, sessions, custom voices, courses, achievements, and preferences protected by SHA-256."
+        },
+        "tip": { "zhHans": "在 Mac 上直接把 `.hushbackup` 拖进 Hush 窗口即可触发校验恢复预览。", "en": "On Mac Catalyst, drag a `.hushbackup` file straight onto the Hush window to inspect and restore." }
+      },
+      {
+        "heading": { "zhHans": "先校验预览再择优合并", "en": "Verify Before Applying Merge or Overwrite" },
+        "body": {
+          "zhHans": "导入文件时会先核对格式版本与 SHA-256，防损坏文件污染本机；确认后可选择保留两边新增的「合并模式」或完整还原的「覆盖模式」。",
+          "en": "Every restore checks schema version and SHA-256 integrity before letting you merge new items or overwrite."
+        },
+        "tip": null
+      },
+      {
+        "heading": { "zhHans": "可选 iCloud Drive 本地私有备份", "en": "Optional Private iCloud Drive Snapshots" },
+        "body": {
+          "zhHans": "登录同一 Apple ID 并授权后可开启定期写入个人私有 iCloud 容器，随时一键回溯历史快照。",
+          "en": "Optionally sync periodic snapshots to your private iCloud Documents container."
+        },
+        "tip": null
+      }
+    ]
+  },
+  {
+    "id": "help_data_healthkit_privacy",
+    "category": "dataAndBackup",
+    "title": { "zhHans": "Apple 健康 (HealthKit) 同步与零数据采集承诺", "en": "Apple HealthKit Sync & Zero Data Collection Commitment" },
+    "summary": { "zhHans": "说明专注/呼吸如何静默写入「正念分钟数」、伴眠如何写入「卧床分析」以及为什么在 Mac 上会安全隐藏。", "en": "See how mindful minutes and sleep sessions write locally to Health without cloud telemetry." },
+    "diagramKind": "backupArchiveFlow",
+    "keywords": ["健康", "HealthKit", "隐私", "正念", "睡眠", "health", "privacy", "mindful"],
+    "relatedArticleIDs": ["help_data_backup_format", "help_multi_mac_menus"],
+    "sections": [
+      {
+        "heading": { "zhHans": "防重复写的幂等安全同步", "en": "Deduplicated Local Health Writes" },
+        "body": {
+          "zhHans": "开启健康权限后，每段完整专注或呼吸引导将带唯一 `ExternalUUID` 写入 Apple 健康的「正念分钟数」，助眠会话写入「卧床分析」，多次触发同步绝不翻倍重复记账。",
+          "en": "Completed focus and breath sessions sync with stable external UUIDs to prevent duplicate Mindful or In-Bed records."
+        },
+        "tip": null
+      },
+      {
+        "heading": { "zhHans": "完全遵循「不收集数据」申报口径", "en": "Strictly Data-Not-Collected Architecture" },
+        "body": {
+          "zhHans": "我们未集成任何统计埋点 SDK、崩溃上传或用户画像服务器。健康数据与全部音频记录始终只存放在你的本机或个人 iCloud。",
+          "en": "Zero analytics SDKs, ad trackers, or remote servers ever touch your sessions or health entries."
+        },
+        "tip": null
+      },
+      {
+        "heading": { "zhHans": "Mac 桌面环境自动隐藏健康入口", "en": "Graceful macOS Boundary Handling" },
+        "body": {
+          "zhHans": "因 macOS 系统暂无原生 HealthKit 数据库，Mac 端会自动呈现能力边界说明并静默跳过，绝不弹窗报错。",
+          "en": "Because macOS lacks HealthKit store access, Mac Catalyst disables Health writes safely with clear status notes."
+        },
+        "tip": null
+      }
+    ]
+  },
+  {
+    "id": "help_data_csv_clear",
+    "category": "dataAndBackup",
+    "title": { "zhHans": "导出 Excel/Numbers 兼容 CSV 与安全清空记录", "en": "Export Spreadsheet CSV & Reset History Safely" },
+    "summary": { "zhHans": "使用 UTF-8 BOM 编码无缝导出个人流水账，以及了解清空历史统计前后的保留边界。", "en": "Export UTF-8 BOM CSV logs for spreadsheets and understand safe history clearing rules." },
+    "diagramKind": "backupArchiveFlow",
+    "keywords": ["CSV", "Excel", "清空", "历史", "重置", "export", "clear", "reset"],
+    "relatedArticleIDs": ["help_data_backup_format", "help_focus_year_in_review"],
+    "sections": [
+      {
+        "heading": { "zhHans": "中文双击不乱码的 UTF-8 BOM CSV", "en": "UTF-8 BOM Spreadsheet Compatibility" },
+        "body": {
+          "zhHans": "从「数据管理」或 Mac「文件」菜单导出的 CSV 自动嵌入 BOM 文件头，直接在 Excel 或 Numbers 打开即可精准分列显示中文声景名、模式、时长与完成状态。",
+          "en": "Exported CSV logs include a UTF-8 BOM header so Chinese and English columns open cleanly in Excel and Numbers."
+        },
+        "tip": null
+      },
+      {
+        "heading": { "zhHans": "清空记录不影响自建声景配方", "en": "Clearing Sessions Preserves Soundscapes" },
+        "body": {
+          "zhHans": "执行二次确认清空全部历史会话记录时，你亲手创作的自定义声景与自定义声音配方会被安全保留，只抹除专注/睡眠时间流水。",
+          "en": "Resetting focus history requires confirmation and intentionally preserves your saved soundscapes and custom voices."
+        },
+        "tip": { "zhHans": "重大清理前建议先导出一份 `.hushbackup` 作为后悔药。", "en": "Consider exporting a quick `.hushbackup` snapshot right before clearing history." }
+      },
+      {
+        "heading": { "zhHans": "支持深度链接一键直达", "en": "Direct Deep Link Support" },
+        "body": {
+          "zhHans": "通过 `hush://data-management` 可从快捷指令直达数据维护页面。",
+          "en": "Jump straight to Data Management from Shortcuts using `hush://data-management`."
+        },
+        "tip": null
+      }
+    ]
+  },
+  {
+    "id": "help_data_share_card_poster",
+    "category": "dataAndBackup",
+    "title": { "zhHans": "生成高质感声景海报卡片与个人统计附带", "en": "Generate Acoustic Soundscape Poster Cards" },
+    "summary": { "zhHans": "把心仪的声音配方与近况时长转化为匹配四套主题设计的正方形长图，随手分享而不泄漏明细流水。", "en": "Render custom acoustic recipe posters tinted to your active theme for social sharing." },
+    "diagramKind": "themeMorphologyMatrix",
+    "keywords": ["海报", "卡片", "分享图片", "poster", "card", "image", "share"],
+    "relatedArticleIDs": ["help_mix_share_code_protocol", "help_focus_year_in_review"],
+    "sections": [
+      {
+        "heading": { "zhHans": "纯本地离屏渲染长图", "en": "On-Device Offscreen Poster Rendering" },
+        "body": {
+          "zhHans": "点击任意声景卡片右上角的分享图标即可唤起海报工坊，把各声层音量柱状占比与当前累计静心概览合成为高分辨率图像。",
+          "en": "Tap the share icon on any soundscape card to compose a high-res poster showing active layers and optional focus totals."
+        },
+        "tip": null
+      },
+      {
+        "heading": { "zhHans": "主题色彩实时联动", "en": "Synced Theme Typography & Surface" },
+        "body": {
+          "zhHans": "海报卡片会自动吸取当前「夜幕/晨雾/苔原/水墨」边框材质与调色盘，也可配合 `HUSH1-` 文字口令一同发给同好。",
+          "en": "Posters mirror your selected theme palette and pair smoothly alongside `HUSH1-` text share codes."
+        },
+        "tip": null
+      },
+      {
+        "heading": { "zhHans": "只输出汇总数字，不暴露具体笔记隐私", "en": "Privacy-Safe Summary Figures" },
+        "body": {
+          "zhHans": "即使开启附带概览也仅展示总小时数与连胜数字，不打印个人记录隐私文本。",
+          "en": "Posters display only high-level hour and streak metrics without exposing detailed logs."
+        },
+        "tip": null
+      }
+    ]
+  },
+  {
+    "id": "help_iap_tiers_comparison",
+    "category": "subscriptionAndIAP",
+    "title": { "zhHans": "基础免费能力 vs 创作者权益全对比", "en": "Free Core Sanctuary vs. Creator Sanctuary Benefits" },
+    "summary": { "zhHans": "透明展示永久免费拥有的核心全功能与订阅/买断所解锁的限定声景与高级工具细节。", "en": "Review everything included free forever alongside optional Creator Studio unlocks." },
+    "diagramKind": "themeMorphologyMatrix",
+    "keywords": ["内购", "订阅", "会员", "买断", "免费", "creator", "subscription", "lifetime", "paywall"],
+    "relatedArticleIDs": ["help_iap_restore_offline", "help_iap_trial_billing"],
+    "sections": [
+      {
+        "heading": { "zhHans": "永久免费的诚意核心", "en": "Generous Core Forever Free" },
+        "body": {
+          "zhHans": "全套 23 路程序化声源合成、混音台、专注计时与睡眠定时、呼吸引导、四季内容包、帮助中心以及基础声景库始终免费无限制使用。",
+          "en": "All 23 procedural sound engines, core mixing, focus & sleep timers, breathing, seasonal showcase, and help center stay free without time limits."
+        },
+        "tip": null
+      },
+      {
+        "heading": { "zhHans": "创作者扩展包包含哪些亮点", "en": "What Creator Sanctuary Adds" },
+        "body": {
+          "zhHans": "解锁限定创作者秘境声景系列、全部高级主题皮肤、完整声音设计宏参数自定义保存与多页高清 PDF 导出排版增强。",
+          "en": "Unlock creator-exclusive soundscapes, all 4 theme packs, unlimited sound design saves, and rich multi-page PDF export customization."
+        },
+        "tip": { "zhHans": "你可根据自身习惯任选「一次买断永久拥有」或「年度订阅（含 7 天免费试用）」。", "en": "Pick either the one-time Lifetime buyout or the Annual Sanctuary subscription with a 7-day trial." }
+      },
+      {
+        "heading": { "zhHans": "绝不弹出倒计时逼单窗口", "en": "Calm Non-Intrusive Storefront" },
+        "body": {
+          "zhHans": "永远不会在夜间专注结束或睡前故事播放时弹窗打扰，仅在主动点触锁定的创作项时轻柔呈现说明。",
+          "en": "Zero pop-up spam during meditation or sleep—upgrades appear only when explicitly tapped."
+        },
+        "tip": null
+      }
+    ]
+  },
+  {
+    "id": "help_iap_restore_offline",
+    "category": "subscriptionAndIAP",
+    "title": { "zhHans": "更换设备恢复购买与离线权益缓存校验", "en": "Restore Purchases & Offline Entitlement Verification" },
+    "summary": { "zhHans": "使用 StoreKit 2 签名交易验真与本地加密权益快照，确保航班或离线山区仍能流畅调用已购项目。", "en": "How StoreKit 2 cryptographic verification and signed offline snapshots keep unlocked features working in flight." },
+    "diagramKind": "backupArchiveFlow",
+    "keywords": ["恢复购买", "离线", "权益", "StoreKit", "restore", "purchase", "offline", "flight"],
+    "relatedArticleIDs": ["help_iap_tiers_comparison", "help_iap_trial_billing"],
+    "sections": [
+      {
+        "heading": { "zhHans": "StoreKit 2 本地签名实时鉴权", "en": "On-Device StoreKit 2 Receipt Sync" },
+        "body": {
+          "zhHans": "更换新 iPhone、iPad 或在 Mac 上登录同一 Apple ID 后，打开「我的 > 创作者中心」点击「恢复已购项目」即可秒级还原。",
+          "en": "Tap Restore Purchases inside Profile > Creator Hub on any device signed into your Apple ID."
+        },
+        "tip": null
+      },
+      {
+        "heading": { "zhHans": "飞行模式下仍持续保留已解锁权益", "en": "Seamless Airplane-Mode Continuity" },
+        "body": {
+          "zhHans": "App 会在通过 StoreKit 2 验真后写入离线签名校验快照，哪怕断网数日也不回退已解锁的皮肤或声音配方。",
+          "en": "Verified entitlements persist locally so long flights without Wi-Fi never lock your themes or mixes."
+        },
+        "tip": null
+      },
+      {
+        "heading": { "zhHans": "内购状态随备份档案一同核验", "en": "Backed-Up Entitlement Snapshots" },
+        "body": {
+          "zhHans": "全量备份会记载权益校验摘要用于诊断对齐，真实交易最终均以 Apple App Store 账本为准。",
+          "en": "Backups retain entitlement summaries for diagnostics while Apple StoreKit 2 stays the source of truth."
+        },
+        "tip": null
+      }
+    ]
+  },
+  {
+    "id": "help_iap_trial_billing",
+    "category": "subscriptionAndIAP",
+    "title": { "zhHans": "7 天免费试用机制、退订路径与买断升级指引", "en": "7-Day Free Trial, Cancellation & Lifetime Upgrade" },
+    "summary": { "zhHans": "清晰透明地了解试用期扣费时间、系统订阅管理直达方式及不重复收费提示。", "en": "Transparent rules on trial timing, Apple system subscription management, and upgrade paths." },
+    "diagramKind": "backupArchiveFlow",
+    "keywords": ["试用", "扣费", "取消", "退订", "账单", "trial", "billing", "cancel"],
+    "relatedArticleIDs": ["help_iap_tiers_comparison", "help_iap_restore_offline"],
+    "sections": [
+      {
+        "heading": { "zhHans": "如何管理或取消 Apple 订阅", "en": "Managing Subscriptions via Apple" },
+        "body": {
+          "zhHans": "年度方案若包含 7 天免费试用，可在到期前至少 24 小时前前往「系统设置 > Apple ID > 订阅」内随时关闭，不收取任何费用；且本 App 内「已购管理」提供系统订阅管理快捷入口。",
+          "en": "Manage or cancel trials anytime up to 24 hours before renewal inside iOS Settings > Apple ID > Subscriptions, linked directly from Purchased Management."
+        },
+        "tip": null
+      },
+      {
+        "heading": { "zhHans": "试用改为一次性买断避免重复扣款", "en": "Switching from Annual to Lifetime" },
+        "body": {
+          "zhHans": "若你改购「一次性买断」且先前曾启用年度订阅，请记得顺手在 Apple 订阅列表中取消自动续费，系统界面也会弹出温和提醒。",
+          "en": "If upgrading from Annual to Lifetime buyout, cancel future annual auto-renewal inside Apple Subscriptions to avoid overlapping billing."
+        },
+        "tip": null
+      },
+      {
+        "heading": { "zhHans": "支持家庭共享与多端通用", "en": "Universal Multi-Platform Unlock" },
+        "body": {
+          "zhHans": "单次买断或订阅后，同一 Apple ID 下的 iPhone、iPad 与 Mac 版共享同等级权益。",
+          "en": "One Apple ID unlocks entitlements consistently across iPhone, iPad, and Mac."
+        },
+        "tip": null
+      }
+    ]
+  },
+  {
+    "id": "help_iap_storekit_sandbox",
+    "category": "subscriptionAndIAP",
+    "title": { "zhHans": "本地测试商品失败排查与邮件客服支持", "en": "Troubleshooting Store Loading & Reaching Support" },
+    "summary": { "zhHans": "遇到地区网络波动或商品价格暂未拉取时如何检查状态并携带诊断文本联系我们。", "en": "Handle offline storefront timeouts gracefully and send helpful diagnostics via support email." },
+    "diagramKind": "bilingualPipeline",
+    "keywords": ["商品失败", "网络", "联系我们", "客服", "故障", "troubleshoot", "support", "contact"],
+    "relatedArticleIDs": ["help_iap_restore_offline", "help_iap_trial_billing"],
+    "sections": [
+      {
+        "heading": { "zhHans": "无法获取 App Store 价格时的离线展示", "en": "Graceful Storefront Fallback" },
+        "body": {
+          "zhHans": "如果在断网状态下打开会员页面，App 会安全展示说明文案而非空屏卡死，恢复联网后轻点「重新加载商品信息」即可实时刷出本币定价。",
+          "en": "Offline visits display friendly descriptive plans cleanly; reconnect and tap Refresh Catalog to pull live local-currency pricing."
+        },
+        "tip": null
+      },
+      {
+        "heading": { "zhHans": "一键邮件深链直连支持团队", "en": "One-Tap Mail Support Link" },
+        "body": {
+          "zhHans": "在帮助中心底部或设置中点击「联系我们」，会自动填入应用版本、当前语言及系统平台字段方便快速定位，全部过程完全基于你的本地邮件客户端，不主动后台上报隐私。",
+          "en": "Tap Contact Support in Help Center or Settings to draft a pre-tagged mailto message right from your own Mail app."
+        },
+        "tip": null
+      },
+      {
+        "heading": { "zhHans": "不支持网页邮件客户端时支持一键复制邮箱", "en": "Clipboard Fallback on Restricted Setups" },
+        "body": {
+          "zhHans": "如果设备尚未配置默认邮箱账户，界面同时提供支持邮箱一键拷贝按钮。",
+          "en": "If no default Mail client is configured, tap Copy Support Email right below the contact button."
+        },
+        "tip": null
+      }
+    ]
+  },
+  {
+    "id": "help_multi_ipad_split_drag",
+    "category": "multiDevice",
+    "title": { "zhHans": "iPad 三栏分屏、A/B 对比、拖拽混音与台前调度", "en": "iPad 3-Column Split, A/B Mix Compare & Drag-and-Drop" },
+    "summary": { "zhHans": "在大屏上充分利用横竖屏自由旋转、声景库卡片拖入混音台及一屏多窗口隔离技术。", "en": "Harness iPad split navigation, Transferable drag-and-drop, A/B auditioning, and multi-window isolation." },
+    "diagramKind": "multiDeviceMesh",
+    "keywords": ["iPad", "分屏", "拖拽", "多窗口", "A/B", "台前调度", "split", "drag", "window"],
+    "relatedArticleIDs": ["help_multi_mac_menus", "help_start_shortcuts_overview"],
+    "sections": [
+      {
+        "heading": { "zhHans": "三栏架构与台前调度自适应退化", "en": "Adaptive Split View & Stage Manager" },
+        "body": {
+          "zhHans": "全屏横置时呈现「左栏目录 + 中栏精选库 + 右栏控制台」三栏视图；若被拖窄为 Slide Over 窄窗，界面会无痕切换回悬浮胶囊坞布局确保永不挤压错位。",
+          "en": "Enjoy 3-column split productivity full screen; resizing into narrow Slide Over seamlessly adapts back to the compact floating dock."
+        },
+        "tip": null
+      },
+      {
+        "heading": { "zhHans": "长按拖动卡片叠层 + 跨窗口拖放", "en": "Drag Presets & Custom Voices Into the Mixer" },
+        "body": {
+          "zhHans": "在中栏长按任意声景卡片或自定声音拖入右侧混音槽位即可把新声层并入当前声场；多窗口并排时还能直接拖过去同步播放。",
+          "en": "Drag soundscape or custom-voice cards straight onto the mixer card to blend tracks live, even across side-by-side windows."
+        },
+        "tip": null
+      },
+      {
+        "heading": { "zhHans": "单音频引擎共享 + 多窗口 UI 互不打架", "en": "Shared Engine Across Independent Windows" },
+        "body": {
+          "zhHans": "即使同时打开「工作室」和「全屏可视化」两个窗口，全局只维持唯一音频图例绝不打架，关闭后还可由 SceneStorage 原地复原。",
+          "en": "Run Studio in one window and Visualizer in another backed by one unified audio engine and per-window state restoration."
+        },
+        "tip": null
+      }
+    ]
+  },
+  {
+    "id": "help_multi_mac_menus",
+    "category": "multiDevice",
+    "title": { "zhHans": "Mac (Catalyst) 8 栏菜单系统、媒体键与本地存盘", "en": "Mac 8-Menu Bar, Hardware Media Keys & Native File Panels" },
+    "summary": { "zhHans": "用活 macOS 原生菜单栏分级控制声景/声层、F7/F8/F9 媒体键响应及快捷键拖拽导入。", "en": "Master macOS menu cascades, F7/F8/F9 media controls, NSSavePanel exports, and drag-and-drop." },
+    "diagramKind": "multiDeviceMesh",
+    "keywords": ["Mac", "Catalyst", "菜单栏", "媒体键", "沙盒", "macOS", "menu", "media"],
+    "relatedArticleIDs": ["help_multi_ipad_split_drag", "help_data_backup_format"],
+    "sections": [
+      {
+        "heading": { "zhHans": "完整 8 栏菜单随时切主题换声层", "en": "Live 8-Menu System Integration" },
+        "body": {
+          "zhHans": "在 Mac 顶部「声景」菜单可直接展开三级联动子菜单一键切预设或开闭单层并实时看到音量百分比勾选；在「视图」直达四主题与语言切换。",
+          "en": "Toggle individual sound layers, switch soundscapes, change themes, and pick UI languages directly from native macOS menu cascades."
+        },
+        "tip": null
+      },
+      {
+        "heading": { "zhHans": "响应键盘 F7 / F8 / F9 媒体键与控制中心", "en": "F7 / F8 / F9 Media Key & Now Playing Support" },
+        "body": {
+          "zhHans": "不用把 Hush 切回最前窗口，随时按下 Mac 键盘播放/暂停（F8）或上一首/下一首（F7/F9）都能即时控制当前声景流转。",
+          "en": "Control playback and skip soundscapes smoothly via hardware media keys and Control Center Now Playing even while coding."
+        },
+        "tip": null
+      },
+      {
+        "heading": { "zhHans": "原生沙盒文件面板与拖入恢复", "en": "Native Save Dialogs & Drag-Drop Restore" },
+        "body": {
+          "zhHans": "在 App Sandbox 安全框架内，WAV、M4A、CSV 与 PDF 均通过系统级保存面板由你指定落地磁盘目录。",
+          "en": "All WAV, M4A, CSV, and PDF exports save safely into user-chosen Finder folders inside the Mac App Sandbox."
+        },
+        "tip": null
+      }
+    ]
+  },
+  {
+    "id": "help_multi_watch_companion",
+    "category": "multiDevice",
+    "title": { "zhHans": "Apple Watch 独立离线与遥控体验、表冠音量与表盘组件", "en": "Apple Watch Companion: Crown Volume, Standalone Audio & Complications" },
+    "summary": { "zhHans": "既可在脱离手机时用腕表本地合成白噪/雨声/海浪+呼吸+计时，也能在连机时遥控手机主工作台。", "en": "Run standalone watch soundscapes, Digital Crown volume, haptic breathing, or remote control your iPhone." },
+    "diagramKind": "multiDeviceMesh",
+    "keywords": ["Watch", "手表", "表冠", "复杂功能", "遥控", "apple watch", "crown", "complication"],
+    "relatedArticleIDs": ["help_focus_pomodoro_sleep", "help_multi_widgets_live"],
+    "sections": [
+      {
+        "heading": { "zhHans": "旋转数码表冠细腻调节音量", "en": "Digital Crown Tactile Gain Control" },
+        "body": {
+          "zhHans": "进入手腕端声景页面转动 Digital Crown 即可伴随细密 Taptic 棘轮震动微调音量或切换专注/助眠时长档位。",
+          "en": "Turn the Digital Crown to fine-tune ambient gain or dial focus durations with crisp Taptic feedback."
+        },
+        "tip": null
+      },
+      {
+        "heading": { "zhHans": "离线独立运行 & 回连后自动补账", "en": "Standalone Mode with Offline Sync Catch-Up" },
+        "body": {
+          "zhHans": "未带 iPhone 散步或呼吸引导时，手表直接运行轻量声学合成并落盘专注结果；靠近手机后会自动通过 WatchConnectivity 将记录补账合流。",
+          "en": "Walk or breathe phone-free on Apple Watch—completed sessions sync back safely to your main archive once back in range."
+        },
+        "tip": null
+      },
+      {
+        "heading": { "zhHans": "表盘复杂功能一眼看懂今日节奏", "en": "Watch Face Complications" },
+        "body": {
+          "zhHans": "支持圆形、矩形与角标多组表盘组件直览连胜与当前专注进度，轻点即刻起表。",
+          "en": "Add circular, rectangular, or corner complications to glance streaks and launch breath cycles in one tap."
+        },
+        "tip": null
+      }
+    ]
+  },
+  {
+    "id": "help_multi_widgets_live",
+    "category": "multiDevice",
+    "title": { "zhHans": "桌面/锁屏小组件、灵动岛与快捷指令 URL Scheme", "en": "Home/Lock Widgets, Live Activities & URL Deep Links" },
+    "summary": { "zhHans": "通过 App Groups 毫秒同步状态至桌面与锁屏小组件，或利用 `hush://` 与 Siri 自动化每日工作流。", "en": "Launch soundscapes and timers instantly from Lock Screen widgets, Siri, or `hush://` URLs." },
+    "diagramKind": "multiDeviceMesh",
+    "keywords": ["小组件", "灵动岛", "锁屏", "Siri", "快捷指令", "widget", "siri", "deeplink"],
+    "relatedArticleIDs": ["help_multi_watch_companion", "help_focus_pomodoro_sleep"],
+    "sections": [
+      {
+        "heading": { "zhHans": "锁屏一键直达呼吸引导或开跑专注", "en": "One-Tap Lock Screen Launchers" },
+        "body": {
+          "zhHans": "把 Hush 小组件放在锁屏或桌面，不用找图标即可一键唤出对应收藏声景或开启 25 分钟专注。",
+          "en": "Pin circular or inline Hush widgets to launch breathing studios or start 25-minute focus sprints directly from lock screen."
+        },
+        "tip": null
+      },
+      {
+        "heading": { "zhHans": "通用 `hush://` 自动化协议", "en": "Automation URL Routes" },
+        "body": {
+          "zhHans": "在 iOS「快捷指令」里可用 `hush://focus`、`hush://market`、`hush://seasonal`、`hush://growth` 与 `hush://help` 直接打开指定工作台。",
+          "en": "Open specific tools inside Shortcuts using `hush://focus`, `hush://market`, `hush://seasonal`, `hush://growth`, or `hush://help`."
+        },
+        "tip": null
+      },
+      {
+        "heading": { "zhHans": "支持系统待机 Standby 横置床头钟态", "en": "Clean Standby Nightstand View" },
+        "body": {
+          "zhHans": "手机横扣床头充电开启 Standby 模式时小组件会呈现高对比夜间暖调读数，不晃眼助睡。",
+          "en": "Standby mode renders calm low-glare typography suitable for overnight charging."
+        },
+        "tip": null
+      }
+    ]
+  }
+]

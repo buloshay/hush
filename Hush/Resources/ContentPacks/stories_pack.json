@@ -1,0 +1,1830 @@
+[
+  {
+    "id": "story_lighthouse_keeper",
+    "kind": "bedtimeStory",
+    "category": "natureFable",
+    "title": { "zhHans": "潮汐灯塔的守夜簿", "en": "The Tide-Keeper's Almanac" },
+    "subtitle": { "zhHans": "北海尽头的石砌灯塔里，风声与海潮是唯二的记时人", "en": "A stone lighthouse above the north shoals where swells and wind keep gentle watch." },
+    "authorNote": {
+      "zhHans": "配乐建议：海岸日出或风暴孤岛声景，跟随灯影每隔十二秒转动一次，慢慢放轻呼吸。",
+      "en": "Paired with Coastal Daybreak or Stormbound Lighthouse—match your slow breath to a beam turning every twelve seconds."
+    },
+    "estimatedMinutes": 12,
+    "scenarios": ["sleep", "reading", "nature"],
+    "recommendedSoundscapeID": "00000001-0000-4000-8000-000000000003",
+    "accentHex": 7321272,
+    "segments": [
+      {
+        "index": 0,
+        "heading": { "zhHans": "一 · 螺旋石梯尽头", "en": "I. Top of the Spiral Stair" },
+        "body": {
+          "zhHans": "傍晚六点半，退潮的湿气顺着九十六级花岗岩旋转楼梯向上爬升，但到了黄铜灯室门口便礼貌停步。老守塔人林屿把铜壶搁在铸铁小炉上，壶盖隔着铁环发出极轻微的震动。",
+          "en": "At half past six, the ebb-tide mist climbed ninety-six granite steps and paused politely outside the brass lantern door. Lin Yu, the old keeper, set his kettle atop the cast-iron stove; its lid gave a faint, comforting hum against the grate."
+        },
+        "pauseSeconds": 4.0,
+        "cueTag": "opening"
+      },
+      {
+        "index": 1,
+        "heading": { "zhHans": "二 · 四片菲涅耳透镜", "en": "II. Four Fresnel Lenses" },
+        "body": {
+          "zhHans": "他用麂皮布擦过最外圈厚重的玻璃棱镜。每一块磨砂曲线都收拢着昨夜遗留的微凉盐雾，抹去之后，光柱就能替十海里外那些还没靠岸的小木船切开深蓝色的夜色。",
+          "en": "He wiped the thick concentric glass with chamois leather. Yesterday's salt haze cleared smoothly beneath his palm, leaving crisp optical rings ready to part the dark indigo water ten nautical miles offshore."
+        },
+        "pauseSeconds": 4.0,
+        "cueTag": "calm"
+      },
+      {
+        "index": 2,
+        "heading": { "zhHans": "三 · 守夜簿的记法", "en": "III. Entries in Ink" },
+        "body": {
+          "zhHans": "灯塔的记录簿从不记载任何紧要消息。九月十四日，风自西北来，海浪把两枚白色贝壳送上东侧防波堤；十点整，一只迷路的燕鸥停在避雷针底座避风，十一分后安然起飞。",
+          "en": "His ledger never held urgent headlines. September fourteenth: wind northwest, two white scallop shells delivered onto the eastern breakwater; at ten sharp, a tired tern rested beside the lightning mast before lifting onward."
+        },
+        "pauseSeconds": 4.5,
+        "cueTag": "breathe"
+      },
+      {
+        "index": 3,
+        "heading": { "zhHans": "四 · 十二秒的钟摆", "en": "IV. Twelve-Second Sweep" },
+        "body": {
+          "zhHans": "发条重锤悬在井道中央，每下降一寸都稳稳带动齿轮转过一格。窗外的海风恰好趁着齿轮换齿时吹过檐角铁环，发出低沉而温驯的长音，像巨人把睡前的叹息托付给海面。",
+          "en": "Heavy brass weights hung down the central shaft, descending an inch to turn each bevel gear smoothly. Outside, sea wind brushed the iron eaves precisely between gear teeth—a long, gentle sigh carried over black water."
+        },
+        "pauseSeconds": 4.5,
+        "cueTag": "drift"
+      },
+      {
+        "index": 4,
+        "heading": { "zhHans": "五 · 炉灰与绒毯", "en": "V. Warm Embers & Wool" },
+        "body": {
+          "zhHans": "林屿给小炉拨入最后半铲干泥煤，拉过靠窗窄床上的厚羊毛毯。窗框紧贴石墙，外面无论涌来多高的白色浪花，进了屋都只剩下摇篮曲似的闷响。",
+          "en": "Banking the stove with dry peat, he pulled an oatmeal wool blanket over the narrow window bunk. Thick stone walls turned towering whitecaps outside into little more than a muffled lullaby beneath floorboards."
+        },
+        "pauseSeconds": 4.5,
+        "cueTag": "sink"
+      },
+      {
+        "index": 5,
+        "heading": { "zhHans": "六 · 天亮之前的宁静", "en": "VI. Until First Light" },
+        "body": {
+          "zhHans": "旋转光柱每隔十二秒轻轻掠过天花板一次，像一只温柔翻页的手。今夜没有什么必须立刻答复的人，所有远航的船与漂泊的念头，都会被灯影安安全全护送到天明。",
+          "en": "Every twelve seconds the slow golden beam brushed the plaster ceiling like an unhurried page turning. Nothing tonight demanded an immediate reply; every vessel and wandering thought was safely kept until sunrise."
+        },
+        "pauseSeconds": 5.0,
+        "cueTag": "sleep"
+      }
+    ]
+  },
+  {
+    "id": "story_midnight_tram",
+    "kind": "bedtimeStory",
+    "category": "cityNight",
+    "title": { "zhHans": "零点电车穿过雨雾", "en": "Midnight Tram Through the Mist" },
+    "subtitle": { "zhHans": "末班有轨电车沿梧桐长街慢慢滑行，把城市噪点甩在身后", "en": "The last streetcar glides down wet plane-tree avenues long after rush hour fades." },
+    "authorNote": {
+      "zhHans": "适合刚结束深夜加班或通勤归来时阅读，配乐推荐「午夜蒸汽列车」或「江南檐雨」。",
+      "en": "Ideal for decompressing after late-night work—paired cleanly with Sleeper Car Nocturne or Courtyard Eaves Rain."
+    },
+    "estimatedMinutes": 11,
+    "scenarios": ["sleep", "commute", "relaxation"],
+    "recommendedSoundscapeID": "00000001-0000-4000-8000-000000000010",
+    "accentHex": 15247450,
+    "segments": [
+      {
+        "index": 0,
+        "heading": { "zhHans": "一 · 站台上的伞尖", "en": "I. Raindrops on the Awning" },
+        "body": {
+          "zhHans": "十二点零五分，整条马路只剩十字路口一只黄灯慢慢眨眼。你收拢雨伞踏进四十二路末班电车，脚底木地板微微回温，空气里浮动着刚被雨水洗净的梧桐叶香气。",
+          "en": "At five past midnight, only a single amber traffic signal blinked along the avenue. Stepping aboard the final No. 42 streetcar, warm oak planks welcomed your shoes while rain-washed plane-tree leaves scented the doorway."
+        },
+        "pauseSeconds": 4.0,
+        "cueTag": "opening"
+      },
+      {
+        "index": 1,
+        "heading": { "zhHans": "二 · 空旷的墨绿丝绒座", "en": "II. Empty Velvet Bench" },
+        "body": {
+          "zhHans": "全车除了司机大叔外只有两名乘客。你在靠窗第三排坐下，把背包卸在脚边。窗玻璃凝着一层薄雾，路灯的橘光透进来，被雨水拉成一道道柔软的光斑。",
+          "en": "Aside from the driver, only two quiet riders shared the carriage. Setting your satchel down by the third window, warm sodium streetlights blurred through misted panes into amber ribbons."
+        },
+        "pauseSeconds": 4.0,
+        "cueTag": "calm"
+      },
+      {
+        "index": 2,
+        "heading": { "zhHans": "三 · 钢轨与架空线", "en": "III. Overhead Wires" },
+        "body": {
+          "zhHans": "受电弓划过潮湿铜线，车顶偶尔闪过极轻的沙沙声。电车不像日间那样急切抢绿灯，它像一位疲倦却从容的老友，顺着微湿轨道贴地滑行。",
+          "en": "The pantograph whispered along wet copper wire overhead. Unlike daytime buses, this late streetcar hurried for no signal—skating effortlessly over gleaming steel rails like an unbothered friend."
+        },
+        "pauseSeconds": 4.0,
+        "cueTag": "drift"
+      },
+      {
+        "index": 3,
+        "heading": { "zhHans": "四 · 打烊的面包店橱窗", "en": "IV. Shuttered Bakeries" },
+        "body": {
+          "zhHans": "经过旧广场时，面包房的卷帘门已经落下，唯有柜台深处留着一盏奶黄色小夜灯。所有消息、未回复的工作邮件，似乎都被留在了上一个街区之外。",
+          "en": "Rolling past Old Market Square, bakery shutters stood drawn save for one custard nightlight above the counter. Every unread thread and open ticket quietly remained three neighborhoods behind."
+        },
+        "pauseSeconds": 4.5,
+        "cueTag": "release"
+      },
+      {
+        "index": 4,
+        "heading": { "zhHans": "五 · 长坡滑向河畔", "en": "V. Downhill Toward the Canal" },
+        "body": {
+          "zhHans": "走过长石桥前是一段缓下坡。司机干脆松开加速踏板，任车厢靠惯性轻轻滑过桥面。运河黑亮的水面映出整排路灯倒影，风声一下子小了一半。",
+          "en": "Descending toward the canal bridge, the motorman eased off the throttle completely and let inertia carry the carriage across quiet stone arches over black, mirror-still water."
+        },
+        "pauseSeconds": 4.5,
+        "cueTag": "sink"
+      },
+      {
+        "index": 5,
+        "heading": { "zhHans": "六 · 终点前的小憩", "en": "VI. Approaching Home Stop" },
+        "body": {
+          "zhHans": "站牌播报声被特意调得很轻。你把头轻轻靠向冰凉又隔音的窗框，肩背自然贴进软垫。下一站就是熟悉的巷口，夜还很长，足够睡个踏实的好觉。",
+          "en": "Automated stop chimes played half-volume. Resting your temple softly near the cool glass, your shoulders finally settled into wool cushions—your stop stood moments ahead, and a full night of quiet waited inside."
+        },
+        "pauseSeconds": 5.0,
+        "cueTag": "sleep"
+      }
+    ]
+  },
+  {
+    "id": "story_pine_valley_letter",
+    "kind": "bedtimeStory",
+    "category": "natureFable",
+    "title": { "zhHans": "松谷邮差与旧信箱", "en": "The Pine Valley Postman" },
+    "subtitle": { "zhHans": "深山苔原小径上，只投递不催回音的秋日来信", "en": "Along a mossy valley footpath where autumn letters ask for no reply at all." },
+    "authorNote": {
+      "zhHans": "伴随「深林雨夜」或「晨光林溪」阅读，感受松针与溪水交织的自然静谧。",
+      "en": "Paired with Midnight Cedar Rain or Sunlit Brook & Songbirds for unhurried woodland calm."
+    },
+    "estimatedMinutes": 11,
+    "scenarios": ["sleep", "nature", "reading"],
+    "recommendedSoundscapeID": "00000001-0000-4000-8000-000000000001",
+    "accentHex": 8308891,
+    "segments": [
+      {
+        "index": 0,
+        "heading": { "zhHans": "一 · 软泥土上的鞋印", "en": "I. Needles Underfoot" },
+        "body": {
+          "zhHans": "松谷里的石板路年久长满青苔，踩上去像踏在厚呢毯上毫无声响。邮差阿哲背着帆布小邮袋，袋里从来没有急件，只有附近气象站、木匠棚与茶亭彼此寄出的闲话明信片。",
+          "en": "Moss blanketed the old valley flagstones so thickly footsteps made almost no sound. Postman Ah Zhe carried an olive canvas satchel stocked never with rush parcels—only unhurried postcards shared between weather watchers and cabin carpenters."
+        },
+        "pauseSeconds": 4.0,
+        "cueTag": "opening"
+      },
+      {
+        "index": 1,
+        "heading": { "zhHans": "二 · 木桥下的浅溪", "en": "II. Below the Cedar Footbridge" },
+        "body": {
+          "zhHans": "路过第二座窄木桥时，他总要在栏杆前站两分钟，看底下山溪把几片红枫叶推着绕过鹅卵石。水声清透却一点不吵，反倒把山谷衬得更加宽阔。",
+          "en": "At the second timber footbridge, he always lingered two minutes watching amber maple leaves spin gently past river stones. Clear water never crowded the silence; it deepened the valley."
+        },
+        "pauseSeconds": 4.0,
+        "cueTag": "breathe"
+      },
+      {
+        "index": 2,
+        "heading": { "zhHans": "三 · 涂绿漆的铁皮信箱", "en": "III. The Moss-Green Postbox" },
+        "body": {
+          "zhHans": "山腰老画室外的铁皮信箱有些掉漆。阿哲拉开小铜门，把一张写着「本周山核桃已熟，周日喝汤」的手写卡放进去，再轻声把门扣拨严实，生怕惊动屋里午睡的人。",
+          "en": "At the hillside studio's weathered green mailbox, he tucked inside a handwritten card noting wild walnuts were ripe for Sunday broth, latching the brass clasp silently so nobody napping indoors would wake."
+        },
+        "pauseSeconds": 4.0,
+        "cueTag": "calm"
+      },
+      {
+        "index": 3,
+        "heading": { "zhHans": "四 · 暮雨起风时", "en": "IV. Dusk Drizzle Begins" },
+        "body": {
+          "zhHans": "往回走时天色淡成鸽灰色，林梢先起了一阵温和山风，几息之后，细密凉雨沙沙地落在宽大树冠上。树冠替他挡住大半水汽，山路只是变得微潮而安静。",
+          "en": "Turning homeward beneath dove-gray twilight, cool gusts brushed tall pine crowns before steady drizzle settled over the canopy—leaving the shaded footpath softly hushed and damp."
+        },
+        "pauseSeconds": 4.5,
+        "cueTag": "drift"
+      },
+      {
+        "index": 4,
+        "heading": { "zhHans": "五 · 屋檐下的一只空信袋", "en": "V. Satchel on the Peg" },
+        "body": {
+          "zhHans": "回到山脚值班小屋，他把帆布包挂回门后木钉上，脱掉沾了水珠的风衣。炭火盆里还有白昼余温，木屋四壁听着林间落雨，仿佛一只倒扣的安稳木碗。",
+          "en": "Back at the lower trail cottage, he hung the empty canvas strap upon an oak peg and slipped off his damp coat. Warm charcoal waited inside a shelter shaped against night rain like an upturned wooden bowl."
+        },
+        "pauseSeconds": 4.5,
+        "cueTag": "sink"
+      },
+      {
+        "index": 5,
+        "heading": { "zhHans": "六 · 明日再寄的回音", "en": "VI. Tomorrow's Reply" },
+        "body": {
+          "zhHans": "桌上放着一只空白信封，但他今晚并不打算提笔。在松谷里，连风都会等到睡醒了再决定往哪面山坡吹去。",
+          "en": "A blank cream envelope rested on his desk, untouched for tonight. Even mountain wind in Pine Valley waits until morning to choose its next hillside."
+        },
+        "pauseSeconds": 5.0,
+        "cueTag": "sleep"
+      }
+    ]
+  },
+  {
+    "id": "story_sleeper_car_stars",
+    "kind": "bedtimeStory",
+    "category": "journey",
+    "title": { "zhHans": "卧铺车厢的星图", "en": "Star Charts from Berth Nine" },
+    "subtitle": { "zhHans": "穿越无尽高原夜色，枕下铁轨把清醒晃成睡意", "en": "Crossing high plateau nightscapes while steel rails rock alertness into calm rest." },
+    "authorNote": {
+      "zhHans": "推荐搭配「午夜蒸汽列车」或「极光深空」声景使用，伴随车体轻微节律放松入眠。",
+      "en": "Designed alongside Sleeper Car Nocturne or Aurora Deep Orbit for rhythmic travel serenity."
+    },
+    "estimatedMinutes": 13,
+    "scenarios": ["sleep", "commute", "meditation"],
+    "recommendedSoundscapeID": "00000001-0000-4000-8000-000000000010",
+    "accentHex": 7711678,
+    "segments": [
+      {
+        "index": 0,
+        "heading": { "zhHans": "一 · 九号软卧小台灯", "en": "I. Lamp by Berth Nine" },
+        "body": {
+          "zhHans": "列车十一点半驶离最后一座点灯的小镇。你拧熄顶灯，只留床头那只黄铜小阅读灯，光圈刚好笼住半本翻开的旧天文册和一杯快凉透的淡茶。",
+          "en": "At eleven-thirty the express cleared the last lit station. Clicking off overhead glare left only the brass berth lamp—just bright enough for half a star atlas and cooling jasmine tea."
+        },
+        "pauseSeconds": 4.0,
+        "cueTag": "opening"
+      },
+      {
+        "index": 1,
+        "heading": { "zhHans": "二 · 四拍均匀钢轨", "en": "II. Four-Beat Cadence" },
+        "body": {
+          "zhHans": "车轮跨过接缝时发出「咚嗒——咚嗒——」的温厚回响，像一只训练有素的大提琴手反复拉着同一段稳定低音。",
+          "en": "Steel bogies ticked over expansion joints—da-dum, da-dum—steady as a patient cellist holding one reassuring bass ostinato across miles."
+        },
+        "pauseSeconds": 4.0,
+        "cueTag": "calm"
+      },
+      {
+        "index": 2,
+        "heading": { "zhHans": "三 · 熄灯之后的玻璃窗", "en": "III. Darkened Windowpane" },
+        "body": {
+          "zhHans": "把小台灯拨暗两档，贴近双层车窗往外望。没有城市光害的高原夜空突然现出密密银尘，猎户座的腰带三颗亮星正斜斜悬在远山脊线上。",
+          "en": "Dimming the berth bulb uncovered the dark plateau sky beyond the glass. Free of city glare, Orion's three belt stars angled serenely over dark ridgelines."
+        },
+        "pauseSeconds": 4.5,
+        "cueTag": "breathe"
+      },
+      {
+        "index": 3,
+        "heading": { "zhHans": "四 · 走廊那端的蒸汽丝嘶", "en": "IV. Hiss Along the Corridor" },
+        "body": {
+          "zhHans": "隔壁连接处传来供暖管极微弱的蒸汽轻响，暖气把窄床烘得刚好干爽松软。远方偶尔飘过一声低沉汽笛，随即迅速消融在旷野夜风里。",
+          "en": "Soft radiator steam hissed down the corridor, keeping woolen blankets dry and cozy. Once, a distant whistle sounded miles ahead and vanished swiftly into open steppe wind."
+        },
+        "pauseSeconds": 4.5,
+        "cueTag": "drift"
+      },
+      {
+        "index": 4,
+        "heading": { "zhHans": "五 · 地图不再重要", "en": "V. Folding the Atlas" },
+        "body": {
+          "zhHans": "你合上星图册压在枕旁，不再去数这列火车此刻究竟经过哪个经纬度。因为铁轨早把方向安排妥当，乘客唯一的工作就是安心休息。",
+          "en": "You closed the star atlas beside your pillow, releasing the urge to track every milepost. Tracks already knew the route; a passenger's sole task was to rest."
+        },
+        "pauseSeconds": 4.5,
+        "cueTag": "sink"
+      },
+      {
+        "index": 5,
+        "heading": { "zhHans": "六 · 枕着大地起伏入梦", "en": "VI. Rocked Into Slumber" },
+        "body": {
+          "zhHans": "眼皮随着轻微摇晃顺理成章地阖拢，银河连同枕下四拍钢轨声一起，静悄悄陪你滑入天亮前最深的那段睡眠。",
+          "en": "Eyelids drifted shut in lockstep with the gentle sway, carrying silver starlight and steel-rail rhythm quietly toward dawn."
+        },
+        "pauseSeconds": 5.0,
+        "cueTag": "sleep"
+      }
+    ]
+  },
+  {
+    "id": "story_rainy_bookshop",
+    "kind": "bedtimeStory",
+    "category": "cityNight",
+    "title": { "zhHans": "檐下旧书店的熄灯时刻", "en": "Closing Hour at the Rainy Bookshop" },
+    "subtitle": { "zhHans": "橡木书梯、挂钟嘀嗒与雨夜玻璃橱窗后的最后一小时", "en": "Oak ladders, pendulum clicks, and the quiet hour after flipping the closed sign." },
+    "authorNote": {
+      "zhHans": "搭配「午夜书店」或「壁炉书房」阅读，非常适合习惯深夜睡前阅读的灵魂。",
+      "en": "Set alongside Midnight Bookshop or Fireside Study—written for late-evening readers."
+    },
+    "estimatedMinutes": 11,
+    "scenarios": ["reading", "sleep", "relaxation"],
+    "recommendedSoundscapeID": "00000003-0000-4000-8000-000000000202",
+    "accentHex": 14848341,
+    "segments": [
+      {
+        "index": 0,
+        "heading": { "zhHans": "一 · 木牌翻到休息中", "en": "I. Flipping the Door Sign" },
+        "body": {
+          "zhHans": "十点半，门口铜铃随最后一位抱着牛皮纸包书的客人响完，雨夜旧书店迎回一整屋无人打扰的松木与旧纸香。店主老顾把门扉木牌翻到「CLOSED」，顺手挂上黄铜插销。",
+          "en": "At ten-thirty the brass shop bell chimed out its final patron clutching a kraft-wrapped paperback. Old Gu turned the timber door plaque to 'Closed' and slid the brass latch home."
+        },
+        "pauseSeconds": 4.0,
+        "cueTag": "opening"
+      },
+      {
+        "index": 1,
+        "heading": { "zhHans": "二 · 雨帘之外的世界", "en": "II. Outside the Display Window" },
+        "body": {
+          "zhHans": "雨水连成银丝从二楼老石檐挂下来，正好挡住街头最后一班慢行的白色轿车。屋里暖黄壁灯贴在红砖墙上，照亮一排排磨毛脊背的硬壳精装书。",
+          "en": "Beads of rain hung from upper sandstone eaves like translucent linen, blurring passing headlights into pale gold smears across rows of clothbound spines indoors."
+        },
+        "pauseSeconds": 4.0,
+        "cueTag": "calm"
+      },
+      {
+        "index": 2,
+        "heading": { "zhHans": "三 · 三楼老座钟的报时", "en": "III. The Gallery Pendulum" },
+        "body": {
+          "zhHans": "夹层台阶旁的红木挂钟准整点发出清润但不刺耳的一声「叮」。白天总被翻书和低语掩盖的擒纵轮滴答，这会儿成了整屋子的平稳心跳。",
+          "en": "By the mezzanine steps, an oak grandfather clock struck once without harshness. Hidden beneath daytime footsteps, its crisp pendulum beat now anchored every shelf."
+        },
+        "pauseSeconds": 4.0,
+        "cueTag": "breathe"
+      },
+      {
+        "index": 3,
+        "heading": { "zhHans": "四 · 收拢散落书签", "en": "IV. Gathering Paper Bookmarks" },
+        "body": {
+          "zhHans": "老顾沿着过道将几本读者随手搁在圆凳上的画册归回原架。指尖拂过微凉书脊时，动作缓得像是在抚顺一只正在打盹的长毛猫。",
+          "en": "Walking narrow aisles, he returned stray folios left atop round stools. Fingertips brushed cool linen spines gently, as if smoothing fur on a sleeping cat."
+        },
+        "pauseSeconds": 4.5,
+        "cueTag": "drift"
+      },
+      {
+        "index": 4,
+        "heading": { "zhHans": "五 · 逐一拧暗的台灯", "en": "V. Dimming Reading Lamps" },
+        "body": {
+          "zhHans": "诗歌区、建筑史区、植物图谱区的绿色玻璃台灯挨个熄灭，每一盏暗下去，屋里的阴影就变得更柔软一分，只有雨滴落在门槛外始终保持同样的轻柔节律。",
+          "en": "Green banker lamps clicked dark section by section—poetry, architecture, botanical plates—deepening soft amber shadows while eaves rain kept identical quiet tempo outside."
+        },
+        "pauseSeconds": 4.5,
+        "cueTag": "sink"
+      },
+      {
+        "index": 5,
+        "heading": { "zhHans": "六 · 纸页合拢的夜晚", "en": "VI. Books Asleep" },
+        "body": {
+          "zhHans": "几万册故事此刻都在各自的字母与段落里沉睡。老顾拉上遮光布帘上楼安歇，明天太阳再照进橱窗之前，没有任何问题会打扰这一室安静。",
+          "en": "Ten thousand stories slept peacefully inside folded paper bindings. Drawing the stairwell curtain shut, he left the dark shop guarded only by rain and unhurried time."
+        },
+        "pauseSeconds": 5.0,
+        "cueTag": "sleep"
+      }
+    ]
+  },
+  {
+    "id": "story_harbor_foghorn",
+    "kind": "bedtimeStory",
+    "category": "journey",
+    "title": { "zhHans": "雾港与漂流木船", "en": "Foghorn Over Driftwood Harbor" },
+    "subtitle": { "zhHans": "浓雾覆盖的小木港湾里，锚链微响伴你安稳靠岸", "en": "Inside a mist-wrapped timber harbor where anchor lines hold your hull steady until dawn." },
+    "authorNote": {
+      "zhHans": "搭配「潮汐洞窟」或「海岸日出」声景，体验港湾水波托举身体的失重安心感。",
+      "en": "Best with Tidal Sea Cave or Coastal Daybreak to sense sheltered harbor buoyancy."
+    },
+    "estimatedMinutes": 11,
+    "scenarios": ["sleep", "relaxation", "nature"],
+    "recommendedSoundscapeID": "00000003-0000-4000-8000-000000000210",
+    "accentHex": 6333636,
+    "segments": [
+      {
+        "index": 0,
+        "heading": { "zhHans": "一 · 驶入避风湾", "en": "I. Entering the Cove" },
+        "body": {
+          "zhHans": "暮色降临前最后十海里，灰白色海雾慢慢漫过松林岬角。木帆船顺着微风转进月牙形内湾，帆布落下的刹那，风声一下子收进宽阔的防波堤外。",
+          "en": "Ten miles before dusk, pale silver fog spilled over pine headlands. Slipping past the breakwater into a crescent bay, halyards dropped slack and wind hushed outside the jetty."
+        },
+        "pauseSeconds": 4.0,
+        "cueTag": "opening"
+      },
+      {
+        "index": 1,
+        "heading": { "zhHans": "二 · 水波轻拍船壳", "en": "II. Water Along the Hull" },
+        "body": {
+          "zhHans": "停妥锚缆后，外海浪涌早已变得十分平缓，只在船舷外侧发出「哗、轻歇、再哗」的拍打声，像是大海在轻轻测试木船睡着了没有。",
+          "en": "With mooring lines knotted cleanly, ocean swells flattened into gentle laps against pine planking—slap, pause, sigh—as if the cove tested whether the little boat was drowsing."
+        },
+        "pauseSeconds": 4.0,
+        "cueTag": "calm"
+      },
+      {
+        "index": 2,
+        "heading": { "zhHans": "三 · 舱底黄铜气压计", "en": "III. Brass Barometer" },
+        "body": {
+          "zhHans": "窄窄的前舱里悬着一只圆润黄铜风铃，随船身极其微小的摇摆才偶尔轻碰一下。煤油小灯稳在吊架中央，映得舱顶木梁像琥珀一样温润。",
+          "en": "A small brass bell hung in the forecabin, chiming barely once a minute on subtle harbor swells while a gimballed cabin lamp washed timber beams in warm amber."
+        },
+        "pauseSeconds": 4.5,
+        "cueTag": "breathe"
+      },
+      {
+        "index": 3,
+        "heading": { "zhHans": "四 · 远方防波堤雾号", "en": "IV. Distant Harbor Horn" },
+        "body": {
+          "zhHans": "每过两分钟，两里外的岬角雾号会发出极低沉温厚的呜鸣，不是警告，而更像老港长向港内每一艘停泊船只道一声晚安。",
+          "en": "Every two minutes the outer point sounded one low, velvety foghorn—never urgent, rather a harbor master wishing every moored vessel a calm watch."
+        },
+        "pauseSeconds": 4.5,
+        "cueTag": "drift"
+      },
+      {
+        "index": 4,
+        "heading": { "zhHans": "五 · 锚已稳稳扎入沙床", "en": "V. Anchor Set in Sand" },
+        "body": {
+          "zhHans": "你躺在铺了干草褥的船铺上，感觉整个身体被温柔托在海水浮力之上，却又被粗麻缆绳牢牢系向陆地，既有自由感又有安全感。",
+          "en": "Stretched out on the dry cabin bunk, you felt weightlessly buoyed by dark water yet anchored snugly to granite bollards—simultaneously free and completely safe."
+        },
+        "pauseSeconds": 4.5,
+        "cueTag": "sink"
+      },
+      {
+        "index": 5,
+        "heading": { "zhHans": "六 · 雾散之前不必起身", "en": "VI. Rest Until Fog Lifts" },
+        "body": {
+          "zhHans": "晨雾通常要到上午九点才会散开。这段漫长安全的静默窗口全部归你所有，只管安心随着温柔水波睡去。",
+          "en": "Morning haze rarely clears here before nine. All those quiet sheltered hours belong completely to your rest."
+        },
+        "pauseSeconds": 5.0,
+        "cueTag": "sleep"
+      }
+    ]
+  },
+  {
+    "id": "story_moss_courtyard",
+    "kind": "bedtimeStory",
+    "category": "natureFable",
+    "title": { "zhHans": "石灯笼与青苔庭院", "en": "Stone Lantern in the Moss Garden" },
+    "subtitle": { "zhHans": "秋夜细雨落在京都苔庭的碎石与风铃上，时间仿佛慢了十倍", "en": "Fine autumn drizzle touches moss, bamboo, and copper chimes where clocks run tenfold slower." },
+    "authorNote": {
+      "zhHans": "搭配创作者预设「京都雨庭」或标准预设「檐下听铃 / 江南檐雨」尤佳。",
+      "en": "Pairs seamlessly with Kyoto Moss Courtyard, Eaves & Wind Chimes, or Courtyard Eaves Rain."
+    },
+    "estimatedMinutes": 10,
+    "scenarios": ["meditation", "sleep", "reading"],
+    "recommendedSoundscapeID": "00000003-0000-4000-8000-000000000203",
+    "accentHex": 7321272,
+    "segments": [
+      {
+        "index": 0,
+        "heading": { "zhHans": "一 · 檐下木廊", "en": "I. Cedar Veranda" },
+        "body": {
+          "zhHans": "脱鞋坐上被几代雨雾打磨发亮的深色杉木走廊，双脚自然悬垂在铺满白砂的小庭外侧。空气湿度刚好，呼吸吸进去时凉而不冰。",
+          "en": "Sitting upon the smooth darkened cedar veranda above raked white gravel, cool evening moisture carried no chill—only velvet moss scent on each breath."
+        },
+        "pauseSeconds": 4.0,
+        "cueTag": "opening"
+      },
+      {
+        "index": 1,
+        "heading": { "zhHans": "二 · 雨落杉苔之间", "en": "II. Rain on Velvet Moss" },
+        "body": {
+          "zhHans": "细雨落在硬瓦上声音脆，落在厚青苔上却几乎吸去全部声响，只余下一片圆润柔软的背景沙沙，恰如心绪逐渐褪去棱角的过程。",
+          "en": "Raindrops tapped crisp porcelain against clay tiles, yet vanished into thick green moss with scarcely a whisper—rounding sharp mental edges into soft dusk."
+        },
+        "pauseSeconds": 4.0,
+        "cueTag": "calm"
+      },
+      {
+        "index": 2,
+        "heading": { "zhHans": "三 · 添水竹筒", "en": "III. The Bamboo Weir" },
+        "body": {
+          "zhHans": "院角石钵旁的斜切竹筒每半分钟注满一次清泉，轻轻一倾「咚」地敲击底石，余韵沿着湿空气滑出三步便安安静静散去。",
+          "en": "Every thirty seconds a tilted bamboo spout filled from the hillside spring, tipped cleanly with one hollow tap against wet river stone, and settled back into hush."
+        },
+        "pauseSeconds": 4.5,
+        "cueTag": "breathe"
+      },
+      {
+        "index": 3,
+        "heading": { "zhHans": "四 · 石灯笼的微火", "en": "IV. Paper Window Flame" },
+        "body": {
+          "zhHans": "和纸糊成的石灯窗格后点着小小一截菜籽油灯，暖光只在三尺苔地上画出一个柔和光圈，把更远处的竹影留给夜晚自己照看。",
+          "en": "Behind rice-paper lattice, a tiny oil wick cast a warm halo scarcely three feet across damp moss, leaving tall bamboo shadows safely to the dark."
+        },
+        "pauseSeconds": 4.5,
+        "cueTag": "drift"
+      },
+      {
+        "index": 4,
+        "heading": { "zhHans": "五 · 无事可追赶", "en": "V. Nothing Left to Chase" },
+        "body": {
+          "zhHans": "在这里没有人问今天完成了几张榜单。青苔用一百年慢慢长满一块石面，今晚你也完全可以允许自己只安心休息。",
+          "en": "Nobody here keeps score on daily productivity. Moss takes decades crossing one garden boulder; tonight you may rest with the same unhurried grace."
+        },
+        "pauseSeconds": 4.5,
+        "cueTag": "sink"
+      },
+      {
+        "index": 5,
+        "heading": { "zhHans": "六 · 合上纸拉门", "en": "VI. Sliding the Shoji Shut" },
+        "body": {
+          "zhHans": "你起身轻推合上桑皮纸拉门，雨声立刻变作隔着一层柔和宣纸的白幕，屋内铺着暖意融融的荞麦枕，一夜无梦亦无忧。",
+          "en": "Sliding the mulberry-paper screen closed turned courtyard rainfall into a muted hush around warm linen bedding—clear, sheltered, and unhurried."
+        },
+        "pauseSeconds": 5.0,
+        "cueTag": "sleep"
+      }
+    ]
+  },
+  {
+    "id": "story_glass_observatory",
+    "kind": "bedtimeStory",
+    "category": "abstractMeditation",
+    "title": { "zhHans": "云端玻璃天文台", "en": "The Glass Observatory Above the Clouds" },
+    "subtitle": { "zhHans": "在云层之上的安静透明穹顶中，用宏观宇宙尺度安顿微小焦虑", "en": "Inside a tranquil glass dome floating above cloud decks where small worries turn weightless." },
+    "authorNote": {
+      "zhHans": "搭配「极光深空」或「星尘颂钵禅修」，利用星际尺度帮助大脑卸载日间紧迫感。",
+      "en": "Accompanied by Aurora Deep Orbit or Stardust Singing Bowl to widen perspective before sleep."
+    },
+    "estimatedMinutes": 12,
+    "scenarios": ["meditation", "sleep", "creative"],
+    "recommendedSoundscapeID": "00000003-0000-4000-8000-000000000207",
+    "accentHex": 12098792,
+    "segments": [
+      {
+        "index": 0,
+        "heading": { "zhHans": "一 · 穿过积云之上", "en": "I. Rising Clear of Cloud Decks" },
+        "body": {
+          "zhHans": "想象你乘着一只全静音透明电梯升过三千米积云层。下面的雨阵与都市霓虹很快变成柔软绵白的绒毯，你眼前忽然打开整片墨蓝色无边天穹。",
+          "en": "Picture ascending effortlessly in a silent lift past three kilometers of cloud deck. City lights flatten below into silver wool while a deep sapphire canopy opens above."
+        },
+        "pauseSeconds": 4.0,
+        "cueTag": "opening"
+      },
+      {
+        "index": 1,
+        "heading": { "zhHans": "二 · 没有风阻的穹顶", "en": "II. Stillness Under Glass" },
+        "body": {
+          "zhHans": "云端天文台没有繁重仪器，只在正中放了一张贴合脊柱曲线的宽大躺椅。穹顶外高空气流缓缓流过，在室内听起来像极了温驯深沉的长音合成风琴。",
+          "en": "No noisy machinery fills this glass dome—only one curved recliner centered beneath stars. High-altitude currents brushing the dome sound like a gentle harmonic pad."
+        },
+        "pauseSeconds": 4.0,
+        "cueTag": "calm"
+      },
+      {
+        "index": 2,
+        "heading": { "zhHans": "三 · 缩小的时间颗粒", "en": "III. Cosmic Perspective" },
+        "body": {
+          "zhHans": "你抬头望见一束在四百年前就已经出发、今晚刚好抵达窗面的淡蓝星光。那些白天里看似天大的回复时限和措辞纠结，忽然变得像沙粒一样轻小无害。",
+          "en": "Four-hundred-year-old starlight settles gently upon your sleeves. Under that calm horizon, daytime email deadlines shrink into harmless dust."
+        },
+        "pauseSeconds": 4.5,
+        "cueTag": "breathe"
+      },
+      {
+        "index": 3,
+        "heading": { "zhHans": "四 · 月光垂落指尖", "en": "IV. Lunar Tide Within" },
+        "body": {
+          "zhHans": "把十根手指完全松散地搭在扶手上。体会每一次极慢的吸气都在把头顶那股微热向外排散，让微凉星辉顺着呼吸融进四肢关节。",
+          "en": "Let all ten fingers rest slack on wide armrests. Every slow exhale lets daytime mental heat disperse into cool, spacious midnight air."
+        },
+        "pauseSeconds": 4.5,
+        "cueTag": "drift"
+      },
+      {
+        "index": 4,
+        "heading": { "zhHans": "五 · 云层慢速流逝", "en": "V. Slow Cloud Drift" },
+        "body": {
+          "zhHans": "脚下厚云带着大地所有的繁忙自顾自往东边慢悠悠飘走，你不需追逐，也无须挽留。此刻只保留呼吸与重力的平稳对话。",
+          "en": "Thick cloud decks drift lazily eastward carrying everyone's urgencies along—requiring nothing from you except steady breathing and gravity."
+        },
+        "pauseSeconds": 4.5,
+        "cueTag": "sink"
+      },
+      {
+        "index": 5,
+        "heading": { "zhHans": "六 · 星空关灯", "en": "VI. Curtain Over the Dome" },
+        "body": {
+          "zhHans": "天文台自动放下深丝绒防光幕布，只把那缕安稳星光留在眼睑背面。安心睡吧，地球自有节奏继续自转到明早。",
+          "en": "Velvet shades draw cleanly over the glass while quiet orbital warmth lingers behind closed eyes. Sleep well; Earth will keep turning smoothly till morning."
+        },
+        "pauseSeconds": 5.0,
+        "cueTag": "sleep"
+      }
+    ]
+  },
+  {
+    "id": "story_silent_clockmaker",
+    "kind": "bedtimeStory",
+    "category": "cityNight",
+    "title": { "zhHans": "停摆钟表匠的阁楼", "en": "The Quiet Clockmaker's Loft" },
+    "subtitle": { "zhHans": "老城屋顶阁楼上，所有走得太快的发条终于放慢半拍", "en": "High in an old-quarter attic, hurried springs finally slow down to half tempo." },
+    "authorNote": {
+      "zhHans": "搭配「秋林木屋」或「琥珀壁炉」，在均匀而柔和的钟表刻度感里安顿节奏感。",
+      "en": "Pairs wonderfully with Amber Study Hearth or Midnight Bookshop for rhythmic calm."
+    },
+    "estimatedMinutes": 11,
+    "scenarios": ["sleep", "reading", "relaxation"],
+    "recommendedSoundscapeID": "00000003-0000-4000-8000-000000000211",
+    "accentHex": 15247450,
+    "segments": [
+      {
+        "index": 0,
+        "heading": { "zhHans": "一 · 三十二只钟的不同脾气", "en": "I. Thirty-Two Pendulums" },
+        "body": {
+          "zhHans": "老城面包店楼上的小阁楼属于钟表匠周伯。墙上挂着三十二只年代各异的木壳挂钟，但他从来不把它们校准到同一秒，而是任由大家各自快慢半拍。",
+          "en": "Above an old-town bakery lived clockmaker Uncle Zhou. Thirty-two wooden wall clocks hung across his rafters, yet he deliberately never synced them to one rigid tick—letting each keep an easy individual pace."
+        },
+        "pauseSeconds": 4.0,
+        "cueTag": "opening"
+      },
+      {
+        "index": 1,
+        "heading": { "zhHans": "二 · 为忙人调慢齿轮", "en": "II. Adjusting Overwound Springs" },
+        "body": {
+          "zhHans": "白天常有神色仓皇的年轻人拎着走快了的机械表来修。周伯洗干净游丝后，总顺带多送一句：表停下来滴点油就行，人也别忘了每隔一阵给发条卸卸力。",
+          "en": "Hurried young clerks often brought in racing wristwatches. After oiling each hairspring cleanly, Uncle Zhou always reminded them: wheels need rest between tensions too."
+        },
+        "pauseSeconds": 4.0,
+        "cueTag": "calm"
+      },
+      {
+        "index": 2,
+        "heading": { "zhHans": "三 · 雨夜小炭炉", "en": "III. Attics and Rain" },
+        "body": {
+          "zhHans": "每到夜深十一点，他只留工作台角落那只深色橡木老钟继续走动，其余钟摆全部轻轻挂住休眠。顿时整个阁楼像潮水退去般空出一整片温暖安静。",
+          "en": "At eleven nightly he cradled every pendulum save one seasoned oak cabinet clock, instantly clearing the rafters like outgoing tidewater into broad golden quiet."
+        },
+        "pauseSeconds": 4.5,
+        "cueTag": "breathe"
+      },
+      {
+        "index": 3,
+        "heading": { "zhHans": "四 · 橡木壁炉的微爆响", "en": "IV. Dry Oak Embers" },
+        "body": {
+          "zhHans": "桌下铸铁炉子里烧着前年存下的干燥苹果木，木纹裂开时发出轻柔甜暖的声响，空气里带着淡淡木屑清香。",
+          "en": "Seasoned applewood crackled gently beneath his workbench inside a little iron stove, filling the attic with subtle sweet cedar warmth."
+        },
+        "pauseSeconds": 4.5,
+        "cueTag": "drift"
+      },
+      {
+        "index": 4,
+        "heading": { "zhHans": "五 · 放大镜扣上木盒", "en": "V. Putting the Loupe Away" },
+        "body": {
+          "zhHans": "周伯摘下右眼卡着的黑框放大镜，搁回绒布衬里的小木盒。今晚不修任何齿轮了，哪怕有颗小螺丝没上紧，明天清晨亮着日光再去摸索也不迟。",
+          "en": "Slipping the watchmaker's loupe off his brow into a velvet tray, he left the final screw for morning sunlight—nothing mechanical ever spoils overnight."
+        },
+        "pauseSeconds": 4.5,
+        "cueTag": "sink"
+      },
+      {
+        "index": 5,
+        "heading": { "zhHans": "六 · 时间变成一条河", "en": "VI. Unmeasured Hours" },
+        "body": {
+          "zhHans": "唯一还在走动的橡木老钟声音低沉温柔，不再催人赶路，只像是整座屋子安稳呼吸的节奏伴奏。今夜没有赶不上的时间。",
+          "en": "That lone remaining clock tapped so softly it no longer measured urgency—merely keeping tender rhythm with peaceful sleep."
+        },
+        "pauseSeconds": 5.0,
+        "cueTag": "sleep"
+      }
+    ]
+  },
+  {
+    "id": "story_orbital_drift",
+    "kind": "bedtimeStory",
+    "category": "abstractMeditation",
+    "title": { "zhHans": "缓慢旋转的银色星环", "en": "Drifting Along the Silver Ring" },
+    "subtitle": { "zhHans": "一次无重力的纯粹感官想象旅程，消融四肢与思绪紧绷", "en": "A weightless sensory daydream guiding stiff limbs and racing focus into deep stillness." },
+    "authorNote": {
+      "zhHans": "强烈推荐搭配「心跳摇篮」或「极光深空」，戴上耳机或置于床侧外放均可。",
+      "en": "Recommended alongside Quiet Pulse Cradle or Aurora Deep Orbit for zero-gravity decompression."
+    },
+    "estimatedMinutes": 10,
+    "scenarios": ["sleep", "meditation", "relaxation"],
+    "recommendedSoundscapeID": "00000003-0000-4000-8000-000000000212",
+    "accentHex": 12098792,
+    "segments": [
+      {
+        "index": 0,
+        "heading": { "zhHans": "一 · 零重力的起步", "en": "I. Weightless Margin" },
+        "body": {
+          "zhHans": "试着想象你的床褥正处于一颗遥远冰巨星外环带的平静阴影面里。这里没有上下左右需要勉强支撑的姿势，只有柔和恒定的温和托举感。",
+          "en": "Imagine your mattress resting inside the calm shadow of an ice giant's outer ring. No posture demands effort here; soft buoyancy holds every curve."
+        },
+        "pauseSeconds": 4.0,
+        "cueTag": "opening"
+      },
+      {
+        "index": 1,
+        "heading": { "zhHans": "二 · 细碎冰晶擦身而过", "en": "II. Dust of Silvery Ice" },
+        "body": {
+          "zhHans": "千万颗细微如白糖的透明冰晶以每秒几厘米的速度从身旁漂浮经过，互不碰撞，安静保持着各自温柔的间距。",
+          "en": "Millions of sugar-fine ice motes glide past centimeters away—never colliding, each keeping effortless spacing through quiet obsidian dark."
+        },
+        "pauseSeconds": 4.5,
+        "cueTag": "calm"
+      },
+      {
+        "index": 2,
+        "heading": { "zhHans": "三 · 把呼吸交还宇宙底噪", "en": "III. Cosmic Hum" },
+        "body": {
+          "zhHans": "听见低频脉动的心跳声了吗？那仿佛整片静默星环的心脏，每六秒完成一次温暖扩张与微弱收缩，你的胸腔正不知不觉贴合上去。",
+          "en": "Notice that quiet physiological pulse? Like the serene heartbeat of the entire ring system, expanding warmly as your own chest slows into resonance."
+        },
+        "pauseSeconds": 4.5,
+        "cueTag": "breathe"
+      },
+      {
+        "index": 3,
+        "heading": { "zhHans": "四 · 思绪碎片融入环带", "en": "IV. Letting Fragments Orbit Away" },
+        "body": {
+          "zhHans": "哪怕脑海偶尔冒出一句未完成的工作提醒，不必恼火它打扰，只把它当成一颗飘出视线的小碎冰，任由它沿着外轨道越漂越远。",
+          "en": "If an unfinished task drifts through attention, let it travel effortlessly like one drifting ice pebble sliding farther along the outer arc."
+        },
+        "pauseSeconds": 4.5,
+        "cueTag": "drift"
+      },
+      {
+        "index": 4,
+        "heading": { "zhHans": "五 · 重力温柔回归床面", "en": "V. Warm Gravity Beneath" },
+        "body": {
+          "zhHans": "渐渐地，身体变成一艘顺从重力停泊在星港内的温热小舟——后脑勺沉进枕芯，足跟沉向被窝最深处。",
+          "en": "Gradually weight turns deeply comforting—back of the skull nestling deeper into the pillow, heels anchored warm beneath blankets."
+        },
+        "pauseSeconds": 4.5,
+        "cueTag": "sink"
+      },
+      {
+        "index": 5,
+        "heading": { "zhHans": "六 · 光环无声闭合", "en": "VI. Entering Quiet Night" },
+        "body": {
+          "zhHans": "星环在静默中缓慢旋转了三亿年，今夜只负责保护你一个人整夜安睡。",
+          "en": "This silver ring has turned calmly for three hundred million years; tonight its sole duty is guarding your sleep."
+        },
+        "pauseSeconds": 5.0,
+        "cueTag": "sleep"
+      }
+    ]
+  },
+  {
+    "id": "relax_head_to_toe_scan",
+    "kind": "relaxationScript",
+    "category": "bodyScan",
+    "title": { "zhHans": "从眉心到足尖：全身温柔扫描", "en": "Crown to Toes: Full-Body Scan" },
+    "subtitle": { "zhHans": "经典七站式睡前躯体觉察引导，逐一释放日间隐形紧绷", "en": "Seven-station nighttime somatic scan guiding held tension out of forehead, jaw, and limbs." },
+    "authorNote": {
+      "zhHans": "平躺或半靠于舒适支撑上使用。节奏调至「轻缓」或「慢读」，无须强迫某一部位立刻变暖。",
+      "en": "Rest flat on your back or propped comfortably. Use Gentle or Slow pace; observe sensation without forcing heat or heaviness."
+    },
+    "estimatedMinutes": 10,
+    "scenarios": ["sleep", "relaxation", "meditation"],
+    "recommendedSoundscapeID": "00000001-0000-4000-8000-000000000012",
+    "accentHex": 7321272,
+    "segments": [
+      {
+        "index": 0,
+        "heading": { "zhHans": "准备 · 确定安全支点", "en": "Prep · Settling Into Support" },
+        "body": {
+          "zhHans": "调整枕头与被角到无需再微调的位置。闭上双眼，做三次慢呼吸——吸气时感觉胸背同时撑开，呼气时允许后背整个交给床垫承托。",
+          "en": "Adjust pillow and blankets once so no fiddling remains. Close eyes for three unhurried breaths, releasing your entire spine's weight down onto the mattress."
+        },
+        "pauseSeconds": 5.0,
+        "cueTag": "prep"
+      },
+      {
+        "index": 1,
+        "heading": { "zhHans": "第一站 · 眉心、眼周与下颌", "en": "Station 1 · Brow, Eyes & Jaw" },
+        "body": {
+          "zhHans": "把注意力轻轻放在两道眉毛中间。想象原本聚在眉心的线条向左右太阳穴抹平；让眼球安稳退回眼窝深处；上下牙齿悄悄松开两毫米缝隙，舌头放松。",
+          "en": "Notice the space between your eyebrows. Feel frown lines melt gently toward both temples. Let eyes settle back inside their sockets and part your teeth two millimeters."
+        },
+        "pauseSeconds": 6.0,
+        "cueTag": "scan"
+      },
+      {
+        "index": 2,
+        "heading": { "zhHans": "第二站 · 颈侧与双肩肩井", "en": "Station 2 · Neck & Shoulders" },
+        "body": {
+          "zhHans": "许多白天的防备感都躲在耸起的双肩里。随一次深长呼气，引导左肩和右肩同时往床头下方和左右两侧沉落一公分，锁骨自然舒展。",
+          "en": "Daytime vigilance hides high inside lifted shoulders. On one unhurried exhale, drop both shoulder blades down away from your ears so collarbones widen cleanly."
+        },
+        "pauseSeconds": 6.0,
+        "cueTag": "scan"
+      },
+      {
+        "index": 3,
+        "heading": { "zhHans": "第三站 · 手臂、手腕与十指", "en": "Station 3 · Arms, Wrists & Palms" },
+        "body": {
+          "zhHans": "觉察敲了一整天键盘的双手与前臂。手掌微张、掌心略微朝上或舒适搭在身体两侧，感觉每一根手指正慢慢变沉变暖。",
+          "en": "Bring awareness down weary forearms into palms and fingertips after a long day at screens. Let knuckles soften open, noticing warmth gathering in each finger."
+        },
+        "pauseSeconds": 5.5,
+        "cueTag": "scan"
+      },
+      {
+        "index": 4,
+        "heading": { "zhHans": "第四站 · 胸廓、胃部与下腹", "en": "Station 4 · Chest & Belly" },
+        "body": {
+          "zhHans": "不去控制呼吸快慢，仅仅旁观胃部与腹壁柔和地随气息轻轻鼓起又落平。如果发现腹肌还在暗自用力，就轻轻对它说一声「可以下班了」。",
+          "en": "Avoid steering your breath; merely witness diaphragm and stomach rising and softening. Any subtle guarding in your belly is invited to knock off for the night."
+        },
+        "pauseSeconds": 6.0,
+        "cueTag": "scan"
+      },
+      {
+        "index": 5,
+        "heading": { "zhHans": "第五站 · 髋部、大腿与双膝", "en": "Station 5 · Hips, Thighs & Knees" },
+        "body": {
+          "zhHans": "将觉知移到骨盆后侧压在床面的触感。放松大腿前后肌肉，允许两个脚尖随重力自然略微向外八字倾倒，不再保持直立姿态。",
+          "en": "Feel heavy pelvic bones resting evenly on sheets. Soften thighs front and back, letting both feet roll gently outward as standing tension drains away."
+        },
+        "pauseSeconds": 5.5,
+        "cueTag": "scan"
+      },
+      {
+        "index": 6,
+        "heading": { "zhHans": "第六站 · 小腿、脚踝与全身合流", "en": "Station 6 · Ankles & Whole Body" },
+        "body": {
+          "zhHans": "最后扫过小腿肚、脚踝与十根脚趾。现在你的身体已连成一片温热沉静的整体，不再有局部需要防卫或用力。只需留在这一片平静的声场里休息。",
+          "en": "Sweep gently down calves, ankles, and all ten toes. Your whole body rests unified, warm, and unguarded inside quiet acoustic sanctuary."
+        },
+        "pauseSeconds": 6.0,
+        "cueTag": "sleep"
+      }
+    ]
+  },
+  {
+    "id": "relax_shoulder_jaw_release",
+    "kind": "relaxationScript",
+    "category": "progressiveRelaxation",
+    "title": { "zhHans": "肩颈与下颌的暮色卸力", "en": "Dusk Release for Jaw and Shoulders" },
+    "subtitle": { "zhHans": "专为长时间看屏与语音会议人群打造的精准上半身松解脚本", "en": "Targeted upper-body unloading crafted after marathon screen sessions and calls." },
+    "authorNote": {
+      "zhHans": "坐姿与仰卧皆可进行，建议搭配「禅室颂钵」或「深林雨夜」声景。",
+      "en": "Works seated or lying down; pair cleanly with Zen Bronze Sanctuary or Midnight Cedar Rain."
+    },
+    "estimatedMinutes": 8,
+    "scenarios": ["relaxation", "deepFocus", "sleep"],
+    "recommendedSoundscapeID": "00000003-0000-4000-8000-000000000205",
+    "accentHex": 8308891,
+    "segments": [
+      {
+        "index": 0,
+        "heading": { "zhHans": "一 · 识别屏幕前倾残留", "en": "I. Spot Screen Posture" },
+        "body": {
+          "zhHans": "盯着屏幕太久，头颅往往不自觉前伸了三公分，颈后肌群整天都在替你拉住重心。现在把后脑勺轻轻向后缩回与脊椎对齐。",
+          "en": "Hours at screens pull the head forward by an inch, leaving neck extensors hauling weight all day. Gently glide your skull back in line over your spine."
+        },
+        "pauseSeconds": 5.0,
+        "cueTag": "opening"
+      },
+      {
+        "index": 1,
+        "heading": { "zhHans": "二 · 耳垂与肩峰拉远", "en": "II. Ears Away from Shoulders" },
+        "body": {
+          "zhHans": "吸气时故意将双肩轻轻耸向耳根五秒钟，感受那份微酸的紧绷感；随后伴随长呼气猛然一松，体会肩峰瞬间掉下去的清凉舒畅。",
+          "en": "Inhale while gently shrugging shoulders toward your ears for five seconds to notice hidden tightness—then exhale and drop them cleanly in one soft plunge."
+        },
+        "pauseSeconds": 6.0,
+        "cueTag": "release"
+      },
+      {
+        "index": 2,
+        "heading": { "zhHans": "三 · 松开咬肌小关节", "en": "III. Unhooking the Masseters" },
+        "body": {
+          "zhHans": "用双手指腹轻轻按一按两耳前方五秒，然后放手。让下巴微微落下，就像快要打出一个特别温柔却不张口的哈欠，咀嚼肌瞬间软化下来。",
+          "en": "Rest fingertips briefly beside your jaw hinges for five seconds, then let go. Allow your lower jaw to float heavy like the quiet start of a soft yawn."
+        },
+        "pauseSeconds": 6.0,
+        "cueTag": "release"
+      },
+      {
+        "index": 3,
+        "heading": { "zhHans": "四 · 喉咙与锁骨空间", "en": "IV. Throat & Collarbone" },
+        "body": {
+          "zhHans": "刚说完许多话的人，喉头往往还处于微紧张预备状态。吞咽一口，感受声带归于安静休眠，今晚不必再向任何人解释或汇报。",
+          "en": "After hours of speaking, vocal cords hover ready to reply. Swallow gently once and grant your voice total off-duty quiet for the evening."
+        },
+        "pauseSeconds": 5.5,
+        "cueTag": "calm"
+      },
+      {
+        "index": 4,
+        "heading": { "zhHans": "五 · 胸背肩胛骨贴合", "en": "V. Melting Shoulder Blades" },
+        "body": {
+          "zhHans": "把注意带到两块肩胛骨之间的上背缝隙。每一次温和吸气像是给那里撑开一扇小窗，呼气时背阔肌如温水顺着两侧流向床面。",
+          "en": "Notice the warm corridor between both shoulder blades. Inhales open light space there; exhales drain dorsal tightness smoothly outward."
+        },
+        "pauseSeconds": 5.5,
+        "cueTag": "sink"
+      },
+      {
+        "index": 5,
+        "heading": { "zhHans": "六 · 轻盈收尾", "en": "VI. Lighter Frame" },
+        "body": {
+          "zhHans": "再轻轻左右晃一毫米确认脖颈此刻有多灵活，维持这份肩宽颈松的安静姿势，继续今晚的休息或专注。",
+          "en": "Check with a tiny gentle nod how light your neck feels now, carrying this unknotted poise smoothly into rest."
+        },
+        "pauseSeconds": 5.0,
+        "cueTag": "close"
+      }
+    ]
+  },
+  {
+    "id": "relax_gravity_sink",
+    "kind": "relaxationScript",
+    "category": "bodyScan",
+    "title": { "zhHans": "重力沉降：向床面融化的十分钟", "en": "Gravity Sink: Melting Into Rest" },
+    "subtitle": { "zhHans": "利用体感重量意象引导全身关闭清醒微肌肉张力", "en": "Using subtle heaviness imagery to switch off waking postural muscle tone." },
+    "authorNote": {
+      "zhHans": "搭配「心跳摇篮」或「极夜冰湖」，帮助过度清醒的身体迅速感受物理安全重量。",
+      "en": "Paired with Quiet Pulse Cradle or Polar Ice Lake to cultivate grounded nighttime weight."
+    },
+    "estimatedMinutes": 9,
+    "scenarios": ["sleep", "relaxation"],
+    "recommendedSoundscapeID": "00000003-0000-4000-8000-000000000212",
+    "accentHex": 6333636,
+    "segments": [
+      {
+        "index": 0,
+        "heading": { "zhHans": "一 · 识别身体的隐形托举", "en": "I. Checking Hidden Effort" },
+        "body": {
+          "zhHans": "躺下之后，我们常常以为身体已经放平，但其实很多部位仍保留着一丝「自己撑住自己」的习惯。今天由重力接手全权工作。",
+          "en": "Even flat in bed, subtle muscles quietly hold posture on habit. Invite gravity to assume one hundred percent of your weight starting now."
+        },
+        "pauseSeconds": 5.0,
+        "cueTag": "opening"
+      },
+      {
+        "index": 1,
+        "heading": { "zhHans": "二 · 后脑勺变沉一分", "en": "II. Weight of the Head" },
+        "body": {
+          "zhHans": "注意力落在枕芯最凹下去的那一点。想象整个头颅装满了温热的清泉，每次呼气它就顺从重力安安静静多陷入软枕一分。",
+          "en": "Sense the exact hollow cradling your skull. Picture gentle warmth pooling inside your head, sinking peacefully deeper into the pillow each exhale."
+        },
+        "pauseSeconds": 5.5,
+        "cueTag": "sink"
+      },
+      {
+        "index": 2,
+        "heading": { "zhHans": "三 · 脊柱与床褥零缝隙", "en": "III. Spine Meeting Mattress" },
+        "body": {
+          "zhHans": "从大椎到尾骨一节一节数下去。不需要压扁腰椎，只是允许背肌向两侧松开，体会每个接触面都在安静而笃定地承托着你。",
+          "en": "Trace softly down vertebrae from neck to tailbone, letting back muscles widen so every contact point feels deeply supported."
+        },
+        "pauseSeconds": 6.0,
+        "cueTag": "sink"
+      },
+      {
+        "index": 3,
+        "heading": { "zhHans": "四 · 双臂宛如灌满温沙", "en": "IV. Warm Sand Along Arms" },
+        "body": {
+          "zhHans": "想象两只手臂被填入了温软细沙，手肘牢牢贴紧棉絮，连抬起一根小指的念头此刻都显得多余。",
+          "en": "Imagine both sleeves lined with warm fine sand. Elbows grow delightfully heavy—even lifting one pinkie feels pleasantly unnecessary."
+        },
+        "pauseSeconds": 5.5,
+        "cueTag": "sink"
+      },
+      {
+        "index": 4,
+        "heading": { "zhHans": "五 · 双腿下沉如泊岸船锚", "en": "V. Anchored Limbs" },
+        "body": {
+          "zhHans": "从膝窝到脚后跟，热意顺着小腿向下流动。双腿此刻沉得像稳稳停靠在沙床上的船锚，彻底失去了任何奔跑或匆忙的意愿。",
+          "en": "Warmth rolls gently down knees and heels until both legs feel moored smoothly like heavy harbor anchors—zero urge left to hurry anywhere."
+        },
+        "pauseSeconds": 5.5,
+        "cueTag": "sink"
+      },
+      {
+        "index": 5,
+        "heading": { "zhHans": "六 · 在温暖沉静中睡去", "en": "VI. Resting Deep" },
+        "body": {
+          "zhHans": "如果下一段自动滚过时你已经几乎快睡着，请彻底停止阅读，直接合眼随这一份踏实的重量滑进梦乡。",
+          "en": "If sleep already tugs gently at your lids before the final scroll ends, let go cleanly and drift right off."
+        },
+        "pauseSeconds": 6.0,
+        "cueTag": "sleep"
+      }
+    ]
+  },
+  {
+    "id": "relax_progressive_muscle",
+    "kind": "relaxationScript",
+    "category": "progressiveRelaxation",
+    "title": { "zhHans": "渐进式肌肉松弛：先收紧再舒展", "en": "Progressive Muscle Unwinding" },
+    "subtitle": { "zhHans": "基于 Jacobson 临床原理，用温和「先绷五秒再陡然放开」对比体会深度松弛", "en": "Adapted clinical tension-contrast cycles: hold softly for five seconds, release into vivid warmth." },
+    "authorNote": {
+      "zhHans": "只需使用约 50% 轻柔力道（切勿抽筋或用蛮力），适合压力大后总觉得浑身紧僵时。",
+      "en": "Apply only mild 50% tension—never strain or cramp. Ideal when stress leaves muscles stubbornly rigid."
+    },
+    "estimatedMinutes": 10,
+    "scenarios": ["relaxation", "sleep"],
+    "recommendedSoundscapeID": "00000001-0000-4000-8000-000000000004",
+    "accentHex": 14848341,
+    "segments": [
+      {
+        "index": 0,
+        "heading": { "zhHans": "引导说明 · 五成轻柔收紧", "en": "Method · Gentle 50% Contrast" },
+        "body": {
+          "zhHans": "大脑有时忘记了彻底松弛是什么滋味，通过「轻微收紧 4 秒 -> 陡然卸载 10 秒」的鲜明反差，神经系统能立刻认出放手的方向。",
+          "en": "Sometimes muscles forget what true slackness feels like. Four gentle seconds of light squeezing followed by sudden release teaches nerves the contrast fast."
+        },
+        "pauseSeconds": 5.0,
+        "cueTag": "prep"
+      },
+      {
+        "index": 1,
+        "heading": { "zhHans": "第一组 · 双拳与前臂", "en": "Cycle 1 · Fists & Forearms" },
+        "body": {
+          "zhHans": "现在轻轻握紧双拳保持四秒——一、二、三、四——立刻同时彻底摊开十根手指！感受血液与温热瞬间涌回掌心和腕关节。",
+          "en": "Curl both hands softly into loose fists—one, two, three, four—now release every finger flat at once! Notice warm tingling rush cleanly back into your palms."
+        },
+        "pauseSeconds": 7.0,
+        "cueTag": "release"
+      },
+      {
+        "index": 2,
+        "heading": { "zhHans": "第二组 · 面部与皱眉", "en": "Cycle 2 · Brow & Cheek" },
+        "body": {
+          "zhHans": "轻眯双眼同时略皱鼻尖保持三秒——一、二、三——呼气陡然舒平！感觉额头变成一面没有任何褶皱的温暖丝绸。",
+          "en": "Squint gently and scrunch your nose—one, two, three—exhale and wipe every crease wide open like smooth warm silk."
+        },
+        "pauseSeconds": 7.0,
+        "cueTag": "release"
+      },
+      {
+        "index": 3,
+        "heading": { "zhHans": "第三组 · 肩背与胸腔", "en": "Cycle 3 · Shoulders & Chest" },
+        "body": {
+          "zhHans": "吸一口气略微将双肩向耳旁提举并用背心微夹四秒——一、二、三、四——长呼一口气，听由整个上半身「噗」地摊平到床面上。",
+          "en": "Inhale, draw shoulder tips subtly upward for four slow beats—one, two, three, four—then sigh out completely as your torso settles loose onto sheets."
+        },
+        "pauseSeconds": 7.0,
+        "cueTag": "release"
+      },
+      {
+        "index": 4,
+        "heading": { "zhHans": "第四组 · 腹部与臀腿", "en": "Cycle 4 · Core & Thighs" },
+        "body": {
+          "zhHans": "肚脐轻轻往里微收、双膝伸直微微发力四秒——一、二、三、四——干脆松劲！感受腰背立刻贴回温柔床褥之上。",
+          "en": "Engage belly lightly and straighten knees just enough to feel muscle tone—four, three, two, one—let go completely into soft support."
+        },
+        "pauseSeconds": 7.0,
+        "cueTag": "release"
+      },
+      {
+        "index": 5,
+        "heading": { "zhHans": "第五组 · 小腿与脚趾回勾", "en": "Cycle 5 · Calves & Toes" },
+        "body": {
+          "zhHans": "把脚趾轻轻向脚心方向弯卷保持三秒（极轻防抽筋）——一、二、三——释放！任双脚自由倾倒，欣赏全身四肢此刻沉静松软的余韵。",
+          "en": "Curl toes subtly downward for three mild beats—never hard—then relax completely, savoring that unmistakable glow across relaxed limbs."
+        },
+        "pauseSeconds": 6.5,
+        "cueTag": "sleep"
+      }
+    ]
+  },
+  {
+    "id": "relax_breath_lantern",
+    "kind": "relaxationScript",
+    "category": "breathingAnchor",
+    "title": { "zhHans": "呼吸提灯：以长呼气安顿神经", "en": "The Breath Lantern: Lengthening Exhale" },
+    "subtitle": { "zhHans": "无需复杂憋气，借光晕想象自然拉长每次呼出曲线", "en": "No straining holds—visualize a soft lantern glow slowing each exhale naturally." },
+    "authorNote": {
+      "zhHans": "推荐搭配「星尘颂钵禅修」或「檐下听铃」，如果吸气不够深切勿强求。",
+      "en": "Matches Stardust Singing Bowl or Eaves & Wind Chimes; breathe lightly rather than aggressively."
+    },
+    "estimatedMinutes": 8,
+    "scenarios": ["meditation", "sleep", "relaxation"],
+    "recommendedSoundscapeID": "00000001-0000-4000-8000-000000000005",
+    "accentHex": 7321272,
+    "segments": [
+      {
+        "index": 0,
+        "heading": { "zhHans": "一 · 找回原本的浅慢呼吸", "en": "I. Meet Your Unedited Breath" },
+        "body": {
+          "zhHans": "先不要刻意深呼吸。只观察当下这三口气息原本有多长、走到胸口还是腹部，像站在林边看风一样保持纯粹好奇。",
+          "en": "Before altering anything, notice three natural breaths exactly as they arrive—shallow or deep—with quiet curiosity."
+        },
+        "pauseSeconds": 5.0,
+        "cueTag": "opening"
+      },
+      {
+        "index": 1,
+        "heading": { "zhHans": "二 · 点起腹腔间的小提灯", "en": "II. Warm Belly Lantern" },
+        "body": {
+          "zhHans": "把吸气想象成给肚脐深处一盏微弱纸灯笼添入温润微风，吸满四分之三即可停手，留一点从容余地。",
+          "en": "Picture a small paper lantern warming softly behind your navel on each easy inhale—filling cleanly to three-quarters capacity with zero strain."
+        },
+        "pauseSeconds": 5.5,
+        "cueTag": "breathe"
+      },
+      {
+        "index": 2,
+        "heading": { "zhHans": "三 · 比吸气慢半拍的呼出", "en": "III. Longer, Softer Exhale" },
+        "body": {
+          "zhHans": "呼气不需要用力吹气，只让空气像漏斗里的细腻细沙一样安稳流尽——大约六拍的长度，迷走神经正随着这份拉长静悄悄释放制动信号。",
+          "en": "Allow air to empty like fine sand trickling from a tilted hourglass for six calm counts—quietly activating vagal calm."
+        },
+        "pauseSeconds": 6.5,
+        "cueTag": "breathe"
+      },
+      {
+        "index": 3,
+        "heading": { "zhHans": "四 · 呼末那半秒空白", "en": "IV. The Quiet Valley Between Breaths" },
+        "body": {
+          "zhHans": "每次呼空之后，别急着抢着吸下一口，静静等候半秒到一秒，让身体自己发出下一次柔和吸入的邀请。",
+          "en": "At the base of each exhale, wait half a second without grabbing the next air; let your ribs invite the next inhale organically."
+        },
+        "pauseSeconds": 6.0,
+        "cueTag": "calm"
+      },
+      {
+        "index": 4,
+        "heading": { "zhHans": "五 · 灯光随眼皮一并调暗", "en": "V. Turning Down the Flame" },
+        "body": {
+          "zhHans": "再来五轮这样温柔的「四吸、六呼、停半息」。每一次吐纳结束，心中那盏提灯仿佛也再柔和地暗下一度，直至变成令人安心的微光。",
+          "en": "Float through five more smooth four-in, six-out cycles while the imaginary lantern dims comfortably down to cozy ember glow."
+        },
+        "pauseSeconds": 6.5,
+        "cueTag": "sink"
+      },
+      {
+        "index": 5,
+        "heading": { "zhHans": "六 · 放手节律，自然睡眠", "en": "VI. Drop All Counting" },
+        "body": {
+          "zhHans": "现在连数字也放下，呼吸已经记得如何照料你整夜的安宁。",
+          "en": "Drop numbers completely now; your lungs already remember how to rock you steadily into quiet sleep."
+        },
+        "pauseSeconds": 5.5,
+        "cueTag": "sleep"
+      }
+    ]
+  },
+  {
+    "id": "relax_desk_decompression",
+    "kind": "relaxationScript",
+    "category": "progressiveRelaxation",
+    "title": { "zhHans": "伏案过载后的眼手与脊柱舒缓", "en": "Post-Desk Eye, Hand & Spine Reset" },
+    "subtitle": { "zhHans": "下班或高强度编码后十分钟重启脚本，快速抹平视觉与腕部疲惫", "en": "Ten-minute post-work reset easing dry eyes, tight wrists, and lower-back stiffness." },
+    "authorNote": {
+      "zhHans": "适合下午切换工作、或合上电脑准备吃晚饭前使用，推荐搭配「晨光林溪」。",
+      "en": "Ideal right after closing your laptop; pairs beautifully with Sunlit Brook & Songbirds."
+    },
+    "estimatedMinutes": 7,
+    "scenarios": ["relaxation", "deepFocus"],
+    "recommendedSoundscapeID": "00000001-0000-4000-8000-000000000007",
+    "accentHex": 8308891,
+    "segments": [
+      {
+        "index": 0,
+        "heading": { "zhHans": "一 · 视线推向无限远", "en": "I. Softening Near Focus" },
+        "body": {
+          "zhHans": "合上眼皮十秒，或者把视线穿过窗户投到街对面的树梢与云际。晶状体肌肉终于不用再紧紧拉着十二英寸近焦距。",
+          "en": "Rest your eyelids shut—or gaze through a distant window toward rooftops and clouds—freeing lens muscles from hours of twelve-inch focal lock."
+        },
+        "pauseSeconds": 5.0,
+        "cueTag": "opening"
+      },
+      {
+        "index": 1,
+        "heading": { "zhHans": "二 · 温热掌心覆眼", "en": "II. Palming Over Eyes" },
+        "body": {
+          "zhHans": "双手快速搓热十秒，虚掩在微闭的眼窝前方，不压迫眼球只感受一片柔和黑影与温热辐射，彻底遮蔽任何像素反光。",
+          "en": "Rub palms briskly warm, then cup lightly over closed eye sockets without pressure—bathing tired retinas in restful pitch darkness."
+        },
+        "pauseSeconds": 6.0,
+        "cueTag": "release"
+      },
+      {
+        "index": 2,
+        "heading": { "zhHans": "三 · 甩手与腕管解压", "en": "III. Resetting Wrists & Fingers" },
+        "body": {
+          "zhHans": "把手放下像甩掉水珠一样轻摇五秒，再将十指张开到最大伸展三秒后放回大腿上，体会指缝通风透气的爽朗。",
+          "en": "Shake hands lightly as if flicking cool water off fingertips, stretch all ten digits wide for three seconds, then rest forearms cleanly loose."
+        },
+        "pauseSeconds": 5.5,
+        "cueTag": "release"
+      },
+      {
+        "index": 3,
+        "heading": { "zhHans": "四 · 坐骨回正与腰椎延展", "en": "IV. Tall Easy Spine" },
+        "body": {
+          "zhHans": "左右略微调整臀部让两边坐骨均匀踩在椅面，吸气时想象头顶有一根细丝把椎骨拉开半厘米空白，呼气不塌腰地放松腹肌。",
+          "en": "Rock gently onto balanced sitting bones, inhale an inch of airy space between vertebrae, and exhale keeping that poised ease."
+        },
+        "pauseSeconds": 5.5,
+        "cueTag": "calm"
+      },
+      {
+        "index": 4,
+        "heading": { "zhHans": "五 · 从「输出态」归位「生活态」", "en": "V. Leaving Work Mode" },
+        "body": {
+          "zhHans": "对电脑里未竟的任务做一句心头标记：「今日工位已闭合」。声音和林溪正提醒着你重新活在立体真实的世界里。",
+          "en": "Draw a clean mental line beneath today's tickets. Bright brook currents return your senses from flat screens to three-dimensional life."
+        },
+        "pauseSeconds": 5.0,
+        "cueTag": "close"
+      }
+    ]
+  },
+  {
+    "id": "relax_mental_shelf",
+    "kind": "relaxationScript",
+    "category": "breathingAnchor",
+    "title": { "zhHans": "思绪归架：把明日待办安放门外", "en": "Shelving Tomorrow's Thoughts" },
+    "subtitle": { "zhHans": "专为「人躺下了脑子却还在排期写代码」的深夜脑内卸载脚本", "en": "Cognitive off-loading ritual for minds still scheduling or debugging long after lights out." },
+    "authorNote": {
+      "zhHans": "搭配「午夜书店」或「深度白幕」，配合可视化储物意象安抚活跃的前额叶。",
+      "en": "Paired with Midnight Bookshop or Deep Masking Veil to gently power down active executive thought."
+    },
+    "estimatedMinutes": 9,
+    "scenarios": ["sleep", "reading", "meditation"],
+    "recommendedSoundscapeID": "00000001-0000-4000-8000-000000000004",
+    "accentHex": 14138972,
+    "segments": [
+      {
+        "index": 0,
+        "heading": { "zhHans": "一 · 承认念头只是在尽职提醒", "en": "I. Honoring the Mind's Watch" },
+        "body": {
+          "zhHans": "睡前脑海一直冒出明天的事，并非你不够自律，而是负责任的大脑怕你明早忘掉。先在心里跟它点点头：「收到，多谢提醒。」",
+          "en": "Midnight planning pops up because an earnest mind fears forgetting tomorrow's priorities. Thank that reminder kindly instead of battling it."
+        },
+        "pauseSeconds": 5.0,
+        "cueTag": "opening"
+      },
+      {
+        "index": 1,
+        "heading": { "zhHans": "二 · 推开那只橡木文件盒", "en": "II. The Wooden Waiting Box" },
+        "body": {
+          "zhHans": "在卧室门外廊下摆着一只厚实有锁的红木储物箱。现在把此刻闪过脑海的那三件明天最烦心的事，折成三张卡片投进箱内。",
+          "en": "Picture a solid oak tray standing calmly outside your bedroom door. Fold tomorrow's top three mental reminders onto paper cards and place them safely inside."
+        },
+        "pauseSeconds": 6.0,
+        "cueTag": "breathe"
+      },
+      {
+        "index": 2,
+        "heading": { "zhHans": "三 · 声明「夜间只读权限」", "en": "III. Setting Bedtime Boundary" },
+        "body": {
+          "zhHans": "箱盖已经稳稳落锁，明早八点闹钟响时你自会原封不动开箱取用，绝不遗漏一条。而从此刻到黎明，枕头上只有「无须决策权」。",
+          "en": "The latch locks gently till eight AM—nothing will vanish overnight. On this pillow, zero executive decisions are authorized until sunrise."
+        },
+        "pauseSeconds": 6.0,
+        "cueTag": "calm"
+      },
+      {
+        "index": 3,
+        "heading": { "zhHans": "四 · 感受鼻尖凉气与枕面暖意", "en": "IV. Cool Nose, Warm Pillow" },
+        "body": {
+          "zhHans": "若刚才的念头又偷偷探出半个头，毫不责怪自己，只轻轻指向门外走廊，再把注意力收回到鼻尖吸入的微凉空气。",
+          "en": "If a fragment peeks back in, nod peacefully toward the hallway box and return focus to cool air entering your nostrils."
+        },
+        "pauseSeconds": 5.5,
+        "cueTag": "drift"
+      },
+      {
+        "index": 4,
+        "heading": { "zhHans": "五 · 声幕里什么都能托付", "en": "V. Held by Acoustic Stillness" },
+        "body": {
+          "zhHans": "深层频谱噪声像一面柔软宽阔的窗帘，此刻正稳稳挡住时间与压力，把完整的休息权还给你。",
+          "en": "Steady broadband noise drapes softly across the doorway, handing back the full uninterrupted night to rest."
+        },
+        "pauseSeconds": 6.0,
+        "cueTag": "sleep"
+      }
+    ]
+  },
+  {
+    "id": "relax_midnight_reentry",
+    "kind": "relaxationScript",
+    "category": "bodyScan",
+    "title": { "zhHans": "凌晨醒来后的轻柔回眠引导", "en": "Gentle Re-Entry After Waking at 3 AM" },
+    "subtitle": { "zhHans": "夜半意外醒转不看手机、不焦躁估算剩余睡眠时间的救护脚本", "en": "Calm rescue script for 3 AM awakenings—staying horizontal, curious, and free of clock anxiety." },
+    "authorNote": {
+      "zhHans": "开启屏幕降暗遮罩后使用，搭配「深林雨夜」或「琥珀壁炉」，引导自然重新滑入下半夜深睡。",
+      "en": "Enable Screen Dimming Veil before playing; paired with Midnight Cedar Rain or Amber Study Hearth."
+    },
+    "estimatedMinutes": 8,
+    "scenarios": ["sleep", "relaxation"],
+    "recommendedSoundscapeID": "00000001-0000-4000-8000-000000000001",
+    "accentHex": 6333636,
+    "segments": [
+      {
+        "index": 0,
+        "heading": { "zhHans": "一 · 绝不换算剩余几小时", "en": "I. Do Not Count the Clock" },
+        "body": {
+          "zhHans": "半夜自然醒转其实是人类睡眠周期切换间的正常现象。第一要诀：不去心算「天亮还剩三小时」。在黑暗温暖的被窝里平躺，就已经完成了八成体力修复。",
+          "en": "Stirring gently between sleep cycles is biologically normal. Rule one: skip the math on how many hours remain. Resting warmly horizontal already restores most physical recovery."
+        },
+        "pauseSeconds": 5.5,
+        "cueTag": "opening"
+      },
+      {
+        "index": 1,
+        "heading": { "zhHans": "二 · 检查呼吸是否安静无声", "en": "II. Quiet Effortless Breath" },
+        "body": {
+          "zhHans": "不去刻意做深吸气，反而追求让呼吸变得极小、极轻、极软，好像旁边还睡着一位生怕被自己呼吸吵醒的人。",
+          "en": "Avoid deep sighs; instead soften breath until it feels nearly inaudible, unhurried, and feather-light."
+        },
+        "pauseSeconds": 6.0,
+        "cueTag": "breathe"
+      },
+      {
+        "index": 2,
+        "heading": { "zhHans": "三 · 享受被窝里的安全对比", "en": "III. Cozy Thermal Refuge" },
+        "body": {
+          "zhHans": "感受脸颊露在室外微凉空气中的触感，与棉被里肩胸脚趾所浸润着的温暖温度。外冷内暖的反差会让睡意以最快速度重新涌上眼睑。",
+          "en": "Notice crisp bedroom air cooling your cheeks contrasting with the cozy cave beneath wool blankets—this safe thermal comfort invites rapid drowsiness."
+        },
+        "pauseSeconds": 6.0,
+        "cueTag": "calm"
+      },
+      {
+        "index": 3,
+        "heading": { "zhHans": "四 · 手掌与小腿二次沉降", "en": "IV. Second Sink" },
+        "body": {
+          "zhHans": "检查一下眼皮有没有偷偷眯紧，舌根有没有顶到上颚，手掌是否还在半握着。依次轻轻松开，体会下半夜更绵密柔顺的安静感。",
+          "en": "Scan briefly for squeezed eyelids, pressed tongues, or half-curled fists; release each gently into thick late-night quiet."
+        },
+        "pauseSeconds": 6.0,
+        "cueTag": "sink"
+      },
+      {
+        "index": 4,
+        "heading": { "zhHans": "五 · 顺流漂过第二个梦门", "en": "V. Drifting Across the Threshold" },
+        "body": {
+          "zhHans": "闭上眼睛，不再去管睡着的那一秒何时降临。让雨声稳稳托住你，安然走过黎明前最安静的下半段路程。",
+          "en": "Keep eyes softly closed without monitoring the exact instant sleep returns; rainfall carries you gently onward till morning."
+        },
+        "pauseSeconds": 6.5,
+        "cueTag": "sleep"
+      }
+    ]
+  },
+  {
+    "id": "story_spring_grain_rain_tea",
+    "kind": "bedtimeStory",
+    "category": "natureFable",
+    "title": { "zhHans": "谷雨茶棚的青苔信笺", "en": "Moss Letters at Grain Rain Pavilion" },
+    "subtitle": { "zhHans": "春分之后百谷萌生，竹林深处老茶寮只在细雨天点起泥炉炭火", "en": "Hidden deep in bamboo groves, the cedar tea hut lights its clay stove only on misty spring rains." },
+    "authorNote": {
+      "zhHans": "配乐建议：江南檐雨或晨露松林声景，让微凉雨意与温热茶汤在呼气时一同沉降。",
+      "en": "Pair with Courtyard Eaves Rain or Pine Dew Daybreak, feeling warm tea and cool mist settle with each exhale."
+    },
+    "estimatedMinutes": 11,
+    "scenarios": ["sleep", "reading", "nature"],
+    "recommendedSoundscapeID": "00000003-0000-4000-8000-000000000203",
+    "accentHex": 6602116,
+    "segments": [
+      {
+        "index": 0,
+        "heading": { "zhHans": "一 · 苔阶接露水", "en": "I. Stone Steps Under Mist" },
+        "body": {
+          "zhHans": "四月下旬的春雨总是来得极轻，落在青石台阶的厚苔藓上几乎听不见水花声，只剩竹叶尖端每隔几秒滴下一颗晶莹的雨珠。茶棚木门半掩着，门环上系着去年的晒干艾草。",
+          "en": "Late April rain arrives softly, absorbed almost silently by velvet moss along stone steps, broken only by clear droplets tipping off bamboo leaves. Half-ajar cedar doors carry bundles of sun-dried mugwort on brass rings."
+        },
+        "pauseSeconds": 4.0,
+        "cueTag": "opening"
+      },
+      {
+        "index": 1,
+        "heading": { "zhHans": "二 · 红泥炭火初响", "en": "II. Clay Stove Embers" },
+        "body": {
+          "zhHans": "老茶人把紫铜水壶搁上红泥小炉，白炭裂开两声脆响，紧接着水底升起细密如鱼眼的银泡。湿润的山风从雕花格栅外漫进来，把炭火暖意温柔圈在方寸茶案之间。",
+          "en": "The keeper sets a burnished copper kettle over glowing white charcoal; fine fish-eye bubbles rise along the inner base while cool mountain air brushes the lattice screen outside, keeping warmth tucked inside the alcove."
+        },
+        "pauseSeconds": 4.0,
+        "cueTag": "breathe"
+      },
+      {
+        "index": 2,
+        "heading": { "zhHans": "三 · 三行短笺不寄远方", "en": "III. Unmailed Spring Notes" },
+        "body": {
+          "zhHans": "案头压着一叠手工毛边茶纸。过路行旅若赶上落雨留步喝茶，便可用炭笔留下一句无关功名的闲话：某日西坡新笋冒尖两寸，或山脚黑犬追着一只白蝶跑过木桥。",
+          "en": "A sheaf of deckle-edge paper rests beneath a pebble paperweight. Travelers sheltered by rain jot unhurried notes in charcoal: bamboo shoots rising two inches on the west slope, or a dog chasing a white butterfly over timber planks."
+        },
+        "pauseSeconds": 4.5,
+        "cueTag": "calm"
+      },
+      {
+        "index": 3,
+        "heading": { "zhHans": "四 · 第三道甘露微温", "en": "IV. Third Steep Warmth" },
+        "body": {
+          "zhHans": "第三泡春茶颜色转淡，香气却越发沉稳甘醇。你不必急着记住今晚所有的琐事，只把掌心轻轻贴在微烫的粗陶茶杯外壁，让疲惫像青瓷表面散去的薄雾一样渐渐消散。",
+          "en": "By the third infusion the liquor turns pale jade, steady and subtly sweet. Rest both palms against the stoneware rim, letting lingering thoughts disperse like steam thinning above moss."
+        },
+        "pauseSeconds": 4.5,
+        "cueTag": "drift"
+      },
+      {
+        "index": 4,
+        "heading": { "zhHans": "五 · 竹林入暮听雨落", "en": "V. Dusk Through Bamboo" },
+        "body": {
+          "zhHans": "暮色把万千竿青竹染成安静的深墨绿，雨势略略绵密了些，刚好把远村犬吠和山路车声全都遮掩在外。茶寮屋檐化作一把宽大无声的伞，稳稳庇护这一隅。",
+          "en": "Twilight stains thousands of bamboo stalks deep jade while steady rain curtains distant village roads, turning wide timber eaves into a quiet shelter against the outside world."
+        },
+        "pauseSeconds": 5.0,
+        "cueTag": "calm"
+      },
+      {
+        "index": 5,
+        "heading": { "zhHans": "六 · 枕间留余春", "en": "VI. Spring Slumber" },
+        "body": {
+          "zhHans": "铜壶余温在灰烬里守候到黎明，今夜不需要再回复任何人。你只需舒展开眉心与双肩，枕着江南整片新绿的细雨，慢慢睡去。",
+          "en": "Embers guard faint warmth till daybreak; nothing tonight demands your reply. Unknit brow and shoulders, resting safely inside April rainfall."
+        },
+        "pauseSeconds": 5.5,
+        "cueTag": "sleep"
+      }
+    ]
+  },
+  {
+    "id": "story_summer_firefly_ferry",
+    "kind": "bedtimeStory",
+    "category": "journey",
+    "title": { "zhHans": "萤河渡口的末班木船", "en": "Last Ferry on Firefly Creek" },
+    "subtitle": { "zhHans": "夏夜芦苇荡流淌着清凉水气，老木桨划过星斗与提灯倒影之间", "en": "Cool reed air drifts over dark water as a wooden oar glides among reflected stars and fireflies." },
+    "authorNote": {
+      "zhHans": "配乐建议：夏夜虫溪或夏夜听虫，跟从一左一右缓缓摇动的木桨律动沉入静谧。",
+      "en": "Pair with Brook & Firefly Crickets or Midsummer Crickets, sinking into the slow alternating sway of the oar."
+    },
+    "estimatedMinutes": 10,
+    "scenarios": ["sleep", "nature", "relaxation"],
+    "recommendedSoundscapeID": "00000003-0000-4000-8000-000000000214",
+    "accentHex": 4892058,
+    "segments": [
+      {
+        "index": 0,
+        "heading": { "zhHans": "一 · 白天热气退去之时", "en": "I. When Heat Recedes" },
+        "body": {
+          "zhHans": "太阳落到西岸柳堤背后一小时后，木栈桥底的水纹终于凉了下来。芦苇叶片一面擦着风沙沙作响，一面替过河的人扇开白天粘在衣袖上的沉闷燥意。",
+          "en": "An hour after sunset behind the willow bank, creek ripples beneath the timber pier finally cool. Narrow reed blades brush softly in evening breeze, lifting daytime heat from your sleeves."
+        },
+        "pauseSeconds": 4.0,
+        "cueTag": "opening"
+      },
+      {
+        "index": 1,
+        "heading": { "zhHans": "二 · 无帆无马达的渡船", "en": "II. Oar Without Engine" },
+        "body": {
+          "zhHans": "末班渡船没有引擎，甚至不用风帆，只靠船尾那支浸润了几十年河水的楠木长桨。每次入水都先是一声温柔的水咕咚，然后留下两圈缓慢扩大的银波。",
+          "en": "No engine hums aboard the midnight skiff—only a seasoned cedar sweep resting in bronze oarlocks. Each stroke dips with a muted hollow splash, spreading wide silver rings."
+        },
+        "pauseSeconds": 4.0,
+        "cueTag": "breathe"
+      },
+      {
+        "index": 2,
+        "heading": { "zhHans": "三 · 芦花丛中的冷光点点", "en": "III. Lanterns in the Reeds" },
+        "body": {
+          "zhHans": "河湾拐角处水流极缓，成群的黄绿色萤火虫沿着湿润水草带缓缓起落。它们亮两秒、暗两秒，像在默默校对夜晚共同呼吸的频率。",
+          "en": "Along a still bend shaded by water grasses, pale chartreuse fireflies drift upward and pause. Two seconds bright, two seconds resting—keeping shared nocturnal cadence."
+        },
+        "pauseSeconds": 4.5,
+        "cueTag": "calm"
+      },
+      {
+        "index": 3,
+        "heading": { "zhHans": "四 · 船底轻叩水面的节奏", "en": "IV. Rhythm Under Timber Hull" },
+        "body": {
+          "zhHans": "你靠在干燥的乌木船帮边，脊背贴着温和余温，耳朵贴近河水传来的轻微回响。夏夜虫鸣从两岸堤坡交织成一道柔软绒毯，把整个思绪托得轻飘飘的。",
+          "en": "Leaning back against smooth weathered gunwales, listen as cricket choruses weave across both banks like soft velvet, letting busy plans float lightly away."
+        },
+        "pauseSeconds": 4.5,
+        "cueTag": "drift"
+      },
+      {
+        "index": 4,
+        "heading": { "zhHans": "五 · 对岸石阶灯熄时刻", "en": "V. Landing Beneath Willow" },
+        "body": {
+          "zhHans": "木船轻轻触及对岸湿润沙洲，发出细小而令人踏实的摩擦声。船家拴好麻绳，吹熄船头煤油玻璃灯，把整片星河留在头顶的清风之中。",
+          "en": "The bow kisses pale creek sand with a reassuring whisper. Tying hemp rope round the post, the boatman turns down his glass lantern, leaving starlight alone above the stream."
+        },
+        "pauseSeconds": 5.0,
+        "cueTag": "calm"
+      },
+      {
+        "index": 5,
+        "heading": { "zhHans": "六 · 暑夜凉梦正安稳", "en": "VI. Cool Summer Sleep" },
+        "body": {
+          "zhHans": "夏夜虫鸣还在远岸均匀起伏，呼吸变得像平静的溪流一样绵长。安心合上眼睛，直到晨风吹白东天。",
+          "en": "Crickets breathe evenly along distant banks as your chest rises and falls like unhurried water. Sleep deeply until first dawn."
+        },
+        "pauseSeconds": 5.5,
+        "cueTag": "sleep"
+      }
+    ]
+  },
+  {
+    "id": "story_autumn_maple_bell",
+    "kind": "bedtimeStory",
+    "category": "cityNight",
+    "title": { "zhHans": "红叶谷的铜风铃匠人", "en": "The Brass Chime Maker of Maple Hollow" },
+    "subtitle": { "zhHans": "晚秋山风干燥透亮，小工坊屋檐下只悬挂经过手工校准余音的紫铜风铃", "en": "Clear autumn gusts stir hand-tuned copper chimes beneath a quiet hillside workshop eaves." },
+    "authorNote": {
+      "zhHans": "配乐建议：檐下听铃或苔原雾钟，跟随每次风铃长音的自然衰减慢慢松开握紧的双拳。",
+      "en": "Pair with Eaves & Wind Chimes or Tundra Mist Bells—unclench your hands along each long metallic decay."
+    },
+    "estimatedMinutes": 11,
+    "scenarios": ["sleep", "meditation", "reading"],
+    "recommendedSoundscapeID": "00000001-0000-4000-8000-000000000005",
+    "accentHex": 14196306,
+    "segments": [
+      {
+        "index": 0,
+        "heading": { "zhHans": "一 · 踩过干燥枫叶的步道", "en": "I. Crisp Leaves Along the Ridge" },
+        "body": {
+          "zhHans": "深秋的山径干爽而明亮，橘红与赭石色的枫叶铺满石板。脚掌每次轻踏都会发出一声短暂干脆的碎裂声，像替一天忙碌悄悄画上一个清晰的顿号。",
+          "en": "Late autumn air turns crisp and clear, strewing crimson and ochre maple leaves along mountain stone. Every step crackles neatly, placing clean punctuation after a crowded day."
+        },
+        "pauseSeconds": 4.0,
+        "cueTag": "opening"
+      },
+      {
+        "index": 1,
+        "heading": { "zhHans": "二 · 七只厚壁响铜钟", "en": "II. Seven Hand-Hammered Bells" },
+        "body": {
+          "zhHans": "工坊的木檐下吊着七只大小递减的厚壁响铜钟，风叶选了轻韧的白蜡木片。匠人不用剧烈敲击，只用手指弹一下铃缘，听那道偏低的纯音怎样在安静木屋里拖曳十秒钟。",
+          "en": "Seven thick-walled bronze bells descend along the timber porch, hung with ash-wood wind sails. Gently flicking one rim, the artisan listens to its warm fundamental hum linger cleanly for ten full seconds."
+        },
+        "pauseSeconds": 4.0,
+        "cueTag": "breathe"
+      },
+      {
+        "index": 2,
+        "heading": { "zhHans": "三 · 晚风越过脊背时的声调", "en": "III. Evening Breeze Calibration" },
+        "body": {
+          "zhHans": "秋天的北风比夏天更有骨力，吹过柿子树枝梢时把多余杂音滤尽，进门只轻轻带起最高那两枚铃铛。余音低沉圆润，绝不会尖锐刺耳，恰好和心率并肩缓行。",
+          "en": "Dry northern breeze combs through persimmon branches before brushing only the softest two bells above the sill—deep, rounded overtones matching a resting heartbeat."
+        },
+        "pauseSeconds": 4.5,
+        "cueTag": "calm"
+      },
+      {
+        "index": 3,
+        "heading": { "zhHans": "四 · 收拾工具台的秩序", "en": "IV. Clearing the Workbench" },
+        "body": {
+          "zhHans": "九点钟，匠人用麻布擦净小铜锤，将未完成的铜片按序号排回木匣。所有没来得及做完的精细零件都坦然留在明天上午的日光里，今夜只留一盏暖黄壁灯。",
+          "en": "At nine, hammers are wiped with linen and unfinished discs arranged sequentially inside cedar drawers. Unfinished details wait calmly for morning daylight; only one amber sconce remains lit."
+        },
+        "pauseSeconds": 4.5,
+        "cueTag": "drift"
+      },
+      {
+        "index": 4,
+        "heading": { "zhHans": "五 · 余韵退至空气微振", "en": "V. Subsided Into Still Air" },
+        "body": {
+          "zhHans": "风停了十分钟，铜钟表面还存留着几乎不可闻的细微谐波。你的胸腔像是被温热毛巾敷过一般舒畅，肩背顺着重力贴向床垫。",
+          "en": "Wind settles into silence while faint metallic stillness hovers softly around the roof beam. Your chest feels steeped in warmth, shoulders melting effortlessly toward the mattress."
+        },
+        "pauseSeconds": 5.0,
+        "cueTag": "calm"
+      },
+      {
+        "index": 5,
+        "heading": { "zhHans": "六 · 秋林深眠到晨霜", "en": "VI. Sleeping Through Autumn Frost" },
+        "body": {
+          "zhHans": "山谷万籁寂静，唯余风过红叶的一两声轻响。放手交给黑夜吧，这一觉直睡到屋檐挂起清亮秋霜。",
+          "en": "Nothing stirs across the hollow save dry leaves settling softly downward. Hand your weight over to night until crisp morning frost."
+        },
+        "pauseSeconds": 5.5,
+        "cueTag": "sleep"
+      }
+    ]
+  },
+  {
+    "id": "story_winter_first_snow_hearth",
+    "kind": "bedtimeStory",
+    "category": "journey",
+    "title": { "zhHans": "初雪夜的铸铁火炉与旧书", "en": "Cast-Iron Stove & First Snow" },
+    "subtitle": { "zhHans": "大雪把小城声浪吞没于三寸积雪中，屋内只余干松木劈柴的啪嗒火声", "en": "Fresh snow mutes the street under three quiet inches while dry pine logs snap inside a cast-iron stove." },
+    "authorNote": {
+      "zhHans": "配乐建议：壁炉书房或琥珀壁炉，在厚重暖火包裹中把身体完全托付给被窝。",
+      "en": "Pair with Fireside Study or Amber Study Hearth, letting deep hearth warmth tuck you cleanly inside winter blankets."
+    },
+    "estimatedMinutes": 12,
+    "scenarios": ["sleep", "reading", "relaxation"],
+    "recommendedSoundscapeID": "00000001-0000-4000-8000-000000000002",
+    "accentHex": 14458450,
+    "segments": [
+      {
+        "index": 0,
+        "heading": { "zhHans": "一 · 窗玻璃上的薄雾界线", "en": "I. Frost Line on the Glass" },
+        "body": {
+          "zhHans": "晚上八点半开始飘落头场大雪时，窗户内侧悄悄爬起一层细腻水雾，把零下七度的街道彻底挡在木窗框之外。整座小城的声音像一下子隔着一床厚棉被传过来。",
+          "en": "When the first real snowfall began at half past eight, delicate condensation traced the inner windowpanes, shutting freezing streets firmly outside. Even distant traffic turned muffled, as though wrapped inside wool."
+        },
+        "pauseSeconds": 4.0,
+        "cueTag": "opening"
+      },
+      {
+        "index": 1,
+        "heading": { "zhHans": "二 · 老松柴的橙红色呼吸", "en": "II. Breathing Orange Pine Embers" },
+        "body": {
+          "zhHans": "铸铁壁炉门框缝隙透出稳定的暖橙色微光，晒透两年的老松木偶尔轻爆出一两粒树脂小火花，紧接着又化作温柔连续的沙沙火苗低吟。",
+          "en": "Steady amber glow slipped around cast-iron seams; two-year-seasoned pine popped lightly before easing back into low, dependable flame hiss."
+        },
+        "pauseSeconds": 4.0,
+        "cueTag": "breathe"
+      },
+      {
+        "index": 2,
+        "heading": { "zhHans": "三 · 翻动一页并不紧要的图鉴", "en": "III. Pages of a Botanical Atlas" },
+        "body": {
+          "zhHans": "膝上摊着一本泛黄的高山植物图鉴，你并不追求看完一章，只借着微黄台灯欣赏铜版画上细密的针叶线条，直到眼皮自然变得温沉。",
+          "en": "An aged alpine botanical atlas lay open across your knees. Read without hurrying through chapters—trace etched pine needles in lamplight until eyelids grow pleasantly heavy."
+        },
+        "pauseSeconds": 4.5,
+        "cueTag": "calm"
+      },
+      {
+        "index": 3,
+        "heading": { "zhHans": "四 · 双足回暖的松弛感", "en": "IV. Warmth Reaching Both Feet" },
+        "body": {
+          "zhHans": "炉边散出的暖辐射慢慢烘热羊毛袜与脚踝，白天在外奔波冻僵的那根神经一点点松绑，沿着小腿一路暖到膝盖、后腰与颈侧。",
+          "en": "Radiant stove heat soaked gradually through thick wool socks and ankles, melting daytime cold along calves, lower back, and neck."
+        },
+        "pauseSeconds": 4.5,
+        "cueTag": "drift"
+      },
+      {
+        "index": 4,
+        "heading": { "zhHans": "五 · 雪落无声胜过千言", "en": "V. Silence Deeper Than Words" },
+        "body": {
+          "zhHans": "午夜雪片越来越大，落在窗台上几乎没有一点分量，却足以把所有世俗的回响都安抚成柔软棉絮。炉火转入暗红炭床阶段，不闪不晃。",
+          "en": "Midnight flakes gathered weightless along stone sills, smoothing every edge outside. Inside, flames subsided into steady crimson coals."
+        },
+        "pauseSeconds": 5.0,
+        "cueTag": "calm"
+      },
+      {
+        "index": 5,
+        "heading": { "zhHans": "六 · 暖屋安眠到雪霁", "en": "VI. Sleep Until Clear Morning" },
+        "body": {
+          "zhHans": "木屋四壁厚实，被窝暖如初春。现在合上旧书，安安心心在头场冬雪的守护里长睡一晚。",
+          "en": "Heavy timber walls hold springlike warmth indoors. Close the book softly and sleep straight through the snowbound night."
+        },
+        "pauseSeconds": 5.5,
+        "cueTag": "sleep"
+      }
+    ]
+  },
+  {
+    "id": "script_seasonal_equinox_breath",
+    "kind": "relaxationScript",
+    "category": "breathingAnchor",
+    "title": { "zhHans": "二分时令均衡呼吸与感官沉降", "en": "Equinox Balanced Breath & Sensory Grounding" },
+    "subtitle": { "zhHans": "顺应昼夜等长的自然节律，用 4-4-6-2 均等呼吸引导身心从季节转换焦躁中稳定着陆", "en": "Align with seasonal balance through a grounded 4-4-6-2 breath cadence and sensory anchor." },
+    "authorNote": {
+      "zhHans": "配乐建议：阿尔卑斯木棚或晨光林溪，在端坐或平躺时跟随 6 段口令均匀换气。",
+      "en": "Pair with Alpine Timber Shelter or Sunlit Brook & Songbirds, resting comfortably seated or supine."
+    },
+    "estimatedMinutes": 8,
+    "scenarios": ["meditation", "relaxation", "deepFocus"],
+    "recommendedSoundscapeID": "00000003-0000-4000-8000-000000000204",
+    "accentHex": 7384708,
+    "segments": [
+      {
+        "index": 0,
+        "heading": { "zhHans": "一 · 找到今天的身体重心", "en": "I. Locate Today's Center" },
+        "body": {
+          "zhHans": "不论窗外正值春雨还是秋风，先把注意力从日期和待办里收回，落在脚底或坐骨与支撑面接触的那两块实实在在的压强上。",
+          "en": "Regardless of rain or autumn wind outside, gather attention back from calendars onto the firm, steady pressure where feet or hips meet support."
+        },
+        "pauseSeconds": 5.0,
+        "cueTag": "grounding"
+      },
+      {
+        "index": 1,
+        "heading": { "zhHans": "二 · 四拍吸气迎入清气", "en": "II. Four-Count Inhale" },
+        "body": {
+          "zhHans": "用鼻腔缓吸四拍：一、二、三、四。感觉肋骨向两侧横向展开，像窗扇悄悄拉开两条透气的缝隙。",
+          "en": "Inhale through your nose across four unhurried counts—one, two, three, four—letting lower ribs widen gently outward."
+        },
+        "pauseSeconds": 5.0,
+        "cueTag": "inhale"
+      },
+      {
+        "index": 2,
+        "heading": { "zhHans": "三 · 四拍静悬不憋气", "en": "III. Four-Count Soft Hold" },
+        "body": {
+          "zhHans": "在饱满却不紧绷的地方停住四拍：喉咙保持完全松软，感受空气在胸腹中央停泊，像昼夜正平分的一刻。",
+          "en": "Pause cleanly for four soft counts without clenching the throat, letting air float effortlessly at center like balanced equinox light."
+        },
+        "pauseSeconds": 5.0,
+        "cueTag": "hold"
+      },
+      {
+        "index": 3,
+        "heading": { "zhHans": "四 · 六拍拉长缓呼卸力", "en": "IV. Six-Count Slow Release" },
+        "body": {
+          "zhHans": "微抿双唇或用鼻孔均匀呼出六拍，比吸气多出两拍余量，让后颈、下颌、肩胛骨伴随最后一丝气流出溜向下滑沉。",
+          "en": "Exhale smoothly across six slow counts, pouring extra tension out from jaw, neck, and shoulder blades."
+        },
+        "pauseSeconds": 6.0,
+        "cueTag": "exhale"
+      },
+      {
+        "index": 4,
+        "heading": { "zhHans": "五 · 二拍空拍回味安静", "en": "V. Two-Count Rest Before Dawn" },
+        "body": {
+          "zhHans": "呼空之后停两拍什么都不做，体会下一轮吸气来临前那段极纯净的空白。自然节律会替你自动重新拉起呼吸。",
+          "en": "Rest quietly for two empty counts at the bottom of the breath, noticing pure stillness before the next inhale rises naturally."
+        },
+        "pauseSeconds": 4.5,
+        "cueTag": "calm"
+      },
+      {
+        "index": 5,
+        "heading": { "zhHans": "六 · 稳步回到当前小时", "en": "VI. Return Steady to This Hour" },
+        "body": {
+          "zhHans": "做完最后一轮，把清晰的体感带回当下。无论是投入下一步工作还是安然入睡，你都已站在平衡的节拍上。",
+          "en": "Complete one last slow cycle and return calmly to this hour—steady for either deep focus or deep rest."
+        },
+        "pauseSeconds": 5.5,
+        "cueTag": "closing"
+      }
+    ]
+  },
+  {
+    "id": "script_winter_hearth_warmth_scan",
+    "kind": "relaxationScript",
+    "category": "bodyScan",
+    "title": { "zhHans": "冬夜暖炉全身温热扫描", "en": "Winter Hearth Full-Body Warmth Scan" },
+    "subtitle": { "zhHans": "借想象中炭火均匀散发的金橘色余温，从趾尖自下而上融化冷硬与日间紧绷", "en": "Sweep imagined golden stove warmth upward from cold toes to soften every muscular knot." },
+    "authorNote": {
+      "zhHans": "配乐建议：琥珀壁炉或心跳摇篮，在被窝里平躺后跟随温热火光慢速扫过六大部位。",
+      "en": "Pair with Amber Study Hearth or Quiet Pulse Cradle once tucked beneath blankets for slow upward release."
+    },
+    "estimatedMinutes": 9,
+    "scenarios": ["sleep", "relaxation", "meditation"],
+    "recommendedSoundscapeID": "00000003-0000-4000-8000-000000000211",
+    "accentHex": 14458450,
+    "segments": [
+      {
+        "index": 0,
+        "heading": { "zhHans": "一 · 脚趾与足弓解冻", "en": "I. Thawing Toes and Arches" },
+        "body": {
+          "zhHans": "想象床尾放着一盆温和不烫人的炭火光圈，暖意最先烘软十根蜷紧的脚趾与脚心。双足略微外八向床垫摊开，重量彻底掉下去。",
+          "en": "Picture gentle golden stove warmth hovering safely near the foot of your bed, thawing tight toes and arches until both ankles fall softly outward."
+        },
+        "pauseSeconds": 5.0,
+        "cueTag": "scan_feet"
+      },
+      {
+        "index": 1,
+        "heading": { "zhHans": "二 · 小腿膝盖泛起温沉", "en": "II. Warm Calves and Knees" },
+        "body": {
+          "zhHans": "暖流向上蔓延至小腿肚与膝窝，融化站立或奔走一天留下的僵硬感。感觉整条小腿重得像沉进温热浴缸里。",
+          "en": "Warmth climbs smoothly into calves and behind your knees, dissolving stiffness from standing or commuting until both legs feel heavy and buoyant."
+        },
+        "pauseSeconds": 5.5,
+        "cueTag": "scan_legs"
+      },
+      {
+        "index": 2,
+        "heading": { "zhHans": "三 · 腰背与骨盆贴紧棉被", "en": "III. Lower Back Softening" },
+        "body": {
+          "zhHans": "随着缓慢呼气，后腰下方悬空的那一点点绷紧感逐渐贴合床面，整个骨盆如同沉稳老石阶般安稳踏实。",
+          "en": "With each slow exhale, lower-back tightness lowers gently into the mattress while your pelvis settles wide and heavy."
+        },
+        "pauseSeconds": 5.5,
+        "cueTag": "scan_back"
+      },
+      {
+        "index": 3,
+        "heading": { "zhHans": "四 · 手指张开释放微凉", "en": "IV. Open Warm Palms" },
+        "body": {
+          "zhHans": "暖意沿着小臂流向五指指腹。把无意识握着鼠标或手机的弯曲指节一根根摊平，掌心朝上接住暖空气。",
+          "en": "Heat traces forearms into each fingertip, smoothing out fingers curled from keyboards or phones into relaxed open palms."
+        },
+        "pauseSeconds": 5.5,
+        "cueTag": "scan_hands"
+      },
+      {
+        "index": 4,
+        "heading": { "zhHans": "五 · 咽喉眉心一同松开", "en": "V. Softening Brow & Jaw" },
+        "body": {
+          "zhHans": "最后让温暖敷在咬肌与太阳穴两侧，允许上下牙齿留出一条微小的空隙，眉间所有细小皱褶平平展展铺开。",
+          "en": "Bring last glow softly over jaw muscles and temples; leave a hairline gap between upper and lower teeth while your brow smooths wide."
+        },
+        "pauseSeconds": 6.0,
+        "cueTag": "scan_face"
+      },
+      {
+        "index": 5,
+        "heading": { "zhHans": "六 · 沉入炉火守夜深睡", "en": "VI. Safe Inside Winter Quiet" },
+        "body": {
+          "zhHans": "全身已被暖意妥帖覆盖，柴火声遥远均匀。不再数时间，安心落入整晚绵密深眠。",
+          "en": "Warmth wraps head to toe while faint embers crackle smoothly afar; drift cleanly into unbroken sleep."
+        },
+        "pauseSeconds": 6.5,
+        "cueTag": "sleep"
+      }
+    ]
+  }
+]

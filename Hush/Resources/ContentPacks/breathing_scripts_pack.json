@@ -1,0 +1,68 @@
+[
+  {
+    "id": "breath_box_4444",
+    "techniqueID": "box4444",
+    "title": {
+      "zhHans": "箱式呼吸（4-4-4-4）",
+      "en": "Box Breathing (4-4-4-4)"
+    },
+    "subtitle": {
+      "zhHans": "四拍等长吸、屏、呼、停，像精密调音台般迅速校平交感神经波动。",
+      "en": "Four equal phases—inhale, hold, exhale, hold—steadying arousal within ninety seconds."
+    },
+    "coachingOpening": {
+      "zhHans": "双肩轻沉，舌尖轻抵上颚。想象呼吸沿着一座正方形木框的四条边线缓缓游走。",
+      "en": "Drop your shoulders gently. Trace each breath cleanly along the four equal edges of an imaginary wooden frame."
+    },
+    "coachingClosing": {
+      "zhHans": "保持胸腔余留的那一份宽阔与节拍感，再慢慢将注意力带回眼前。",
+      "en": "Keep this quiet spaciousness inside your ribs as your attention returns smoothly to the room."
+    },
+    "phasePatternSeconds": [4, 4, 4, 4],
+    "recommendedCycles": 6
+  },
+  {
+    "id": "breath_relax_478",
+    "techniqueID": "relax478",
+    "title": {
+      "zhHans": "4-7-8 深睡舒缓呼吸",
+      "en": "4-7-8 Evening Wind-Down"
+    },
+    "subtitle": {
+      "zhHans": "加长屏息与八拍缓慢呼气，向全身传递安全、可熄灯休息的副交感信号。",
+      "en": "Extended breath holds paired with an unhurried eight-count exhale signaling nighttime safety."
+    },
+    "coachingOpening": {
+      "zhHans": "下颌松开半毫米，让气体如细丝般从微启的唇缝绵长流出，切忌用力吹气。",
+      "en": "Unclench your jaw and let air drift out through softly parted lips like a ribbon of silk, never forced."
+    },
+    "coachingClosing": {
+      "zhHans": "四轮之后不必再数拍子，任由肺叶按照最省力的浅慢节律自行出入。",
+      "en": "After these rounds, drop the counting entirely and let your lungs move on autopilot into rest."
+    },
+    "phasePatternSeconds": [4, 7, 8],
+    "recommendedCycles": 5
+  },
+  {
+    "id": "breath_coherent_55",
+    "techniqueID": "coherent55",
+    "title": {
+      "zhHans": "相干心律呼吸（5-5）",
+      "en": "Coherent Resonance (5-5)"
+    },
+    "subtitle": {
+      "zhHans": "每分钟六次匀称呼吸，将心率变异性与呼吸波峰对齐到黄金共振区。",
+      "en": "Six smooth breaths per minute aligning respiratory rhythm with heart rate variability resonance."
+    },
+    "coachingOpening": {
+      "zhHans": "吸气与呼气之间不作硬性卡顿，像潮水推上平缓沙滩后又自然退回海洋。",
+      "en": "Allow inhale and exhale to turn into one another with zero abrupt pause, like slow tidewater meeting sand."
+    },
+    "coachingClosing": {
+      "zhHans": "胸口正像一只被调好共鸣频率的木琴箱体，带着温润的清明回到接下来二十分钟。",
+      "en": "Carry that balanced thoracic resonance cleanly into whatever deserves your undivided attention next."
+    },
+    "phasePatternSeconds": [5, 5],
+    "recommendedCycles": 8
+  }
+]

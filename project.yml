@@ -1,0 +1,188 @@
+name: Hush
+options:
+  bundleIdPrefix: com.hush
+  deploymentTarget:
+    iOS: "17.0"
+    watchOS: "10.0"
+  knownRegions:
+    - zh-Hans
+    - en
+  createIntermediateGroups: true
+  xcodeVersion: "16.0"
+
+settings:
+  base:
+    DEVELOPMENT_LANGUAGE: zh-Hans
+    SWIFT_VERSION: "6.0"
+    SWIFT_STRICT_CONCURRENCY: complete
+    DEVELOPMENT_TEAM: ""
+    CODE_SIGN_STYLE: Automatic
+    ENABLE_USER_SCRIPT_SANDBOXING: YES
+
+targets:
+  Hush:
+    type: application
+    platform: iOS
+    sources:
+      - path: Hush
+      - path: HushShared
+      - path: HushWatchShared
+    dependencies:
+      - target: HushWidgets
+        embed: true
+        platformFilter: iOS
+      - target: HushLiveActivity
+        embed: true
+        platformFilter: iOS
+      - target: HushWatch
+        embed: true
+        platformFilter: iOS
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.hush.soundscape
+        PRODUCT_NAME: Hush
+        TARGETED_DEVICE_FAMILY: "1,2,6"
+        SUPPORTS_MACCATALYST: YES
+        SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD: YES
+        MACOSX_DEPLOYMENT_TARGET: "14.0"
+        DERIVE_MACCATALYST_PRODUCT_BUNDLE_IDENTIFIER: NO
+        "PRODUCT_BUNDLE_IDENTIFIER[sdk=macosx*]": com.hush.soundscape.mac
+        "CODE_SIGN_ENTITLEMENTS[sdk=macosx*]": Hush/Resources/HushMac.entitlements
+        "CODE_SIGN_IDENTITY[sdk=macosx*]": "-"
+        INFOPLIST_FILE: Hush/Resources/Info.plist
+        CODE_SIGN_ENTITLEMENTS: Hush/Resources/Hush.entitlements
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS: YES
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+        MARKETING_VERSION: "1.0.0"
+        CURRENT_PROJECT_VERSION: "1"
+        GENERATE_INFOPLIST_FILE: NO
+    scheme:
+      testTargets:
+        - HushTests
+        - HushUITests
+
+  HushWidgets:
+    type: app-extension
+    platform: iOS
+    sources:
+      - path: HushWidgets
+      - path: HushShared
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.hush.soundscape.widgets
+        PRODUCT_NAME: HushWidgets
+        TARGETED_DEVICE_FAMILY: "1,2"
+        INFOPLIST_FILE: HushWidgets/Info.plist
+        CODE_SIGN_ENTITLEMENTS: HushWidgets/HushWidgets.entitlements
+        MARKETING_VERSION: "1.0.0"
+        CURRENT_PROJECT_VERSION: "1"
+        GENERATE_INFOPLIST_FILE: NO
+
+  HushLiveActivity:
+    type: app-extension
+    platform: iOS
+    sources:
+      - path: HushLiveActivity
+      - path: HushShared
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.hush.soundscape.liveactivity
+        PRODUCT_NAME: HushLiveActivity
+        TARGETED_DEVICE_FAMILY: "1,2"
+        INFOPLIST_FILE: HushLiveActivity/Info.plist
+        CODE_SIGN_ENTITLEMENTS: HushLiveActivity/HushLiveActivity.entitlements
+        MARKETING_VERSION: "1.0.0"
+        CURRENT_PROJECT_VERSION: "1"
+        GENERATE_INFOPLIST_FILE: NO
+
+  HushTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - path: HushTests
+    dependencies:
+      - target: Hush
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.hush.soundscape.tests
+        TARGETED_DEVICE_FAMILY: "1,2,6"
+        SUPPORTS_MACCATALYST: YES
+        MACOSX_DEPLOYMENT_TARGET: "14.0"
+        "CODE_SIGN_IDENTITY[sdk=macosx*]": "-"
+        GENERATE_INFOPLIST_FILE: YES
+
+  HushUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources:
+      - path: HushUITests
+    dependencies:
+      - target: Hush
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.hush.soundscape.uitests
+        PRODUCT_NAME: HushUITests
+        TARGETED_DEVICE_FAMILY: "1,2,6"
+        SUPPORTS_MACCATALYST: YES
+        MACOSX_DEPLOYMENT_TARGET: "14.0"
+        "CODE_SIGN_IDENTITY[sdk=macosx*]": "-"
+        TEST_TARGET_NAME: Hush
+        USES_XCTRUNNER: YES
+        GENERATE_INFOPLIST_FILE: YES
+
+  HushWatch:
+    type: application
+    platform: watchOS
+    sources:
+      - path: HushWatch
+      - path: HushWatchShared
+    dependencies:
+      - target: HushWatchWidgets
+        embed: true
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.hush.soundscape.watchkitapp
+        PRODUCT_NAME: HushWatch
+        TARGETED_DEVICE_FAMILY: "4"
+        INFOPLIST_FILE: HushWatch/Resources/Info.plist
+        CODE_SIGN_ENTITLEMENTS: HushWatch/Resources/HushWatch.entitlements
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+        MARKETING_VERSION: "1.0.0"
+        CURRENT_PROJECT_VERSION: "1"
+        SKIP_INSTALL: NO
+        GENERATE_INFOPLIST_FILE: NO
+    scheme:
+      testTargets:
+        - HushWatchTests
+
+  HushWatchWidgets:
+    type: app-extension
+    platform: watchOS
+    sources:
+      - path: HushWatchWidgets
+      - path: HushWatchShared
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.hush.soundscape.watchkitapp.widgets
+        PRODUCT_NAME: HushWatchWidgets
+        TARGETED_DEVICE_FAMILY: "4"
+        INFOPLIST_FILE: HushWatchWidgets/Info.plist
+        CODE_SIGN_ENTITLEMENTS: HushWatchWidgets/HushWatchWidgets.entitlements
+        MARKETING_VERSION: "1.0.0"
+        CURRENT_PROJECT_VERSION: "1"
+        GENERATE_INFOPLIST_FILE: NO
+
+  HushWatchTests:
+    type: bundle.unit-test
+    platform: watchOS
+    sources:
+      - path: HushWatchTests
+    dependencies:
+      - target: HushWatch
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.hush.soundscape.watchkitapp.tests
+        TARGETED_DEVICE_FAMILY: "4"
+        GENERATE_INFOPLIST_FILE: YES

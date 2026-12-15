@@ -1,0 +1,299 @@
+[
+  {
+    "id": "firstFocus",
+    "title": { "zhHans": "初入静境", "en": "First Sanctuary" },
+    "subtitle": { "zhHans": "点亮声屿后的第一次完整专注", "en": "Your inaugural unbroken focus session inside the atelier." },
+    "criteriaText": { "zhHans": "完成 1 次完整专注计时", "en": "Complete 1 focus session" },
+    "categoryRawValue": "focus",
+    "tierRawValue": "bronze",
+    "targetValue": 1
+  },
+  {
+    "id": "focus5",
+    "title": { "zhHans": "微光成林", "en": "Quiet Momentum" },
+    "subtitle": { "zhHans": "心流开始形成可信赖的日常轨道", "en": "Deep work is taking shape as an effortless daily habit." },
+    "criteriaText": { "zhHans": "累计完成 5 次专注计时", "en": "Complete 5 focus sessions" },
+    "categoryRawValue": "focus",
+    "tierRawValue": "silver",
+    "targetValue": 5
+  },
+  {
+    "id": "focus25",
+    "title": { "zhHans": "深潜行者", "en": "Deep Diver" },
+    "subtitle": { "zhHans": "二十五次安静落锚，噪声已难近身", "en": "Twenty-five calm anchors cast well below the noise floor." },
+    "criteriaText": { "zhHans": "累计完成 25 次专注计时", "en": "Complete 25 focus sessions" },
+    "categoryRawValue": "focus",
+    "tierRawValue": "gold",
+    "targetValue": 25
+  },
+  {
+    "id": "focus100",
+    "title": { "zhHans": "百炼钟鸣", "en": "Iron Bell Resonance" },
+    "subtitle": { "zhHans": "百轮不缀的笃定与沉潜力量", "en": "One hundred rounds of unhurried mastery and poise." },
+    "criteriaText": { "zhHans": "累计完成 100 次专注计时", "en": "Complete 100 focus sessions" },
+    "categoryRawValue": "focus",
+    "tierRawValue": "obsidian",
+    "targetValue": 100
+  },
+  {
+    "id": "focus100Min",
+    "title": { "zhHans": "百分钟静思", "en": "Century of Stillness" },
+    "subtitle": { "zhHans": "攒下一段足以彻底改变输出质量的纯粹时间", "en": "One hundred pure minutes reclaimed for meaningful work." },
+    "criteriaText": { "zhHans": "累计专注时长达到 100 分钟", "en": "Accumulate 100 focus minutes" },
+    "categoryRawValue": "focus",
+    "tierRawValue": "silver",
+    "targetValue": 100
+  },
+  {
+    "id": "focus1000Min",
+    "title": { "zhHans": "千分铸屿", "en": "Island Architect" },
+    "subtitle": { "zhHans": "你在声波深处为自己修筑起一座安静岛屿", "en": "A thousand minutes forging your personal sanctuary of quiet." },
+    "criteriaText": { "zhHans": "累计专注时长达到 1,000 分钟", "en": "Accumulate 1,000 focus minutes" },
+    "categoryRawValue": "focus",
+    "tierRawValue": "obsidian",
+    "targetValue": 1000
+  },
+  {
+    "id": "streak3",
+    "title": { "zhHans": "三日拾光", "en": "Three-Day Spark" },
+    "subtitle": { "zhHans": "连续三天在同一片声景里落座", "en": "Three consecutive days honoring your quiet boundary." },
+    "criteriaText": { "zhHans": "连续专注天数达到 3 天", "en": "Maintain a 3-day focus streak" },
+    "categoryRawValue": "streak",
+    "tierRawValue": "bronze",
+    "targetValue": 3
+  },
+  {
+    "id": "streak7",
+    "title": { "zhHans": "七日连胜", "en": "Seven-Day Cadence" },
+    "subtitle": { "zhHans": "一整周的专注习惯已初具雏形", "en": "A full week anchored in deliberate acoustic ritual." },
+    "criteriaText": { "zhHans": "连续专注天数达到 7 天", "en": "Maintain a 7-day focus streak" },
+    "categoryRawValue": "streak",
+    "tierRawValue": "silver",
+    "targetValue": 7
+  },
+  {
+    "id": "streak21",
+    "title": { "zhHans": "三周契约", "en": "Habit Crystallized" },
+    "subtitle": { "zhHans": "二十一天自然而然地回到声屿工作室", "en": "Three weeks straight where focus comes without friction." },
+    "criteriaText": { "zhHans": "连续专注天数达到 21 天", "en": "Maintain a 21-day focus streak" },
+    "categoryRawValue": "streak",
+    "tierRawValue": "gold",
+    "targetValue": 21
+  },
+  {
+    "id": "streak30",
+    "title": { "zhHans": "月度守夜人", "en": "Mooncycle Steadfast" },
+    "subtitle": { "zhHans": "整月未曾间断的精神锚点与定力", "en": "Thirty unbroken days of mindful craftsmanship." },
+    "criteriaText": { "zhHans": "连续专注天数达到 30 天", "en": "Maintain a 30-day focus streak" },
+    "categoryRawValue": "streak",
+    "tierRawValue": "obsidian",
+    "targetValue": 30
+  },
+  {
+    "id": "favorite3",
+    "title": { "zhHans": "声景收藏家", "en": "Curated Ear" },
+    "subtitle": { "zhHans": "为偏爱的环境声音标定专属星标", "en": "You know the exact acoustic textures that quiet your mind." },
+    "criteriaText": { "zhHans": "收藏至少 3 套声景预设", "en": "Favorite 3 soundscapes" },
+    "categoryRawValue": "soundscape",
+    "tierRawValue": "bronze",
+    "targetValue": 3
+  },
+  {
+    "id": "customSoundscape1",
+    "title": { "zhHans": "声场策展人", "en": "First Composition" },
+    "subtitle": { "zhHans": "亲手混调出第一座只属于自己的环境声景", "en": "Blending your own sonic sanctuary from raw procedural timbre." },
+    "criteriaText": { "zhHans": "保存 1 套自定义混音声景", "en": "Save 1 custom soundscape" },
+    "categoryRawValue": "soundscape",
+    "tierRawValue": "silver",
+    "targetValue": 1
+  },
+  {
+    "id": "customSoundscape5",
+    "title": { "zhHans": "声景建筑师", "en": "Atelier Composer" },
+    "subtitle": { "zhHans": "五种情境声场随心切换自如", "en": "Five original sonic spaces crafted for distinct moods." },
+    "criteriaText": { "zhHans": "保存 5 套自定义混音声景", "en": "Save 5 custom soundscapes" },
+    "categoryRawValue": "soundscape",
+    "tierRawValue": "gold",
+    "targetValue": 5
+  },
+  {
+    "id": "customSound1",
+    "title": { "zhHans": "声音设计师", "en": "Timbre Sculptor" },
+    "subtitle": { "zhHans": "踏入合成器与 DSP 调音室雕琢专属纹理", "en": "Opening the sound lab to shape raw synthesis parameters." },
+    "criteriaText": { "zhHans": "在「声音设计工作室」保存 1 个自定义声音", "en": "Create 1 custom sound recipe" },
+    "categoryRawValue": "soundscape",
+    "tierRawValue": "silver",
+    "targetValue": 1
+  },
+  {
+    "id": "customSound5",
+    "title": { "zhHans": "声学炼金师", "en": "Master Luthiery" },
+    "subtitle": { "zhHans": "熟稔 EQ、动态与空间化打造个人音源库", "en": "Five sculpted sound presets dialed across EQ and reverb." },
+    "criteriaText": { "zhHans": "在「声音设计工作室」保存 5 个自定义声音", "en": "Create 5 custom sound recipes" },
+    "categoryRawValue": "soundscape",
+    "tierRawValue": "gold",
+    "targetValue": 5
+  },
+  {
+    "id": "firstBreathing",
+    "title": { "zhHans": "调息初醒", "en": "First Exhale" },
+    "subtitle": { "zhHans": "第一次用节律光晕校准迷走神经", "en": "One guided cycle to reset your autonomic nervous system." },
+    "criteriaText": { "zhHans": "完成 1 次呼吸引导训练", "en": "Complete 1 breathing session" },
+    "categoryRawValue": "breathing",
+    "tierRawValue": "bronze",
+    "targetValue": 1
+  },
+  {
+    "id": "breathingCycles30",
+    "title": { "zhHans": "三十周汐", "en": "Breath Anchor" },
+    "subtitle": { "zhHans": "三十轮有觉察的深长呼与吸", "en": "Thirty measured cycles of unhurried respiratory poise." },
+    "criteriaText": { "zhHans": "累计完成 30 轮呼吸周期", "en": "Complete 30 breathing cycles" },
+    "categoryRawValue": "breathing",
+    "tierRawValue": "silver",
+    "targetValue": 30
+  },
+  {
+    "id": "breathingMaster",
+    "title": { "zhHans": "呼吸大师", "en": "Vagal Equilibrium" },
+    "subtitle": { "zhHans": "胸腹间自然流淌着稳如汐流的节律", "en": "Twelve guided breathwork sessions woven into your rhythm." },
+    "criteriaText": { "zhHans": "累计完成 120 轮呼吸周期或 15 次完整呼吸训练", "en": "Complete 120 cycles or 15 breathing sessions" },
+    "categoryRawValue": "breathing",
+    "tierRawValue": "obsidian",
+    "targetValue": 120
+  },
+  {
+    "id": "programDay1",
+    "title": { "zhHans": "序章启程", "en": "Day One Arrival" },
+    "subtitle": { "zhHans": "在结构化多日疗愈计划中落定第一笔打卡", "en": "Stepping onto a structured multi-day acoustic curriculum." },
+    "criteriaText": { "zhHans": "完成任意疗愈计划的第 1 天打卡", "en": "Check in on 1 program day" },
+    "categoryRawValue": "program",
+    "tierRawValue": "bronze",
+    "targetValue": 1
+  },
+  {
+    "id": "programDays5",
+    "title": { "zhHans": "循声渐进", "en": "Steady Passage" },
+    "subtitle": { "zhHans": "五日阶梯稳步推进，感知日渐澄明", "en": "Five structured sessions guiding deeper calm and clarity." },
+    "criteriaText": { "zhHans": "全平台累计完成 5 个疗愈计划课程日", "en": "Check in on 5 program days" },
+    "categoryRawValue": "program",
+    "tierRawValue": "silver",
+    "targetValue": 5
+  },
+  {
+    "id": "programCompleted1",
+    "title": { "zhHans": "全卷圆满", "en": "Full Pilgrimage" },
+    "subtitle": { "zhHans": "走完一套完整多日疗愈计划的每一日", "en": "Completing every single day of a curated healing program." },
+    "criteriaText": { "zhHans": "圆满完成任意 1 套完整多日疗愈计划", "en": "Finish 1 full healing program" },
+    "categoryRawValue": "program",
+    "tierRawValue": "gold",
+    "targetValue": 1
+  },
+  {
+    "id": "programGraduate2",
+    "title": { "zhHans": "双轨修习者", "en": "Dual Curriculum Fellow" },
+    "subtitle": { "zhHans": "打通两套系统化声学课程，建立昼夜平衡节律", "en": "Graduating from two multi-day acoustic curricula across rest and flow." },
+    "criteriaText": { "zhHans": "圆满完成 2 套多日疗愈计划", "en": "Complete 2 full healing programs" },
+    "categoryRawValue": "program",
+    "tierRawValue": "silver",
+    "targetValue": 2
+  },
+  {
+    "id": "programGraduate4",
+    "title": { "zhHans": "声景学院派", "en": "Sound Sanctuary Scholar" },
+    "subtitle": { "zhHans": "四门多日课程全数结业，谙熟睡眠、专注与减压配比", "en": "Four full curricula mastered across sleep, focus, and restoration." },
+    "criteriaText": { "zhHans": "圆满完成 4 套多日疗愈计划", "en": "Complete 4 full healing programs" },
+    "categoryRawValue": "program",
+    "tierRawValue": "gold",
+    "targetValue": 4
+  },
+  {
+    "id": "programGraduateAll",
+    "title": { "zhHans": "大满贯领航人", "en": "Grand Curriculum Laureate" },
+    "subtitle": { "zhHans": "完成八套及以上多日疗愈计划的终极声学修习勋章", "en": "Completing eight or more complete multi-day healing curricula." },
+    "criteriaText": { "zhHans": "圆满完成 8 套多日疗愈计划", "en": "Complete 8 full healing programs" },
+    "categoryRawValue": "program",
+    "tierRawValue": "obsidian",
+    "targetValue": 8
+  },
+  {
+    "id": "earlyBird",
+    "title": { "zhHans": "晨曦先声", "en": "Dawn Listener" },
+    "subtitle": { "zhHans": "在清晨万物苏醒时率先点亮一盏静灯", "en": "Greeted the morning in clarity before the city awoke." },
+    "criteriaText": { "zhHans": "在清晨 05:00 ~ 08:30 完成 1 次练习会话", "en": "Finish a focus session between 05:00 and 08:30" },
+    "categoryRawValue": "ritual",
+    "tierRawValue": "silver",
+    "targetValue": 1
+  },
+  {
+    "id": "nightOwl",
+    "title": { "zhHans": "星夜独行", "en": "Lantern Watch" },
+    "subtitle": { "zhHans": "深夜未眠时的冷静陪伴与精神护栏", "en": "Steered deep creative focus smoothly into the midnight quiet." },
+    "criteriaText": { "zhHans": "在深夜 22:30 ~ 次日 03:30 完成 1 次练习会话", "en": "Finish a focus session between 22:30 and 03:30" },
+    "categoryRawValue": "ritual",
+    "tierRawValue": "silver",
+    "targetValue": 1
+  },
+  {
+    "id": "sleepVoyager5",
+    "title": { "zhHans": "云端安眠客", "en": "Nocturnal Voyager" },
+    "subtitle": { "zhHans": "五次安心伴眠淡出，托付每一夜好梦", "en": "Five restful nights escorted gently toward sleep." },
+    "criteriaText": { "zhHans": "完成 5 次睡眠定时陪伴会话", "en": "Complete 5 sleep timer sessions" },
+    "categoryRawValue": "ritual",
+    "tierRawValue": "gold",
+    "targetValue": 5
+  },
+  {
+    "id": "storyListener1",
+    "title": { "zhHans": "灯下听书人", "en": "Midnight Page-Turner" },
+    "subtitle": { "zhHans": "熄灯后完整听读第一篇睡前故事或放松引导", "en": "Finished your first original bedtime story or relaxation script under the night veil." },
+    "criteriaText": { "zhHans": "完整完成 1 篇睡前故事或放松引导", "en": "Complete 1 bedtime story or relaxation guide" },
+    "categoryRawValue": "ritual",
+    "tierRawValue": "bronze",
+    "targetValue": 1
+  },
+  {
+    "id": "storyListener5",
+    "title": { "zhHans": "夜屿藏书阁", "en": "Keeper of Night Tales" },
+    "subtitle": { "zhHans": "五个夜晚的故事微光叠合，织就温暖枕边仪式", "en": "Five peaceful nights spent inside curated literature and acoustic rain." },
+    "criteriaText": { "zhHans": "累计完成 5 篇睡前故事或放松引导", "en": "Complete 5 bedtime stories or relaxation guides" },
+    "categoryRawValue": "ritual",
+    "tierRawValue": "gold",
+    "targetValue": 5
+  },
+  {
+    "id": "relaxationGuide3",
+    "title": { "zhHans": "松弛解结师", "en": "Somatic Unwinder" },
+    "subtitle": { "zhHans": "熟练运用三次身体扫描与肌肉渐进松弛安顿神经", "en": "Completed three somatic body-scan and progressive relaxation scripts." },
+    "criteriaText": { "zhHans": "累计完成 3 篇身体扫描或放松引导脚本", "en": "Complete 3 relaxation guidance scripts" },
+    "categoryRawValue": "ritual",
+    "tierRawValue": "silver",
+    "targetValue": 3
+  },
+  {
+    "id": "firstSoundBath",
+    "title": { "zhHans": "初试泛音声浴", "en": "First Resonance" },
+    "subtitle": { "zhHans": "置身于调音叉与青铜共振声场中的首次深度疗愈", "en": "Immersed in your first multi-stage sound bath & tuning session." },
+    "criteriaText": { "zhHans": "完成 1 次多阶段声浴调音疗愈会话", "en": "Complete 1 sound bath healing session" },
+    "categoryRawValue": "program",
+    "tierRawValue": "bronze",
+    "targetValue": 1
+  },
+  {
+    "id": "soundBathResonator5",
+    "title": { "zhHans": "铜钵谐振守望者", "en": "Overtones Keeper" },
+    "subtitle": { "zhHans": "五次踏入水晶与颂钵叠加的泛音场域校频归心", "en": "Returned five times to the bronze bowls and crystal resonance chamber." },
+    "criteriaText": { "zhHans": "累计完成 5 次声浴调音疗愈会话", "en": "Complete 5 sound bath healing sessions" },
+    "categoryRawValue": "program",
+    "tierRawValue": "silver",
+    "targetValue": 5
+  },
+  {
+    "id": "harmonicAlchemist",
+    "title": { "zhHans": "432Hz 共振炼金术", "en": "432 & Beyond" },
+    "subtitle": { "zhHans": "在完整小时的泛音与调音疗愈里彻底卸除紧绷感", "en": "Practiced deeply across multi-frequency sound bath & tuning sequences." },
+    "criteriaText": { "zhHans": "累计完成 60 分钟声浴调音疗愈时长", "en": "Complete 60 minutes of sound bath healing" },
+    "categoryRawValue": "ritual",
+    "tierRawValue": "gold",
+    "targetValue": 60
+  }
+]

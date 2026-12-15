@@ -1,0 +1,551 @@
+[
+  {
+    "id": "00000001-0000-4000-8000-000000000001",
+    "name": { "zhHans": "深林雨夜", "en": "Midnight Cedar Rain" },
+    "subtitle": {
+      "zhHans": "松涛微风轻拂，细雨穿透枝叶落在林间",
+      "en": "Steady rainfall through evergreen needles cushioned by deep brown noise"
+    },
+    "scenarios": ["sleep", "reading", "nature"],
+    "recommendedMinutes": 35,
+    "isCreatorExclusive": false,
+    "reverbConfig": { "isEnabled": true, "wetMix": 0.24, "roomSize": 0.46, "preDelayMs": 10.0, "damping": 0.65 },
+    "layers": [
+      { "kind": "rain", "volume": 0.72, "pan": 0.0, "tone": 0.54 },
+      { "kind": "wind", "volume": 0.36, "pan": -0.18, "tone": 0.44 },
+      { "kind": "brownNoise", "volume": 0.28, "pan": 0.12, "tone": 0.36 }
+    ]
+  },
+  {
+    "id": "00000001-0000-4000-8000-000000000002",
+    "name": { "zhHans": "壁炉书房", "en": "Fireside Study" },
+    "subtitle": {
+      "zhHans": "窗外疏雨敲瓦，室内木柴暖炉微爆作响",
+      "en": "Warm hearth crackle beneath quiet rain tapping at the windowpane"
+    },
+    "scenarios": ["reading", "deepFocus", "relaxation"],
+    "recommendedMinutes": 30,
+    "isCreatorExclusive": false,
+    "reverbConfig": { "isEnabled": true, "wetMix": 0.22, "roomSize": 0.42, "preDelayMs": 9.0, "damping": 0.68 },
+    "layers": [
+      { "kind": "campfire", "volume": 0.76, "pan": -0.12, "tone": 0.58 },
+      { "kind": "rain", "volume": 0.42, "pan": 0.25, "tone": 0.38 },
+      { "kind": "pinkNoise", "volume": 0.20, "pan": 0.0, "tone": 0.35 }
+    ]
+  },
+  {
+    "id": "00000001-0000-4000-8000-000000000003",
+    "name": { "zhHans": "海岸日出", "en": "Coastal Daybreak" },
+    "subtitle": {
+      "zhHans": "潮汐周期性拍岸，晨风掠过砾石与铜铃",
+      "en": "Rhythmic surf brushing shore pebbles with faint morning chimes"
+    },
+    "scenarios": ["relaxation", "nature", "meditation"],
+    "recommendedMinutes": 25,
+    "isCreatorExclusive": false,
+    "reverbConfig": { "isEnabled": true, "wetMix": 0.34, "roomSize": 0.78, "preDelayMs": 26.0, "damping": 0.40 },
+    "layers": [
+      { "kind": "oceanWaves", "volume": 0.78, "pan": 0.0, "tone": 0.55 },
+      { "kind": "wind", "volume": 0.32, "pan": -0.22, "tone": 0.60 },
+      { "kind": "windChimes", "volume": 0.26, "pan": 0.24, "tone": 0.65 }
+    ]
+  },
+  {
+    "id": "00000001-0000-4000-8000-000000000004",
+    "name": { "zhHans": "深度白幕", "en": "Deep Masking Veil" },
+    "subtitle": {
+      "zhHans": "纯净频谱屏蔽场，隔绝外界环境杂波干扰",
+      "en": "Balanced pink and brown spectrum engineered to seal out distractions"
+    },
+    "scenarios": ["deepFocus", "sleep", "commute"],
+    "recommendedMinutes": 45,
+    "isCreatorExclusive": false,
+    "reverbConfig": { "isEnabled": false, "wetMix": 0.0, "roomSize": 0.5, "preDelayMs": 10.0, "damping": 0.5 },
+    "layers": [
+      { "kind": "pinkNoise", "volume": 0.62, "pan": 0.0, "tone": 0.48 },
+      { "kind": "brownNoise", "volume": 0.48, "pan": 0.0, "tone": 0.40 },
+      { "kind": "whiteNoise", "volume": 0.18, "pan": 0.0, "tone": 0.45 }
+    ]
+  },
+  {
+    "id": "00000001-0000-4000-8000-000000000005",
+    "name": { "zhHans": "檐下听铃", "en": "Eaves & Wind Chimes" },
+    "subtitle": {
+      "zhHans": "廊檐铜铃随风轻鸣，伴微雨静气凝神",
+      "en": "Resonant courtyard chimes swaying in cool drizzle and soft breeze"
+    },
+    "scenarios": ["meditation", "reading", "relaxation"],
+    "recommendedMinutes": 20,
+    "isCreatorExclusive": false,
+    "reverbConfig": { "isEnabled": true, "wetMix": 0.30, "roomSize": 0.62, "preDelayMs": 18.0, "damping": 0.48 },
+    "layers": [
+      { "kind": "windChimes", "volume": 0.60, "pan": 0.15, "tone": 0.62 },
+      { "kind": "rain", "volume": 0.45, "pan": -0.15, "tone": 0.46 },
+      { "kind": "wind", "volume": 0.30, "pan": 0.0, "tone": 0.48 }
+    ]
+  },
+  {
+    "id": "00000001-0000-4000-8000-000000000006",
+    "name": { "zhHans": "风暴孤岛", "en": "Stormbound Lighthouse" },
+    "subtitle": {
+      "zhHans": "滂沱急雨与远天滚雷交织，深沉涌浪环绕",
+      "en": "Heavy downpour, rolling thunder, and dark ocean swells offshore"
+    },
+    "scenarios": ["sleep", "deepFocus", "creative"],
+    "recommendedMinutes": 40,
+    "isCreatorExclusive": false,
+    "reverbConfig": { "isEnabled": true, "wetMix": 0.40, "roomSize": 0.86, "preDelayMs": 42.0, "damping": 0.50 },
+    "layers": [
+      { "kind": "rain", "volume": 0.76, "pan": 0.0, "tone": 0.62 },
+      { "kind": "thunder", "volume": 0.70, "pan": -0.10, "tone": 0.48 },
+      { "kind": "oceanWaves", "volume": 0.50, "pan": 0.15, "tone": 0.42 }
+    ]
+  },
+  {
+    "id": "00000001-0000-4000-8000-000000000007",
+    "name": { "zhHans": "晨光林溪", "en": "Sunlit Brook & Songbirds" },
+    "subtitle": {
+      "zhHans": "清晨林鸟轮唱于泉石之上，清冽溪水淙淙东流",
+      "en": "Sparkling mountain creek threaded with early woodland birdsong"
+    },
+    "scenarios": ["nature", "creative", "relaxation"],
+    "recommendedMinutes": 20,
+    "isCreatorExclusive": false,
+    "reverbConfig": { "isEnabled": true, "wetMix": 0.28, "roomSize": 0.64, "preDelayMs": 20.0, "damping": 0.42 },
+    "layers": [
+      { "kind": "morningBirds", "volume": 0.62, "pan": -0.12, "tone": 0.60 },
+      { "kind": "brookStream", "volume": 0.68, "pan": 0.10, "tone": 0.56 },
+      { "kind": "wind", "volume": 0.24, "pan": 0.0, "tone": 0.52 }
+    ]
+  },
+  {
+    "id": "00000001-0000-4000-8000-000000000008",
+    "name": { "zhHans": "夏夜听虫", "en": "Midsummer Crickets" },
+    "subtitle": {
+      "zhHans": "竹篱草丛虫声阵阵，山溪微风送来夏夜凉意",
+      "en": "Cool evening breeze across meadow grass and gentle stream currents"
+    },
+    "scenarios": ["sleep", "nature", "reading"],
+    "recommendedMinutes": 35,
+    "isCreatorExclusive": false,
+    "reverbConfig": { "isEnabled": true, "wetMix": 0.30, "roomSize": 0.70, "preDelayMs": 24.0, "damping": 0.55 },
+    "layers": [
+      { "kind": "nightCrickets", "volume": 0.58, "pan": 0.0, "tone": 0.50 },
+      { "kind": "brookStream", "volume": 0.45, "pan": -0.15, "tone": 0.44 },
+      { "kind": "wind", "volume": 0.22, "pan": 0.15, "tone": 0.42 }
+    ]
+  },
+  {
+    "id": "00000001-0000-4000-8000-000000000009",
+    "name": { "zhHans": "雨后慢咖啡", "en": "Corner Espresso & Rain" },
+    "subtitle": {
+      "zhHans": "落地窗外檐雨未歇，室内谈笑底噪与挂钟轻摇",
+      "en": "Muted cafe chatter, porcelain clinks, ticking pendulum, and rainy glass"
+    },
+    "scenarios": ["creative", "deepFocus", "reading"],
+    "recommendedMinutes": 35,
+    "isCreatorExclusive": false,
+    "reverbConfig": { "isEnabled": true, "wetMix": 0.22, "roomSize": 0.44, "preDelayMs": 10.0, "damping": 0.62 },
+    "layers": [
+      { "kind": "cafeAmbience", "volume": 0.64, "pan": 0.0, "tone": 0.52 },
+      { "kind": "rain", "volume": 0.40, "pan": -0.22, "tone": 0.44 },
+      { "kind": "vintageClock", "volume": 0.34, "pan": 0.25, "tone": 0.48 }
+    ]
+  },
+  {
+    "id": "00000001-0000-4000-8000-000000000010",
+    "name": { "zhHans": "午夜蒸汽列车", "en": "Sleeper Car Nocturne" },
+    "subtitle": {
+      "zhHans": "老式卧铺车厢枕轨节律前行，夜雨拍打车窗",
+      "en": "Four-beat steel rail cadence gliding cleanly through a rainy night"
+    },
+    "scenarios": ["commute", "sleep", "reading"],
+    "recommendedMinutes": 40,
+    "isCreatorExclusive": false,
+    "reverbConfig": { "isEnabled": true, "wetMix": 0.18, "roomSize": 0.36, "preDelayMs": 8.0, "damping": 0.72 },
+    "layers": [
+      { "kind": "steamTrain", "volume": 0.72, "pan": 0.0, "tone": 0.48 },
+      { "kind": "rain", "volume": 0.44, "pan": 0.18, "tone": 0.42 },
+      { "kind": "brownNoise", "volume": 0.24, "pan": -0.12, "tone": 0.35 }
+    ]
+  },
+  {
+    "id": "00000001-0000-4000-8000-000000000011",
+    "name": { "zhHans": "云端巡航专注", "en": "Stratosphere Flow (16 Hz)" },
+    "subtitle": {
+      "zhHans": "万米机舱均匀气压底幕配合 Beta 16Hz 深度心流",
+      "en": "Steady pressurized cabin drone tuned with Beta 16 Hz focus entrainment"
+    },
+    "scenarios": ["deepFocus", "commute"],
+    "recommendedMinutes": 50,
+    "isCreatorExclusive": false,
+    "reverbConfig": { "isEnabled": false, "wetMix": 0.0, "roomSize": 0.45, "preDelayMs": 10.0, "damping": 0.5 },
+    "layers": [
+      { "kind": "airplaneCabin", "volume": 0.66, "pan": 0.0, "tone": 0.44 },
+      { "kind": "binauralBeats", "volume": 0.40, "pan": 0.0, "tone": 0.32, "binauralCarrierHz": 220.0, "binauralBeatHz": 16.0 },
+      { "kind": "pinkNoise", "volume": 0.20, "pan": 0.0, "tone": 0.40 }
+    ]
+  },
+  {
+    "id": "00000001-0000-4000-8000-000000000012",
+    "name": { "zhHans": "星尘颂钵禅修", "en": "Stardust Singing Bowl" },
+    "subtitle": {
+      "zhHans": "深空长音配青铜颂钵余振，安心心搏伴 Theta 6Hz 冥想",
+      "en": "Singing bronze harmonics and slow cosmic synth over Theta 6 Hz stillness"
+    },
+    "scenarios": ["meditation", "sleep", "relaxation"],
+    "recommendedMinutes": 25,
+    "isCreatorExclusive": false,
+    "reverbConfig": { "isEnabled": true, "wetMix": 0.38, "roomSize": 0.84, "preDelayMs": 32.0, "damping": 0.36 },
+    "layers": [
+      { "kind": "singingBowl", "volume": 0.60, "pan": 0.0, "tone": 0.54 },
+      { "kind": "spaceDrone", "volume": 0.54, "pan": 0.0, "tone": 0.46 },
+      { "kind": "heartbeat", "volume": 0.38, "pan": 0.0, "tone": 0.40 },
+      { "kind": "binauralBeats", "volume": 0.34, "pan": 0.0, "tone": 0.28, "binauralCarrierHz": 180.0, "binauralBeatHz": 6.0 }
+    ]
+  },
+  {
+    "id": "00000003-0000-4000-8000-000000000201",
+    "name": { "zhHans": "苔原雾钟", "en": "Tundra Mist Bells" },
+    "subtitle": {
+      "zhHans": "冷冽寒风掠过苔原雾霭，铜铃泛音经幽谷混响悠长扩散",
+      "en": "Brisk tundra wind threading through suspended mist and crystal copper bells"
+    },
+    "scenarios": ["meditation", "nature", "reading"],
+    "recommendedMinutes": 25,
+    "isCreatorExclusive": false,
+    "reverbConfig": { "isEnabled": true, "wetMix": 0.42, "roomSize": 0.88, "preDelayMs": 46.0, "damping": 0.52 },
+    "layers": [
+      {
+        "kind": "wind", "volume": 0.56, "pan": -0.25, "tone": 0.38,
+        "dspConfig": {
+          "isBypassed": false,
+          "eq": { "isBypassed": false, "lowShelfFreqHz": 110, "lowShelfGainDB": -2.5, "midPeakFreqHz": 920, "midPeakGainDB": -1.5, "midPeakQ": 1.1, "highShelfFreqHz": 4200, "highShelfGainDB": -3.0 },
+          "dynamics": { "isBypassed": true, "compressorThresholdDB": -14, "compressorRatio": 2.5, "attackMs": 15, "releaseMs": 160, "gateEnabled": false, "gateThresholdDB": -60 },
+          "spatial": { "isBypassed": false, "azimuth": -0.25, "stereoWidth": 1.35, "binauralDecorrelation": 0.45 },
+          "reverbSend": 0.45
+        }
+      },
+      {
+        "kind": "windChimes", "volume": 0.44, "pan": 0.32, "tone": 0.64,
+        "dspConfig": {
+          "isBypassed": false,
+          "eq": { "isBypassed": false, "lowShelfFreqHz": 180, "lowShelfGainDB": -4.0, "midPeakFreqHz": 2400, "midPeakGainDB": 2.0, "midPeakQ": 1.6, "highShelfFreqHz": 6500, "highShelfGainDB": 1.5 },
+          "dynamics": { "isBypassed": true, "compressorThresholdDB": -14, "compressorRatio": 2.0, "attackMs": 12, "releaseMs": 150, "gateEnabled": false, "gateThresholdDB": -60 },
+          "spatial": { "isBypassed": false, "azimuth": 0.32, "stereoWidth": 1.4, "binauralDecorrelation": 0.55 },
+          "reverbSend": 0.68
+        }
+      },
+      {
+        "kind": "singingBowl", "volume": 0.40, "pan": 0.0, "tone": 0.48,
+        "dspConfig": {
+          "isBypassed": false,
+          "eq": { "isBypassed": false, "lowShelfFreqHz": 140, "lowShelfGainDB": 1.5, "midPeakFreqHz": 680, "midPeakGainDB": 1.0, "midPeakQ": 1.2, "highShelfFreqHz": 5000, "highShelfGainDB": -2.0 },
+          "dynamics": { "isBypassed": true, "compressorThresholdDB": -16, "compressorRatio": 2.5, "attackMs": 18, "releaseMs": 180, "gateEnabled": false, "gateThresholdDB": -60 },
+          "spatial": { "isBypassed": false, "azimuth": 0.0, "stereoWidth": 1.5, "binauralDecorrelation": 0.40 },
+          "reverbSend": 0.62
+        }
+      }
+    ]
+  },
+  {
+    "id": "00000003-0000-4000-8000-000000000202",
+    "name": { "zhHans": "午夜书店", "en": "Midnight Bookshop" },
+    "subtitle": {
+      "zhHans": "木架墙上的老式时钟准点轻响，雨点敲打橱窗玻璃",
+      "en": "An oak pendulum ticking behind shelves while night rain beads along the storefront glass"
+    },
+    "scenarios": ["reading", "deepFocus", "relaxation"],
+    "recommendedMinutes": 35,
+    "isCreatorExclusive": false,
+    "reverbConfig": { "isEnabled": true, "wetMix": 0.24, "roomSize": 0.46, "preDelayMs": 10.0, "damping": 0.65 },
+    "layers": [
+      {
+        "kind": "vintageClock", "volume": 0.46, "pan": 0.28, "tone": 0.50,
+        "dspConfig": {
+          "isBypassed": false,
+          "eq": { "isBypassed": false, "lowShelfFreqHz": 150, "lowShelfGainDB": -1.0, "midPeakFreqHz": 1600, "midPeakGainDB": 1.5, "midPeakQ": 1.4, "highShelfFreqHz": 5200, "highShelfGainDB": -2.5 },
+          "dynamics": { "isBypassed": true, "compressorThresholdDB": -14, "compressorRatio": 3.0, "attackMs": 10, "releaseMs": 120, "gateEnabled": false, "gateThresholdDB": -60 },
+          "spatial": { "isBypassed": false, "azimuth": 0.28, "stereoWidth": 1.0, "binauralDecorrelation": 0.25 },
+          "reverbSend": 0.35
+        }
+      },
+      {
+        "kind": "rain", "volume": 0.54, "pan": -0.22, "tone": 0.40,
+        "dspConfig": {
+          "isBypassed": false,
+          "eq": { "isBypassed": false, "lowShelfFreqHz": 120, "lowShelfGainDB": 1.0, "midPeakFreqHz": 1000, "midPeakGainDB": -1.5, "midPeakQ": 1.0, "highShelfFreqHz": 4500, "highShelfGainDB": -4.0 },
+          "dynamics": { "isBypassed": true, "compressorThresholdDB": -16, "compressorRatio": 2.5, "attackMs": 14, "releaseMs": 150, "gateEnabled": false, "gateThresholdDB": -60 },
+          "spatial": { "isBypassed": false, "azimuth": -0.22, "stereoWidth": 1.25, "binauralDecorrelation": 0.40 },
+          "reverbSend": 0.28
+        }
+      },
+      {
+        "kind": "pinkNoise", "volume": 0.26, "pan": 0.0, "tone": 0.34,
+        "dspConfig": {
+          "isBypassed": false,
+          "eq": { "isBypassed": false, "lowShelfFreqHz": 100, "lowShelfGainDB": 2.0, "midPeakFreqHz": 900, "midPeakGainDB": -2.0, "midPeakQ": 0.9, "highShelfFreqHz": 3800, "highShelfGainDB": -5.0 },
+          "dynamics": { "isBypassed": true, "compressorThresholdDB": -14, "compressorRatio": 2.0, "attackMs": 12, "releaseMs": 140, "gateEnabled": false, "gateThresholdDB": -60 },
+          "spatial": { "isBypassed": false, "azimuth": 0.0, "stereoWidth": 1.15, "binauralDecorrelation": 0.20 },
+          "reverbSend": 0.12
+        }
+      }
+    ]
+  },
+  {
+    "id": "00000003-0000-4000-8000-000000000203",
+    "name": { "zhHans": "江南檐雨", "en": "Courtyard Eaves Rain" },
+    "subtitle": {
+      "zhHans": "青石天井淅沥落雨，水落石阶顺入庭侧浅涧",
+      "en": "Soft eaves drizzle pattering down dark courtyard slate into a stone runnel"
+    },
+    "scenarios": ["sleep", "relaxation", "reading"],
+    "recommendedMinutes": 30,
+    "isCreatorExclusive": false,
+    "reverbConfig": { "isEnabled": true, "wetMix": 0.28, "roomSize": 0.56, "preDelayMs": 14.0, "damping": 0.58 },
+    "layers": [
+      { "kind": "rain", "volume": 0.64, "pan": -0.10, "tone": 0.46 },
+      { "kind": "brookStream", "volume": 0.46, "pan": 0.22, "tone": 0.42 },
+      { "kind": "windChimes", "volume": 0.22, "pan": 0.34, "tone": 0.52 }
+    ]
+  },
+  {
+    "id": "00000003-0000-4000-8000-000000000204",
+    "name": { "zhHans": "阿尔卑斯木棚", "en": "Alpine Timber Shelter" },
+    "subtitle": {
+      "zhHans": "雪夜山风在屋外呼啸过境，松木炉火烘暖整座木屋",
+      "en": "High mountain gales sweeping over snowfields outside a crackling pine log refuge"
+    },
+    "scenarios": ["sleep", "creative", "reading"],
+    "recommendedMinutes": 45,
+    "isCreatorExclusive": false,
+    "reverbConfig": { "isEnabled": true, "wetMix": 0.24, "roomSize": 0.44, "preDelayMs": 10.0, "damping": 0.70 },
+    "layers": [
+      { "kind": "campfire", "volume": 0.68, "pan": 0.14, "tone": 0.54 },
+      { "kind": "wind", "volume": 0.50, "pan": -0.26, "tone": 0.36 },
+      { "kind": "brownNoise", "volume": 0.32, "pan": 0.0, "tone": 0.28 }
+    ]
+  },
+  {
+    "id": "00000003-0000-4000-8000-000000000205",
+    "name": { "zhHans": "禅室颂钵", "en": "Zen Bronze Sanctuary" },
+    "subtitle": {
+      "zhHans": "木室深处青铜钵余振层层叠染，辅以 7 Hz 静心节拍",
+      "en": "Hand-hammered bronze harmonics inside a cedar meditation hall with 7 Hz entrainment"
+    },
+    "scenarios": ["meditation", "relaxation"],
+    "recommendedMinutes": 20,
+    "isCreatorExclusive": false,
+    "reverbConfig": { "isEnabled": true, "wetMix": 0.36, "roomSize": 0.80, "preDelayMs": 28.0, "damping": 0.40 },
+    "layers": [
+      { "kind": "singingBowl", "volume": 0.66, "pan": 0.0, "tone": 0.52 },
+      { "kind": "pinkNoise", "volume": 0.20, "pan": 0.0, "tone": 0.34 },
+      { "kind": "binauralBeats", "volume": 0.30, "pan": 0.0, "tone": 0.32, "binauralCarrierHz": 174.0, "binauralBeatHz": 7.0 }
+    ]
+  },
+  {
+    "id": "00000003-0000-4000-8000-000000000206",
+    "name": { "zhHans": "太平洋夜航", "en": "Pacific Night Crossing" },
+    "subtitle": {
+      "zhHans": "跨洋航班稳定舱内低鸣，隔窗看墨蓝星海掠过",
+      "en": "Smooth long-haul fuselage hum cushioned by gentle low-passed cabin air"
+    },
+    "scenarios": ["commute", "sleep", "deepFocus"],
+    "recommendedMinutes": 60,
+    "isCreatorExclusive": false,
+    "reverbConfig": { "isEnabled": false, "wetMix": 0.0, "roomSize": 0.40, "preDelayMs": 8.0, "damping": 0.65 },
+    "layers": [
+      { "kind": "airplaneCabin", "volume": 0.68, "pan": 0.0, "tone": 0.36 },
+      { "kind": "brownNoise", "volume": 0.38, "pan": 0.0, "tone": 0.30 },
+      { "kind": "heartbeat", "volume": 0.22, "pan": 0.0, "tone": 0.32 }
+    ]
+  },
+  {
+    "id": "00000003-0000-4000-8000-000000000207",
+    "name": { "zhHans": "极光深空", "en": "Aurora Deep Orbit" },
+    "subtitle": {
+      "zhHans": "缓慢漂移的无边合成器极光长音，伴 4.5 Hz 梦境波频",
+      "en": "Weightless orbital drone drifting through aurora hues tuned to 4.5 Hz Theta"
+    },
+    "scenarios": ["meditation", "sleep", "creative"],
+    "recommendedMinutes": 35,
+    "isCreatorExclusive": false,
+    "reverbConfig": { "isEnabled": true, "wetMix": 0.40, "roomSize": 0.88, "preDelayMs": 36.0, "damping": 0.34 },
+    "layers": [
+      {
+        "kind": "spaceDrone", "volume": 0.64, "pan": 0.0, "tone": 0.48,
+        "dspConfig": {
+          "isBypassed": false,
+          "eq": { "isBypassed": false, "lowShelfFreqHz": 130, "lowShelfGainDB": 1.5, "midPeakFreqHz": 720, "midPeakGainDB": -1.0, "midPeakQ": 1.1, "highShelfFreqHz": 5800, "highShelfGainDB": -2.0 },
+          "dynamics": { "isBypassed": true, "compressorThresholdDB": -15, "compressorRatio": 2.0, "attackMs": 20, "releaseMs": 200, "gateEnabled": false, "gateThresholdDB": -60 },
+          "spatial": { "isBypassed": false, "azimuth": 0.0, "stereoWidth": 1.65, "binauralDecorrelation": 0.60 },
+          "reverbSend": 0.65
+        }
+      },
+      { "kind": "wind", "volume": 0.24, "pan": -0.20, "tone": 0.32 },
+      { "kind": "binauralBeats", "volume": 0.34, "pan": 0.0, "tone": 0.28, "binauralCarrierHz": 144.0, "binauralBeatHz": 4.5 }
+    ]
+  },
+  {
+    "id": "00000003-0000-4000-8000-000000000208",
+    "name": { "zhHans": "晨露松林", "en": "Pine Dew Daybreak" },
+    "subtitle": {
+      "zhHans": "林鸟婉转鸣叫唤醒微光，带露松针随晨风轻轻摩挲",
+      "en": "Early songbirds trading phrases beneath dew-heavy pines and crisp morning wind"
+    },
+    "scenarios": ["nature", "relaxation", "creative"],
+    "recommendedMinutes": 15,
+    "isCreatorExclusive": false,
+    "reverbConfig": { "isEnabled": true, "wetMix": 0.28, "roomSize": 0.66, "preDelayMs": 22.0, "damping": 0.40 },
+    "layers": [
+      { "kind": "morningBirds", "volume": 0.66, "pan": -0.18, "tone": 0.62 },
+      { "kind": "wind", "volume": 0.38, "pan": 0.22, "tone": 0.56 },
+      { "kind": "brookStream", "volume": 0.40, "pan": 0.0, "tone": 0.54 }
+    ]
+  },
+  {
+    "id": "00000003-0000-4000-8000-000000000209",
+    "name": { "zhHans": "雨夜铁道馆", "en": "Rainy Rail Lounge" },
+    "subtitle": {
+      "zhHans": "复古火车低沉过站节律叠合咖啡热气声，旅途写稿最佳伴侣",
+      "en": "Gentle steel rail cadence passing a quiet café terrace in misty midnight drizzle"
+    },
+    "scenarios": ["commute", "creative", "deepFocus"],
+    "recommendedMinutes": 45,
+    "isCreatorExclusive": false,
+    "reverbConfig": { "isEnabled": true, "wetMix": 0.20, "roomSize": 0.40, "preDelayMs": 10.0, "damping": 0.66 },
+    "layers": [
+      { "kind": "steamTrain", "volume": 0.62, "pan": -0.14, "tone": 0.44 },
+      { "kind": "cafeAmbience", "volume": 0.42, "pan": 0.22, "tone": 0.46 },
+      { "kind": "rain", "volume": 0.40, "pan": 0.0, "tone": 0.42 }
+    ]
+  },
+  {
+    "id": "00000003-0000-4000-8000-000000000210",
+    "name": { "zhHans": "潮汐洞窟", "en": "Tidal Sea Cave" },
+    "subtitle": {
+      "zhHans": "暗涌海浪拍击穹顶岩壁，远处云层传来极微沉雷回响",
+      "en": "Deep Atlantic rollers echoing inside basalt arches under muffled offshore thunder"
+    },
+    "scenarios": ["sleep", "meditation", "nature"],
+    "recommendedMinutes": 35,
+    "isCreatorExclusive": false,
+    "reverbConfig": { "isEnabled": true, "wetMix": 0.44, "roomSize": 0.90, "preDelayMs": 50.0, "damping": 0.50 },
+    "layers": [
+      { "kind": "oceanWaves", "volume": 0.70, "pan": 0.0, "tone": 0.40 },
+      { "kind": "thunder", "volume": 0.42, "pan": -0.20, "tone": 0.34 },
+      { "kind": "brownNoise", "volume": 0.30, "pan": 0.16, "tone": 0.26 }
+    ]
+  },
+  {
+    "id": "00000003-0000-4000-8000-000000000211",
+    "name": { "zhHans": "琥珀壁炉", "en": "Amber Study Hearth" },
+    "subtitle": {
+      "zhHans": "橡木柴堆噼啪暖光叠合粉噪隔音幕，夜深伏案不觉冷清",
+      "en": "Dry oak embers crackling alongside soft pink masking noise for late-night writing"
+    },
+    "scenarios": ["deepFocus", "reading", "relaxation"],
+    "recommendedMinutes": 40,
+    "isCreatorExclusive": false,
+    "reverbConfig": { "isEnabled": true, "wetMix": 0.22, "roomSize": 0.42, "preDelayMs": 8.0, "damping": 0.68 },
+    "layers": [
+      { "kind": "campfire", "volume": 0.70, "pan": 0.0, "tone": 0.56 },
+      { "kind": "pinkNoise", "volume": 0.38, "pan": -0.10, "tone": 0.38 },
+      { "kind": "vintageClock", "volume": 0.28, "pan": 0.28, "tone": 0.46 }
+    ]
+  },
+  {
+    "id": "00000003-0000-4000-8000-000000000212",
+    "name": { "zhHans": "心跳摇篮", "en": "Quiet Pulse Cradle" },
+    "subtitle": {
+      "zhHans": "生理呼吸引导的温润心搏配合低切粉噪，快速安抚夜间焦虑",
+      "en": "Warm physiological pulse cushioned in filtered pink noise to dissolve midnight restlessness"
+    },
+    "scenarios": ["sleep", "relaxation", "meditation"],
+    "recommendedMinutes": 25,
+    "isCreatorExclusive": false,
+    "reverbConfig": { "isEnabled": true, "wetMix": 0.24, "roomSize": 0.48, "preDelayMs": 12.0, "damping": 0.74 },
+    "layers": [
+      {
+        "kind": "heartbeat", "volume": 0.66, "pan": 0.0, "tone": 0.34,
+        "dspConfig": {
+          "isBypassed": false,
+          "eq": { "isBypassed": false, "lowShelfFreqHz": 85, "lowShelfGainDB": 2.5, "midPeakFreqHz": 500, "midPeakGainDB": -1.0, "midPeakQ": 0.9, "highShelfFreqHz": 2500, "highShelfGainDB": -4.5 },
+          "dynamics": { "isBypassed": true, "compressorThresholdDB": -16, "compressorRatio": 2.0, "attackMs": 10, "releaseMs": 150, "gateEnabled": false, "gateThresholdDB": -60 },
+          "spatial": { "isBypassed": false, "azimuth": 0.0, "stereoWidth": 0.9, "binauralDecorrelation": 0.20 },
+          "reverbSend": 0.22
+        }
+      },
+      { "kind": "pinkNoise", "volume": 0.44, "pan": 0.0, "tone": 0.28 },
+      { "kind": "binauralBeats", "volume": 0.26, "pan": 0.0, "tone": 0.26, "binauralCarrierHz": 120.0, "binauralBeatHz": 3.0 }
+    ]
+  },
+  {
+    "id": "00000003-0000-4000-8000-000000000213",
+    "name": { "zhHans": "咖啡馆雨窗", "en": "Espresso Rain Window" },
+    "subtitle": {
+      "zhHans": "奶泡蒸汽丝嘶声与轻快白噪屏蔽，搭配 14 Hz 清晰专注节拍",
+      "en": "Artisan espresso steam, quiet café hum, and clean 14 Hz Beta tone for sharp flow"
+    },
+    "scenarios": ["deepFocus", "creative", "commute"],
+    "recommendedMinutes": 30,
+    "isCreatorExclusive": false,
+    "reverbConfig": { "isEnabled": true, "wetMix": 0.18, "roomSize": 0.38, "preDelayMs": 9.0, "damping": 0.60 },
+    "layers": [
+      { "kind": "cafeAmbience", "volume": 0.62, "pan": 0.0, "tone": 0.56 },
+      { "kind": "whiteNoise", "volume": 0.20, "pan": 0.0, "tone": 0.42 },
+      { "kind": "binauralBeats", "volume": 0.30, "pan": 0.0, "tone": 0.38, "binauralCarrierHz": 210.0, "binauralBeatHz": 14.0 }
+    ]
+  },
+  {
+    "id": "00000003-0000-4000-8000-000000000214",
+    "name": { "zhHans": "夏夜虫溪", "en": "Brook & Firefly Crickets" },
+    "subtitle": {
+      "zhHans": "竹林虫鸣与石涧细流交错呼吸，适合夏日熄灯后缓缓入眠",
+      "en": "Crickets chirping along willow banks above a clear shallow stream at dusk"
+    },
+    "scenarios": ["sleep", "nature", "relaxation"],
+    "recommendedMinutes": 30,
+    "isCreatorExclusive": false,
+    "reverbConfig": { "isEnabled": true, "wetMix": 0.32, "roomSize": 0.68, "preDelayMs": 22.0, "damping": 0.54 },
+    "layers": [
+      { "kind": "nightCrickets", "volume": 0.60, "pan": 0.18, "tone": 0.48 },
+      { "kind": "brookStream", "volume": 0.54, "pan": -0.20, "tone": 0.46 },
+      { "kind": "wind", "volume": 0.24, "pan": 0.0, "tone": 0.38 }
+    ]
+  },
+  {
+    "id": "00000003-0000-4000-8000-000000000215",
+    "name": { "zhHans": "432Hz 铜钵声浴圣殿", "en": "432Hz Bronze Sanctuary" },
+    "subtitle": {
+      "zhHans": "432Hz 调音叉校频导引，叠合喜马拉雅颂钵非谐波干涉层",
+      "en": "432Hz tuning fork calibration cushioned inside beating bronze singing-bowl overtones"
+    },
+    "scenarios": ["meditation", "relaxation", "sleep"],
+    "recommendedMinutes": 25,
+    "isCreatorExclusive": false,
+    "reverbConfig": { "isEnabled": true, "wetMix": 0.38, "roomSize": 0.80, "preDelayMs": 28.0, "damping": 0.42 },
+    "layers": [
+      { "kind": "tuningForkSet", "volume": 0.50, "pan": -0.10, "tone": 0.44 },
+      { "kind": "harmonicSingingBowl", "volume": 0.62, "pan": 0.10, "tone": 0.50 },
+      { "kind": "singingBowl", "volume": 0.32, "pan": 0.0, "tone": 0.46 }
+    ]
+  },
+  {
+    "id": "00000003-0000-4000-8000-000000000216",
+    "name": { "zhHans": "石英水晶共振之境", "en": "Quartz Crystal Chamber" },
+    "subtitle": {
+      "zhHans": "透亮石英共振垫铺展立体声微光云海，轻柔消融日间感官过载",
+      "en": "Luminous quartz pads and soft harmonic bowls dissolving sensory overwhelm"
+    },
+    "scenarios": ["meditation", "relaxation", "creative"],
+    "recommendedMinutes": 20,
+    "isCreatorExclusive": false,
+    "reverbConfig": { "isEnabled": true, "wetMix": 0.42, "roomSize": 0.85, "preDelayMs": 32.0, "damping": 0.36 },
+    "layers": [
+      { "kind": "crystalResonancePad", "volume": 0.64, "pan": 0.0, "tone": 0.58 },
+      { "kind": "harmonicSingingBowl", "volume": 0.46, "pan": -0.15, "tone": 0.52 },
+      { "kind": "tuningForkSet", "volume": 0.36, "pan": 0.15, "tone": 0.48 }
+    ]
+  }
+]

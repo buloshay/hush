@@ -1,0 +1,153 @@
+{
+  "collections": [
+    {
+      "id": "season_spring",
+      "season": "spring",
+      "title": { "zhHans": "谷雨苔径", "en": "Grain Rain Moss Path" },
+      "subtitle": { "zhHans": "新芽染绿石阶，江南细雨与林间鸟鸣唤醒柔和清明感", "en": "Tender bamboo shoots, courtyard rain, and morning songbirds clear wintry fog." },
+      "curatorIntro": {
+        "zhHans": "春季昼长渐舒、湿度微润，适合以清亮鸟鸣、轻柔雨水与清冽溪流搭配低混响木质音色，承接节气回暖后的清醒办公与阅读时光。",
+        "en": "Spring invites crisp acoustic clarity: gentle rainfall, sunlit brooks, and light wooden resonances pair effortlessly with refreshed morning focus."
+      },
+      "motto": { "zhHans": "万木苏生时，只借半盏檐雨涤净心尘。", "en": "Where moss awakens, let gentle April rain rinse away lingering haste." },
+      "symbolName": "leaf.fill",
+      "accentHex": 6602116,
+      "featuredSoundscapeIDs": [
+        "00000003-0000-4000-8000-000000000203",
+        "00000001-0000-4000-8000-000000000007",
+        "00000003-0000-4000-8000-000000000208"
+      ],
+      "featuredStoryIDs": [
+        "story_spring_grain_rain_tea",
+        "script_seasonal_equinox_breath"
+      ],
+      "reverbConfig": { "isEnabled": true, "wetMix": 0.24, "roomSize": 0.56, "preDelayMs": 18.0, "damping": 0.45 },
+      "signatureLayers": [
+        { "kind": "rain", "volume": 0.62, "pan": -0.15, "tone": 0.58 },
+        { "kind": "morningBirds", "volume": 0.34, "pan": 0.22, "tone": 0.64 },
+        { "kind": "brookStream", "volume": 0.48, "pan": 0.0, "tone": 0.52 }
+      ]
+    },
+    {
+      "id": "season_summer",
+      "season": "summer",
+      "title": { "zhHans": "夏夜萤河", "en": "Firefly Creek Nocturne" },
+      "subtitle": { "zhHans": "夜风吹过凉芦苇荡，虫鸣、流溪与低频海潮抚平盛夏燥热", "en": "Cool creek breeze, meadow crickets, and nocturnal surf cool long midsummer nights." },
+      "curatorIntro": {
+        "zhHans": "夏令昼热夜短，选用高频不过度刺耳的中柔溪水与均匀虫鸣，叠入轻微低频海浪声垫，能在关灯后迅速营造林间夜泳般的清爽体表想象。",
+        "en": "Built to diffuse summer heat: mellow meadow crickets layered over flowing water and deep surf create an instant sense of cool lakeside night air."
+      },
+      "motto": { "zhHans": "晚风穿过芦花时，炎热便止于堤岸之外。", "en": "Across the reed-lined creek, summer heat yields gently to starlight." },
+      "symbolName": "sparkles",
+      "accentHex": 4892058,
+      "featuredSoundscapeIDs": [
+        "00000003-0000-4000-8000-000000000214",
+        "00000001-0000-4000-8000-000000000008",
+        "00000001-0000-4000-8000-000000000003"
+      ],
+      "featuredStoryIDs": [
+        "story_summer_firefly_ferry"
+      ],
+      "reverbConfig": { "isEnabled": true, "wetMix": 0.30, "roomSize": 0.68, "preDelayMs": 22.0, "damping": 0.40 },
+      "signatureLayers": [
+        { "kind": "nightCrickets", "volume": 0.56, "pan": -0.20, "tone": 0.48 },
+        { "kind": "brookStream", "volume": 0.60, "pan": 0.16, "tone": 0.54 },
+        { "kind": "oceanWaves", "volume": 0.30, "pan": 0.0, "tone": 0.36 }
+      ]
+    },
+    {
+      "id": "season_autumn",
+      "season": "autumn",
+      "title": { "zhHans": "红叶风谣", "en": "Maple Wind Ballad" },
+      "subtitle": { "zhHans": "干爽北风穿过木檐铜铃，咖啡豆磨粉雨窗声伴随高产深度思辨", "en": "Crisp autumn gusts stir brass chimes, golden leaves, and unhurried focus." },
+      "curatorIntro": {
+        "zhHans": "秋季空气通透干燥，非常适合结合风铃、松风与温润茶室咖啡底噪，搭配 Alpha 波节拍构筑兼顾清醒锐度与静雅沉思的黄金产季。",
+        "en": "Dry October skies pair naturally with resonant copper wind chimes, mountain breeze, and cozy cafe texture for crisp, deep analytical sessions."
+      },
+      "motto": { "zhHans": "风落庭阶铜铃响，正是人间最清朗好读时。", "en": "Golden leaves and a single bronze chime measure clear autumn hours." },
+      "symbolName": "wind",
+      "accentHex": 14196306,
+      "featuredSoundscapeIDs": [
+        "00000001-0000-4000-8000-000000000005",
+        "00000003-0000-4000-8000-000000000201",
+        "00000001-0000-4000-8000-000000000009"
+      ],
+      "featuredStoryIDs": [
+        "story_autumn_maple_bell",
+        "script_seasonal_equinox_breath"
+      ],
+      "reverbConfig": { "isEnabled": true, "wetMix": 0.34, "roomSize": 0.72, "preDelayMs": 25.0, "damping": 0.46 },
+      "signatureLayers": [
+        { "kind": "windChimes", "volume": 0.42, "pan": -0.18, "tone": 0.55 },
+        { "kind": "wind", "volume": 0.52, "pan": 0.14, "tone": 0.44 },
+        { "kind": "cafeAmbience", "volume": 0.36, "pan": 0.0, "tone": 0.48 }
+      ]
+    },
+    {
+      "id": "season_winter",
+      "season": "winter",
+      "title": { "zhHans": "初雪围炉", "en": "First Snow & Hearth" },
+      "subtitle": { "zhHans": "屋外大雪无声封存尘嚣，室内干松木噼啪暖火与深棕噪厚实守候", "en": "Fresh snow quiets the world outside while seasoned cedar crackles softly indoors." },
+      "curatorIntro": {
+        "zhHans": "冬藏时节强调包裹感与极低高频刺激：我们压低尖锐气声，保留干木炉火温润啪嗒声、深棕噪棉被感及机械钟表微响，伴你安全度过漫长冬夜。",
+        "en": "Crafted for winter warmth and shelter: rich brown-noise blanket density meets dry pine stove embers and gentle mechanical clockwork."
+      },
+      "motto": { "zhHans": "风雪隔在窗框外，一炉橙火足抵寒岁深长。", "en": "Snow quiets every street outside; amber embers guard unhurried sleep within." },
+      "symbolName": "snowflake",
+      "accentHex": 14458450,
+      "featuredSoundscapeIDs": [
+        "00000001-0000-4000-8000-000000000002",
+        "00000003-0000-4000-8000-000000000211",
+        "00000003-0000-4000-8000-000000000204"
+      ],
+      "featuredStoryIDs": [
+        "story_winter_first_snow_hearth",
+        "script_winter_hearth_warmth_scan"
+      ],
+      "reverbConfig": { "isEnabled": true, "wetMix": 0.28, "roomSize": 0.52, "preDelayMs": 16.0, "damping": 0.58 },
+      "signatureLayers": [
+        { "kind": "campfire", "volume": 0.68, "pan": -0.10, "tone": 0.40 },
+        { "kind": "brownNoise", "volume": 0.42, "pan": 0.0, "tone": 0.34 },
+        { "kind": "vintageClock", "volume": 0.26, "pan": 0.18, "tone": 0.45 }
+      ]
+    }
+  ],
+  "achievements": [
+    {
+      "id": "seasonal_first_encounter",
+      "title": { "zhHans": "时令初遇", "en": "First Season Encounter" },
+      "subtitle": { "zhHans": "首次点亮任意一套四季限定声景合集", "en": "Listen to your very first seasonal soundscape collection" },
+      "criteriaText": { "zhHans": "试听或播放春/夏/秋/冬任一季节限定合集", "en": "Play any Spring, Summer, Autumn, or Winter collection" },
+      "targetValue": 1,
+      "symbolName": "sparkles",
+      "tierRawValue": "bronze"
+    },
+    {
+      "id": "seasonal_solstice_duo",
+      "title": { "zhHans": "寒暑双栖", "en": "Solstice Witness" },
+      "subtitle": { "zhHans": "走过酷暑萤河，亦围坐初雪炭火之畔", "en": "Experience both Midsummer Creek and First Snow Hearth" },
+      "criteriaText": { "zhHans": "累计聆听任意 2 个不同季节的限定声景合集", "en": "Play seasonal collections across any 2 distinct seasons" },
+      "targetValue": 2,
+      "symbolName": "sun.and.horizon.fill",
+      "tierRawValue": "silver"
+    },
+    {
+      "id": "seasonal_four_traveler",
+      "title": { "zhHans": "四季旅人", "en": "Four-Season Traveler" },
+      "subtitle": { "zhHans": "集齐春/夏/秋/冬全部四季限定声景各播放一次", "en": "Complete listening across all four seasonal collections" },
+      "criteriaText": { "zhHans": "集齐春夏秋冬全套 4 季限定合集各播放至少 1 次", "en": "Play Spring, Summer, Autumn, and Winter at least once each" },
+      "targetValue": 4,
+      "symbolName": "globe.asia.australia.fill",
+      "tierRawValue": "gold"
+    },
+    {
+      "id": "seasonal_story_keeper",
+      "title": { "zhHans": "四时夜读人", "en": "Seasonal Story Keeper" },
+      "subtitle": { "zhHans": "在四季流转间读完两部应季睡前故事或引导脚本", "en": "Finish two seasonal bedtime stories or calming scripts" },
+      "criteriaText": { "zhHans": "完成阅读任意 2 篇四季限定故事或二分时令脚本", "en": "Complete any 2 seasonal stories or relaxation scripts" },
+      "targetValue": 2,
+      "symbolName": "book.pages.fill",
+      "tierRawValue": "gold"
+    }
+  ]
+}

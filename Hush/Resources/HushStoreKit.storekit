@@ -1,0 +1,94 @@
+{
+  "identifier" : "A1B2C3D4-HUSH-4000-8000-202612070001",
+  "nonRenewingSubscriptions" : [
+
+  ],
+  "products" : [
+    {
+      "displayPrice" : "9.99",
+      "familyShareable" : true,
+      "internalID" : "6700000001",
+      "localizations" : [
+        {
+          "description" : "永久解锁全部独占声景、全长无损母带导出、扩展发声设计工坊及四套创作者签名强调色。",
+          "displayName" : "Hush 创作者永恒包",
+          "locale" : "zh_Hans"
+        },
+        {
+          "description" : "Lifetime unlock for exclusive soundscapes, full-length lossless WAV/M4A export, extended sound design parameters, and Creator Signature theme accents.",
+          "displayName" : "Hush Creator Pack (Lifetime)",
+          "locale" : "en_US"
+        }
+      ],
+      "productID" : "com.hush.creator.lifetime",
+      "referenceName" : "Creator Pack Lifetime",
+      "type" : "NonConsumable"
+    }
+  ],
+  "settings" : {
+    "_failTransactionsEnabled" : false,
+    "_locale" : "zh_Hans",
+    "_storefront" : "CHN",
+    "_storeKitErrors" : [
+
+    ]
+  },
+  "subscriptionGroups" : [
+    {
+      "id" : "88000001",
+      "localizations" : [
+        {
+          "description" : "开启年度静谧会员，畅享全部高阶声景、全长导出与声音设计进阶工具。",
+          "displayName" : "声屿静谧会籍",
+          "locale" : "zh_Hans"
+        },
+        {
+          "description" : "Sanctuary Membership unlocking exclusive soundscapes, full-length exports, and studio-grade sound design.",
+          "displayName" : "Sanctuary Membership",
+          "locale" : "en_US"
+        }
+      ],
+      "name" : "Sanctuary Membership",
+      "subscriptions" : [
+        {
+          "adHocOffers" : [
+
+          ],
+          "codeOffers" : [
+
+          ],
+          "displayPrice" : "4.99",
+          "familyShareable" : true,
+          "groupNumber" : 1,
+          "internalID" : "6700000002",
+          "introductoryOffer" : {
+            "internalID" : "6700000003",
+            "paymentMode" : "free",
+            "subscriptionPeriod" : "P1W"
+          },
+          "localizations" : [
+            {
+              "description" : "首周免费试用，按年自动续期解锁全套创作者高级权益。",
+              "displayName" : "声屿年度静谧会员",
+              "locale" : "zh_Hans"
+            },
+            {
+              "description" : "7-day free trial, then billed annually for full Creator capabilities.",
+              "displayName" : "Sanctuary Annual",
+              "locale" : "en_US"
+            }
+          ],
+          "productID" : "com.hush.sanctuary.annual",
+          "recurringSubscriptionPeriod" : "P1Y",
+          "referenceName" : "Sanctuary Annual",
+          "subscriptionGroupID" : "88000001",
+          "type" : "RecurringSubscription"
+        }
+      ]
+    }
+  ],
+  "version" : {
+    "major" : 4,
+    "minor" : 0
+  }
+}
